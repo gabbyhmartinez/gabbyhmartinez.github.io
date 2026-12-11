@@ -64,7 +64,7 @@
           <li><a href="#cc4"><div class="menu-line"><span class="dish">Replication</span><span class="leader"></span><span class="tag">Charts 7 and 8</span></div></a></li>
           <li><a href="#cc5"><div class="menu-line"><span class="dish">APIs and scraping</span><span class="leader"></span><span class="tag">Charts 9 and 10</span></div></a></li>
           <li><a href="#cc6"><div class="menu-line"><span class="dish">UK devolution dashboard</span><span class="leader"></span><span class="tag">Charts 11 to 16</span></div></a></li>
-          <li><a href="#cc7"><div class="menu-line"><span class="dish">Maps</span><span class="leader"></span><span class="tag">Coming soon</span></div></a></li>
+          <li><a href="#cc7"><div class="menu-line"><span class="dish">Maps</span><span class="leader"></span><span class="tag">Charts 17 and 18</span></div></a></li>
         </ul>
       </div>
     </section>
@@ -300,13 +300,37 @@
     </section>
 
     <!-- ===================== CC7 ===================== -->
-    <section class="panel flip" data-tone="foam" id="cc7" aria-labelledby="cc7-title">
+    <section class="panel" data-tone="foam" id="cc7" aria-labelledby="chart17-title">
       <div class="panel-grid">
         <div class="panel-text">
-          <p class="panel-kicker">Coding Challenge 7</p>
-          <h2 id="cc7-title">Maps</h2>
+          <p class="panel-kicker">Coding Challenge 7: Maps</p>
+          <h2 id="chart17-title">Chart 17: London's rail and tram stations</h2>
+          <p class="panel-lead">
+            The task is to make a coordinates map and a choropleth map of the devolved UK. For the English region I chose London.
+          </p>
+          <!-- TODO: add one sentence on what the map shows, in your own words -->
+          <p class="takeaway">
+            Each dot is a Tube, Elizabeth line, DLR, Overground or tram station in Greater London, sized by the number of lines that serve it.
+            The data comes from the Transport for London API.
+          </p>
+          <p class="source-note"><a href="https://colab.research.google.com/drive/1tILOBNfj4wYYkHf2hQElc9FfVnFqFNAa?usp=sharing">Open the Google Colab notebook</a></p>
         </div>
-        <p class="coming-soon"><strong>Coming soon.</strong><br>Maps will be added after this task.</p>
+        <figure class="chart-card" id="Location17"></figure>
+      </div>
+    </section>
+
+    <section class="panel" data-tone="latte" aria-labelledby="chart18-title">
+      <div class="panel-grid">
+        <div class="panel-text">
+          <p class="panel-kicker">Coding Challenge 7: Maps</p>
+          <h2 id="chart18-title">Chart 18: Benefit claimants across the devolved nations</h2>
+          <!-- TODO: add one sentence on what the map shows, in your own words -->
+          <p class="takeaway">
+            Each local authority in Scotland, Wales and Northern Ireland is shaded by the share of working-age residents claiming
+            unemployment-related benefits in the latest month. The data comes from Nomis.
+          </p>
+        </div>
+        <figure class="chart-card" id="Location18"></figure>
       </div>
     </section>
   </main>
@@ -330,7 +354,9 @@
       { id: "Location7", spec: "pop_recreated.json" },
       { id: "Location8", spec: "pop_new.json" },
       { id: "Location9", spec: "api_inflation.json" },
-      { id: "Location10", spec: "scraped_nyc_pages.json" }
+      { id: "Location10", spec: "scraped_nyc_pages.json" },
+      { id: "Location17", spec: "london_stations_map.json" },
+      { id: "Location18", spec: "nations_claimants_map.json" }
     ];
 
     // Scales a finished chart down to fit its card (never larger than its natural size).

@@ -1,0 +1,129 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Tube, Elizabeth line, DLR, Overground and tram stations in Greater London, drawn from the TfL API.",
+  "title": {
+    "text": "Rail and tram stations in Greater London",
+    "subtitle": "One dot per station, sized by the number of lines that serve it. Source: Transport for London.",
+    "anchor": "start",
+    "font": "Fraunces",
+    "fontSize": 18,
+    "color": "#3A2A20",
+    "subtitleFont": "Karla",
+    "subtitleFontSize": 12,
+    "subtitleColor": "#6B5648"
+  },
+  "width": 560,
+  "height": 440,
+  "background": "#FBF7EF",
+  "projection": {
+    "type": "mercator"
+  },
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/gabbyhmartinez/gabbyhmartinez.github.io/main/data/maps/london_boroughs.geojson",
+        "format": {
+          "type": "json",
+          "property": "features"
+        }
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": "#F1E6D3",
+        "stroke": "#CDB99C",
+        "strokeWidth": 0.7
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/gabbyhmartinez/gabbyhmartinez.github.io/main/data/maps/london_stations.json"
+      },
+      "mark": {
+        "type": "circle",
+        "opacity": 0.85,
+        "stroke": "#FBF7EF",
+        "strokeWidth": 0.6
+      },
+      "encoding": {
+        "longitude": {
+          "field": "lon",
+          "type": "quantitative"
+        },
+        "latitude": {
+          "field": "lat",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "mode",
+          "type": "nominal",
+          "title": "Mode",
+          "scale": {
+            "domain": [
+              "Tube",
+              "Elizabeth line",
+              "DLR",
+              "Overground",
+              "Tram"
+            ],
+            "range": [
+              "#B8283F",
+              "#7A4E9E",
+              "#1F6B4F",
+              "#D9822B",
+              "#3A2A20"
+            ]
+          },
+          "legend": {
+            "orient": "bottom",
+            "columns": 5,
+            "symbolOpacity": 1
+          }
+        },
+        "size": {
+          "field": "n_lines",
+          "type": "quantitative",
+          "title": "Lines at station",
+          "scale": {
+            "range": [
+              20,
+              170
+            ]
+          },
+          "legend": {
+            "orient": "bottom"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "name",
+            "title": "Station"
+          },
+          {
+            "field": "mode",
+            "title": "Main mode"
+          },
+          {
+            "field": "n_lines",
+            "title": "Lines serving it"
+          },
+          {
+            "field": "borough",
+            "title": "Borough"
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "font": "Karla",
+    "view": {
+      "stroke": null
+    },
+    "legend": {
+      "labelColor": "#3A2A20",
+      "titleColor": "#3A2A20",
+      "labelFontSize": 12,
+      "titleFontSize": 12
+    }
+  }
+}

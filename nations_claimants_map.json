@@ -1,0 +1,78 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Claimant count as a share of residents aged 16 to 64, by local authority in Scotland, Wales and Northern Ireland.",
+  "title": {
+    "text": "Benefit claimants across the devolved nations",
+    "subtitle": "Claimants as % of residents aged 16 to 64, latest month. Source: Nomis.",
+    "anchor": "start",
+    "font": "Fraunces",
+    "fontSize": 18,
+    "color": "#3A2A20",
+    "subtitleFont": "Karla",
+    "subtitleFontSize": 12,
+    "subtitleColor": "#6B5648"
+  },
+  "width": 440,
+  "height": 560,
+  "background": "#FBF7EF",
+  "data": {
+    "url": "https://raw.githubusercontent.com/gabbyhmartinez/gabbyhmartinez.github.io/main/data/maps/nations_claimants.geojson",
+    "format": {
+      "type": "json",
+      "property": "features"
+    }
+  },
+  "projection": {
+    "type": "mercator"
+  },
+  "mark": {
+    "type": "geoshape",
+    "stroke": "#FBF7EF",
+    "strokeWidth": 0.5
+  },
+  "encoding": {
+    "color": {
+      "field": "properties.rate",
+      "type": "quantitative",
+      "title": "Claimants (%)",
+      "scale": {
+        "scheme": "reds"
+      },
+      "legend": {
+        "orient": "bottom-left",
+        "gradientLength": 160
+      },
+      "condition": {
+        "test": "!isValid(datum.properties.rate)",
+        "value": "#D9CDB8"
+      }
+    },
+    "tooltip": [
+      {
+        "field": "properties.name",
+        "title": "Local authority"
+      },
+      {
+        "field": "properties.nation",
+        "title": "Nation"
+      },
+      {
+        "field": "properties.rate",
+        "title": "Claimants (%)",
+        "format": ".1f"
+      }
+    ]
+  },
+  "config": {
+    "font": "Karla",
+    "view": {
+      "stroke": null
+    },
+    "legend": {
+      "labelColor": "#3A2A20",
+      "titleColor": "#3A2A20",
+      "labelFontSize": 12,
+      "titleFontSize": 12
+    }
+  }
+}
