@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UK Devolution Dashboard | Gabriella Martinez</title>
+  <meta name="description" content="A dashboard of six charts comparing unemployment-related benefit claims across the UK's devolved nations and English mayoral areas.">
+
+  <!-- Fonts used in styles.css (Fraunces for headings, Karla for body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Karla:wght@400;700&display=swap">
+
+  <link rel="stylesheet" type="text/css" href="styles.css">
+
+  <!-- Vega-Lite, used to draw the charts -->
+  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="nav-name" href="index.html">Gabriella Martinez</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="portfolio.html" aria-current="page">PP434 Weekly Tasks</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="dashboard">
+    <p class="back-link"><a href="portfolio.html#cc6">&larr; Back to PP434 Weekly Tasks</a></p>
+
+    <p class="dash-kicker">Coding Challenge 6: Loops</p>
+    <h1 class="page-title">UK devolution dashboard</h1>
+
+    <p class="dash-lead">
+      Devolution moves decisions from Westminster to governments closer to the people they affect.
+      Scotland, Wales and Northern Ireland each have their own parliament or assembly, and some English
+      areas have an elected mayor with devolved powers.
+    </p>
+    <p>
+      This dashboard compares the three devolved nations with three English areas that have a mayor,
+      on one measure: the share of working-age residents claiming unemployment-related benefits.
+      Every chart uses the same scale so the six places can be compared directly.
+    </p>
+    <!-- TODO: add one or two sentences on what the six charts show once you have seen the data -->
+
+    <div class="dash-grid" id="dashboard-grid" aria-label="Six charts of benefit claimants by place"></div>
+
+    <div class="dash-notes">
+      <h2>About the data</h2>
+      <p>
+        <strong>Measure:</strong> claimant count as a percentage of residents aged 16 to 64, monthly, from January 2014.
+        The y-axis runs from 0% to <span id="y-max-note">7</span>% on every chart. The dot and label mark the latest month.
+      </p>
+      <p>
+        <strong>Source:</strong> Nomis, official labour market statistics (Office for National Statistics),
+        dataset NM_1_1, downloaded through the Nomis API.
+        <a href="YOUR_COLAB_LINK_CC6">Open the Google Colab notebook</a>.
+      </p>
+      <p>
+        <strong>How it is built:</strong> a loop in the notebook downloads the six series and saves them as JSON files
+        on GitHub. A second loop in this page's JavaScript then reads each file and draws its chart.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>Gabriella Martinez | PP434 Data Visualization for Policymaking, LSE</span>
+    <a href="portfolio.html#cc6">Back to PP434 Weekly Tasks</a>
+  </footer>
+
+  <script>
+    /* ---------- Settings ----------
+       The six JSON files are loaded from GitHub as "raw" files. */
+    const RAW = "https://raw.githubusercontent.com/gabbyhmartinez/gabbyhmartinez.github.io/main/data/devolution/";
+
+    const PLACES = [
+      { name: "Scotland",              file: "scotland.json",               kind: "nation" },
+      { name: "Wales",                 file: "wales.json",                  kind: "nation" },
+      { name: "Northern Ireland",      file: "northern-ireland.json",       kind: "nation" },
+      { name: "Greater Manchester",    file: "greater-manchester.json",     kind: "english" },
+      { name: "West Midlands",         file: "west-midlands.json",          kind: "english" },
+      { name: "Liverpool City Region", file: "liverpool-city-region.json",  kind: "english" }
+    ];
+
+    // Top of the y-axis, shared by all six charts so they stay comparable (percent)
+    const Y_MAX = 7;
+
+    const COLOURS = { nation: "#1F6B4F", english: "#B8283F" };
+    const KIND_LABEL = { nation: "Devolved nation", english: "English combined authority" };
+
+    /* ---------- The chart recipe ----------
+       Written once. Only the title, colour and data file change from place to place. */
+    const SPEC_TEMPLATE = {
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "PLACE",
+    "subtitle": "KIND",
+    "anchor": "start",
+    "font": "Fraunces",
+    "fontSize": 17,
+    "subtitleFont": "Karla",
+    "subtitleFontSize": 12,
+    "subtitleColor": "#6B5648",
+    "color": "#3A2A20"
+  },
+  "width": 330,
+  "height": 190,
+  "background": "#FBF7EF",
+  "padding": {
+    "left": 5,
+    "right": 44,
+    "top": 5,
+    "bottom": 5
+  },
+  "data": {
+    "url": "URL",
+    "format": {
+      "type": "json",
+      "parse": {
+        "date": "date",
+        "value": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "calculate": "time(datum.date)",
+      "as": "t"
+    },
+    {
+      "window": [
+        {
+          "op": "max",
+          "field": "t",
+          "as": "lastT"
+        }
+      ],
+      "frame": [
+        null,
+        null
+      ]
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "color": "#000",
+        "strokeWidth": 2.2
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {
+            "format": "%Y",
+            "tickCount": 5
+          }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": null,
+          "scale": {
+            "domain": [
+              0,
+              12
+            ]
+          },
+          "axis": {
+            "labelExpr": "datum.value + '%'",
+            "tickCount": 4
+          }
+        },
+        "tooltip": [
+          {
+            "field": "date",
+            "type": "temporal",
+            "title": "Month",
+            "format": "%B %Y"
+          },
+          {
+            "field": "value",
+            "type": "quantitative",
+            "title": "Claimants (%)",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.t == datum.lastT"
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "color": "#000",
+        "filled": true,
+        "size": 60
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal"
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.t == datum.lastT"
+        },
+        {
+          "calculate": "format(datum.value, '.1f') + '%'",
+          "as": "label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "color": "#000",
+        "align": "left",
+        "dx": 7,
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal"
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    }
+  ],
+  "config": {
+    "font": "Karla",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#6B5648",
+      "gridColor": "#E6D9C3",
+      "domainColor": "#CDB99C",
+      "tickColor": "#CDB99C"
+    }
+  }
+};
+
+    function makeSpec(place) {
+      const spec = JSON.parse(JSON.stringify(SPEC_TEMPLATE));
+      spec.title.text = place.name;
+      spec.title.subtitle = KIND_LABEL[place.kind];
+      spec.data.url = RAW + place.file;
+      spec.layer.forEach(layer => { layer.mark.color = COLOURS[place.kind]; });
+      spec.layer[0].encoding.y.scale.domain = [0, Y_MAX];
+      return spec;
+    }
+
+    // Scales a finished chart down to fit its card (never larger than its natural size).
+    function fitChart(figure) {
+      const svg = figure.querySelector("svg.marks");
+      if (!svg) return;
+      const w = parseFloat(svg.getAttribute("width"));
+      const h = parseFloat(svg.getAttribute("height"));
+      if (!w || !h) return;
+      svg.setAttribute("viewBox", "0 0 " + w + " " + h);
+      svg.style.width = "100%";
+      svg.style.maxWidth = w + "px";
+      svg.style.height = "auto";
+    }
+
+    /* ---------- The loop ----------
+       One embed call, run six times: it makes a card for each place, then draws that place's chart in it. */
+    document.getElementById("y-max-note").textContent = Y_MAX;
+    const grid = document.getElementById("dashboard-grid");
+
+    PLACES.forEach((place, i) => {
+      const card = document.createElement("figure");
+      card.className = "chart-card";
+      card.id = "place-chart-" + (i + 1);
+      grid.appendChild(card);
+
+      const url = RAW + place.file;
+
+      // Check the data file first, so a problem shows up on the page instead of as an empty chart
+      fetch(url)
+        .then(res => {
+          if (!res.ok) throw new Error("the file returned HTTP " + res.status);
+          return res.json();
+        })
+        .then(rows => {
+          if (!Array.isArray(rows) || rows.length === 0) throw new Error("the file is empty or is not a list of rows");
+          if (!("date" in rows[0]) || !("value" in rows[0])) throw new Error("the rows have no date or value field");
+          return vegaEmbed("#" + card.id, makeSpec(place), {
+            renderer: "svg",
+            actions: { export: true, source: false, compiled: false, editor: false }
+          });
+        })
+        .then(() => fitChart(card))
+        .catch(err => {
+          card.innerHTML = '<p class="chart-error">Could not draw ' + place.name + ': ' + err.message +
+            '.<br>File: ' + url + '</p>';
+        });
+    });
+  </script>
+</body>
+
+</html>

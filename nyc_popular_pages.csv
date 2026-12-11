@@ -1,0 +1,2001 @@
+rank,page,class,importance,metric,value
+1,New York Knicks,B,High,daily_average_views,48969
+2,Donald Trump,B,High,daily_average_views,47390
+3,Anne Hathaway,FA,Mid,daily_average_views,42582
+4,James Handy,C,Low,daily_average_views,36323
+5,Clive Davis,C,Low,daily_average_views,25983
+6,Zohran Mamdani,B,High,daily_average_views,25771
+7,Timothée Chalamet,GA,Low,daily_average_views,25271
+8,Jennifer Lopez,B,Low,daily_average_views,22249
+9,Taylor Swift,FA,Low,daily_average_views,21225
+10,2026 NBA draft,List,Low,daily_average_views,19859
+11,Alan Greenspan,B,Low,daily_average_views,18735
+12,Jose Alvarado (basketball),C,Low,daily_average_views,18715
+13,2026 NBA Finals,C,Low,daily_average_views,18383
+14,Gilgo Beach serial killings,B,Low,daily_average_views,16990
+15,Madonna,FA,Mid,daily_average_views,16466
+16,Mel Brooks,B,Mid,daily_average_views,14511
+17,Carmelo Anthony,B,Low,daily_average_views,14163
+18,New York City,B,Top,daily_average_views,14160
+19,Olivia Wilde,B,Mid,daily_average_views,13676
+20,Bari Weiss,B,Low,daily_average_views,13675
+21,Morena Baccarin,C,Low,daily_average_views,13599
+22,The Boys (TV series),B,Low,daily_average_views,12467
+23,Jeffrey Epstein,B,Mid,daily_average_views,12201
+24,Darializa Avila Chevalier,C,Low,daily_average_views,11871
+25,September 11 attacks,GA,Top,daily_average_views,11366
+26,Melanie Martinez,C,Low,daily_average_views,11166
+27,Andrea Mitchell,C,Low,daily_average_views,11152
+28,Theodore Roosevelt,B,Top,daily_average_views,11072
+29,Scarlett Johansson,FA,Mid,daily_average_views,10670
+30,Anthony Bourdain,B,Low,daily_average_views,10133
+31,Ben Stiller,B,Mid,daily_average_views,9949
+32,Melania Trump,GA,Low,daily_average_views,9944
+33,Sylvester Stallone,B,Mid,daily_average_views,9794
+34,Jeremy Lin,GA,Low,daily_average_views,9706
+35,A24,B,Low,daily_average_views,9446
+36,National Basketball Association,C,Top,daily_average_views,9224
+37,Eddie Murphy,B,Mid,daily_average_views,8792
+38,John Lennon,FA,Mid,daily_average_views,8250
+39,Jacqueline Kennedy Onassis,B,Low,daily_average_views,8193
+40,Jeremy Allen White,GA,Low,daily_average_views,8187
+41,Jennifer Aniston,B,Low,daily_average_views,8169
+42,Kareem Abdul-Jabbar,B,Mid,daily_average_views,8164
+43,Larry David,GA,Mid,daily_average_views,7907
+44,Neil Diamond,C,Low,daily_average_views,7893
+45,Robert De Niro,GA,Mid,daily_average_views,7737
+46,Alexander Hamilton,GA,High,daily_average_views,7597
+47,James Caan,C,Low,daily_average_views,7530
+48,Alexandra Daddario,C,Low,daily_average_views,7404
+49,Al Pacino,GA,High,daily_average_views,7317
+50,Amanda Peet,C,Unknown,daily_average_views,7287
+51,Jack Schlossberg,B,Low,daily_average_views,7068
+52,Charlie Sheen,B,Low,daily_average_views,7029
+53,Adam Sandler,B,Mid,daily_average_views,6994
+54,Michael J. Fox,GA,Low,daily_average_views,6962
+55,Michelle Trachtenberg,B,Low,daily_average_views,6900
+56,Rob Reiner,B,Low,daily_average_views,6875
+57,Caroline Kennedy,B,Low,daily_average_views,6801
+58,Martin Scorsese,B,Mid,daily_average_views,6781
+59,Brad Lander,C,Low,daily_average_views,6754
+60,Law & Order: Special Victims Unit,C,Low,daily_average_views,6738
+61,Jared Kushner,B,Mid,daily_average_views,6592
+62,Teyana Taylor,C,Low,daily_average_views,6556
+63,Sean Combs,GA,Mid,daily_average_views,6547
+64,Ivana Trump,B,Mid,daily_average_views,6505
+65,Mike Tyson,B,Mid,daily_average_views,6493
+66,Brooklyn,B,Top,daily_average_views,6486
+67,Madison Square Garden,B,High,daily_average_views,6468
+68,Brooklyn Nets,C,Mid,daily_average_views,6407
+69,Lady Gaga,FA,Low,daily_average_views,6387
+70,Brooke Shields,B,Mid,daily_average_views,6376
+71,Jerry Seinfeld,B,Low,daily_average_views,6332
+72,Rama Duwaji,C,Low,daily_average_views,6323
+73,Tom Steyer,C,Low,daily_average_views,6258
+74,Jane Fonda,GA,Low,daily_average_views,6228
+75,Midsommar,GA,Low,daily_average_views,6193
+76,Donald Trump Jr.,C,Low,daily_average_views,6165
+77,Deborah Ann Woll,C,Unknown,daily_average_views,6159
+78,Barry Manilow,B,Mid,daily_average_views,6042
+79,Priscilla Presley,B,Low,daily_average_views,6009
+80,Titanic,B,Low,daily_average_views,5954
+81,Lana Del Rey,B,Mid,daily_average_views,5934
+82,Philip Seymour Hoffman,FA,Low,daily_average_views,5867
+83,Alexandria Ocasio-Cortez,GA,High,daily_average_views,5854
+84,Nikola Tesla,GA,Mid,daily_average_views,5820
+85,Jay-Z,B,Mid,daily_average_views,5814
+86,Larry Ellison,C,Mid,daily_average_views,5801
+87,Stonewall riots,FA,High,daily_average_views,5792
+88,Fred Trump,C,Low,daily_average_views,5731
+89,Sarah Michelle Gellar,B,Mid,daily_average_views,5707
+90,John Williams,B,Low,daily_average_views,5665
+91,2025 NBA draft,List,Low,daily_average_views,5630
+92,Stanley Kubrick,GA,Low,daily_average_views,5624
+93,Claire Danes,B,Low,daily_average_views,5601
+94,The Devil Wears Prada (film),GA,Low,daily_average_views,5593
+95,Lena Dunham,B,Low,daily_average_views,5579
+96,Uma Thurman,B,Low,daily_average_views,5542
+97,Barron Trump,GA,Low,daily_average_views,5514
+98,The Godfather,GA,Low,daily_average_views,5499
+99,Matthew Broderick,C,Low,daily_average_views,5482
+100,Alicia Keys,B,Mid,daily_average_views,5454
+101,Harvey Weinstein,B,Mid,daily_average_views,5440
+102,Ivanka Trump,GA,Low,daily_average_views,5438
+103,Person of Interest (TV series),C,Low,daily_average_views,5398
+104,Woody Allen,B,Mid,daily_average_views,5387
+105,Cardi B,B,Low,daily_average_views,5370
+106,Halsey (singer),B,Low,daily_average_views,5361
+107,Dan Goldman,Start,Low,daily_average_views,5351
+108,D4vd,C,Low,daily_average_views,5311
+109,Andy Warhol,B,High,daily_average_views,5288
+110,Alan Alda,C,Low,daily_average_views,5284
+111,Lenny Kravitz,B,Mid,daily_average_views,5258
+112,Robert Downey Jr.,FA,Mid,daily_average_views,5092
+113,2025–26 New York Knicks season,Start,Low,daily_average_views,5074
+114,Anne Bancroft,C,Low,daily_average_views,5072
+115,Rockstar Games,C,Low,daily_average_views,5061
+116,Luigi Mangione,B,Low,daily_average_views,5036
+117,Marisa Tomei,B,Low,daily_average_views,5000
+118,Liv Tyler,GA,Mid,daily_average_views,4823
+119,Malcolm X,FA,High,daily_average_views,4817
+120,Ethan Hawke,FA,Low,daily_average_views,4737
+121,Wallace Shawn,C,Low,daily_average_views,4694
+122,Ron Perlman,C,Low,daily_average_views,4691
+123,Statue of Liberty,FA,Top,daily_average_views,4636
+124,David Harbour,C,Low,daily_average_views,4624
+125,Jerry Stiller,C,Low,daily_average_views,4621
+126,ASAP Rocky,C,High,daily_average_views,4583
+127,Tony Curtis,B,Low,daily_average_views,4574
+128,John Turturro,C,Mid,daily_average_views,4568
+129,Whoopi Goldberg,B,Low,daily_average_views,4545
+130,Gregory Scarpa,C,Low,daily_average_views,4541
+131,Al Capone,GA,Mid,daily_average_views,4540
+132,J. Robert Oppenheimer,FA,Mid,daily_average_views,4532
+133,Disco,B,High,daily_average_views,4529
+134,Friends,GA,Mid,daily_average_views,4525
+135,Alexis Ohanian,C,Low,daily_average_views,4504
+136,50 Cent,C,Mid,daily_average_views,4481
+137,Democratic Socialists of America,B,Low,daily_average_views,4467
+138,Mad Men,B,Mid,daily_average_views,4460
+139,Don Rickles,B,Low,daily_average_views,4453
+140,Bebe Rexha,B,Low,daily_average_views,4431
+141,Natasha Lyonne,B,Low,daily_average_views,4383
+142,Jon Favreau,B,Low,daily_average_views,4372
+143,Natasha Richardson,B,Low,daily_average_views,4339
+144,Christopher Reeve,B,Low,daily_average_views,4322
+145,Jordan Belfort,C,Low,daily_average_views,4319
+146,2024 NBA draft,List,Low,daily_average_views,4289
+147,Suits (American TV series),C,Low,daily_average_views,4268
+148,Susan Sarandon,C,Low,daily_average_views,4263
+149,The Notorious B.I.G.,FA,Mid,daily_average_views,4220
+150,Ghislaine Maxwell,B,Low,daily_average_views,4202
+151,Leah Remini,B,Low,daily_average_views,4125
+152,Sigourney Weaver,C,Mid,daily_average_views,4105
+153,Jesse Eisenberg,GA,Low,daily_average_views,4094
+154,The New York Times,B,High,daily_average_views,4080
+155,Dylan O'Brien,Start,Low,daily_average_views,4079
+156,Nicki Minaj,B,Low,daily_average_views,4073
+157,Lou Gehrig,B,Mid,daily_average_views,4051
+158,Nia Long,C,Low,daily_average_views,4039
+159,David Berkowitz,B,Mid,daily_average_views,4014
+160,Trump family,B,Mid,daily_average_views,3942
+161,Kyra Sedgwick,C,Mid,daily_average_views,3929
+162,John Gotti,GA,Mid,daily_average_views,3921
+163,Lindsay Lohan,GA,Mid,daily_average_views,3914
+164,Charlie Murphy (actor),C,Low,daily_average_views,3907
+165,Mia Sara,C,Low,daily_average_views,3906
+166,Chester A. Arthur,FA,Mid,daily_average_views,3903
+167,Miles Davis,B,Low,daily_average_views,3881
+168,The Gilded Age (TV series),C,Mid,daily_average_views,3866
+169,Tatiana Schlossberg,B,Low,daily_average_views,3860
+170,Michael Bloomberg,B,Top,daily_average_views,3837
+171,Humphrey Bogart,B,Low,daily_average_views,3808
+172,Kiawentiio,Start,Low,daily_average_views,3797
+173,Bea Arthur,C,Low,daily_average_views,3785
+174,Melanie Griffith,C,Low,daily_average_views,3778
+175,Todd Blanche,B,Low,daily_average_views,3767
+176,New York Yankees,GA,Top,daily_average_views,3758
+177,Keith David,C,Low,daily_average_views,3757
+178,Emmy Rossum,C,Low,daily_average_views,3755
+179,Herbert Hoover,C,Low,daily_average_views,3746
+180,Law & Order,B,Low,daily_average_views,3744
+181,Tiffany Trump,C,Low,daily_average_views,3730
+182,Kieran Culkin,C,Low,daily_average_views,3695
+183,Emilio Estevez,C,Low,daily_average_views,3693
+184,Micah Lasher,Start,Low,daily_average_views,3674
+185,Hank Azaria,GA,Low,daily_average_views,3667
+186,Michael Rapaport,Start,Low,daily_average_views,3661
+187,Adrien Brody,C,Low,daily_average_views,3613
+188,Marty Reisman,Start,Low,daily_average_views,3557
+189,Lauren Bacall,B,Mid,daily_average_views,3514
+190,Saoirse Ronan,B,Low,daily_average_views,3505
+191,Lin-Manuel Miranda,B,Mid,daily_average_views,3494
+192,Aaron Sorkin,FA,Mid,daily_average_views,3484
+193,Neil deGrasse Tyson,B,Mid,daily_average_views,3479
+194,Joan Baez,B,Low,daily_average_views,3475
+195,Chevy Chase,B,Low,daily_average_views,3471
+196,Manhattan,C,Top,daily_average_views,3470
+197,One Night Only (2026 film),Start,Low,daily_average_views,3454
+198,Rosie O'Donnell,B,Mid,daily_average_views,3445
+199,Frank Lucas,C,Low,daily_average_views,3437
+200,Richard Dreyfuss,C,Low,daily_average_views,3428
+201,Bernie Madoff,B,Low,daily_average_views,3417
+202,Adriano Espaillat,C,High,daily_average_views,3404
+203,Rita Hayworth,B,Low,daily_average_views,3403
+204,Laura Linney,B,Mid,daily_average_views,3364
+205,Ron Jeremy,B,Low,daily_average_views,3363
+206,Jimmy Fallon,C,Mid,daily_average_views,3361
+207,David Benioff,B,Low,daily_average_views,3357
+208,Seinfeld,B,Mid,daily_average_views,3356
+209,Stephen A. Smith,B,Low,daily_average_views,3345
+210,Stan Lee,B,Low,daily_average_views,3327
+211,Debbie Harry,B,Low,daily_average_views,3309
+212,Roy Cohn,GA,Low,daily_average_views,3303
+213,Sex and the City,B,Mid,daily_average_views,3296
+214,How I Met Your Mother,B,Low,daily_average_views,3289
+215,Maggie Haberman,C,Low,daily_average_views,3284
+216,David Duchovny,B,Low,daily_average_views,3276
+217,Cyndi Lauper,B,Low,daily_average_views,3271
+218,Rosario Dawson,B,Low,daily_average_views,3269
+219,Jean-Michel Basquiat,GA,High,daily_average_views,3265
+220,The Wolf of Wall Street (2013 film),GA,Low,daily_average_views,3264
+221,BlackRock,B,Low,daily_average_views,3256
+222,Requiem for a Dream,GA,Low,daily_average_views,3256
+223,Tony Awards,B,Low,daily_average_views,3251
+224,Arthur Miller,B,High,daily_average_views,3218
+225,Julia Garner,C,Low,daily_average_views,3199
+226,Lou Reed,B,Low,daily_average_views,3192
+227,Jon Stewart,B,Low,daily_average_views,3185
+228,Taxi Driver,B,Mid,daily_average_views,3169
+229,Goodfellas,B,High,daily_average_views,3154
+230,American Psycho (film),C,Low,daily_average_views,3144
+231,Cuba Gooding Jr.,C,Low,daily_average_views,3142
+232,Eleanor Roosevelt,C,Low,daily_average_views,3141
+233,Sarah Hyland,C,Low,daily_average_views,3135
+234,Lucky Luciano,B,Mid,daily_average_views,3126
+235,Vera Wang,B,Low,daily_average_views,3116
+236,Mark David Chapman,B,Low,daily_average_views,3089
+237,Fat Joe,B,Low,daily_average_views,3049
+238,Phil Spector,C,Low,daily_average_views,3047
+239,Patty Duke,B,Low,daily_average_views,3047
+240,Lorraine Bracco,C,Low,daily_average_views,3045
+241,Anna Delvey,GA,Low,daily_average_views,3036
+242,Bill Maher,B,Low,daily_average_views,3019
+243,The Devil's Advocate (1997 film),C,Low,daily_average_views,3014
+244,Anthony Perkins,B,Low,daily_average_views,3013
+245,Anora,C,Low,daily_average_views,3008
+246,Paul Dano,C,Low,daily_average_views,3006
+247,Rhea Perlman,B,Low,daily_average_views,3005
+248,World Trade Center (1973–2001),GA,Top,daily_average_views,2970
+249,Carole King,B,Low,daily_average_views,2968
+250,Awkwafina,B,Low,daily_average_views,2967
+251,Take-Two Interactive,B,Low,daily_average_views,2953
+252,Remember Me (2010 film),Start,Low,daily_average_views,2948
+253,New York Giants,B,High,daily_average_views,2940
+254,Derek Jeter,FA,Mid,daily_average_views,2937
+255,Judd Apatow,B,Low,daily_average_views,2933
+256,Kerry Washington,C,Low,daily_average_views,2926
+257,Rudy Giuliani,C,High,daily_average_views,2905
+258,Sammy Davis Jr.,B,Low,daily_average_views,2885
+259,30 Rock,GA,Mid,daily_average_views,2881
+260,Empire State Building,GA,Top,daily_average_views,2875
+261,Havana Rose Liu,Start,Low,daily_average_views,2875
+262,Jimmy Kimmel,B,Low,daily_average_views,2864
+263,Wayne Knight,Start,Low,daily_average_views,2852
+264,Ms. Rachel,C,Low,daily_average_views,2846
+265,Kim Wayans,C,Low,daily_average_views,2840
+266,Lyle and Erik Menendez,B,Mid,daily_average_views,2836
+267,David Schwimmer,C,Low,daily_average_views,2823
+268,Peggy Lipton,C,Low,daily_average_views,2817
+269,Henry Winkler,GA,High,daily_average_views,2811
+270,David Cassidy,C,Low,daily_average_views,2801
+271,Joss Whedon,B,High,daily_average_views,2800
+272,LL Cool J,C,Low,daily_average_views,2793
+273,Angela Bassett,B,Low,daily_average_views,2766
+274,Salman Rushdie,B,Mid,daily_average_views,2764
+275,Caitríona Balfe,B,Low,daily_average_views,2764
+276,Joan Rivers,B,Mid,daily_average_views,2758
+277,Fox News,C,Mid,daily_average_views,2741
+278,Alyssa Milano,B,Low,daily_average_views,2739
+279,Mary Tyler Moore,B,Low,daily_average_views,2707
+280,Debra Messing,B,Low,daily_average_views,2706
+281,Mickey Rooney,B,Low,daily_average_views,2697
+282,Abigail Breslin,C,Low,daily_average_views,2694
+283,Eugene O'Neill,B,Low,daily_average_views,2691
+284,Judy Sheindlin,B,Low,daily_average_views,2690
+285,The Great Gatsby,FA,Top,daily_average_views,2687
+286,Girls (TV series),C,Mid,daily_average_views,2679
+287,Isaac Asimov,B,Low,daily_average_views,2678
+288,West Side Story (2021 film),GA,Low,daily_average_views,2677
+289,Smile 2,Start,Low,daily_average_views,2671
+290,Nickelodeon,C,Low,daily_average_views,2659
+291,The Marvelous Mrs. Maisel,C,Low,daily_average_views,2653
+292,Billy the Kid,B,Low,daily_average_views,2645
+293,Eric Trump,C,Low,daily_average_views,2644
+294,Spider-Man (2002 film),GA,Mid,daily_average_views,2644
+295,Nick Kroll,C,Low,daily_average_views,2625
+296,John Wick (film),FA,Low,daily_average_views,2623
+297,Sara Bareilles,B,Low,daily_average_views,2620
+298,Lamar Odom,B,Low,daily_average_views,2620
+299,Christa Miller,Start,Low,daily_average_views,2615
+300,Gambino crime family,B,Mid,daily_average_views,2610
+301,Barbie Ferreira,C,Low,daily_average_views,2610
+302,The Exorcist,GA,Low,daily_average_views,2608
+303,The Girl on the Train (2016 film),C,Low,daily_average_views,2600
+304,The Irishman,GA,Low,daily_average_views,2587
+305,Boroughs of New York City,C,Top,daily_average_views,2576
+306,Anne Meara,C,Low,daily_average_views,2573
+307,J. P. Morgan,B,Unknown,daily_average_views,2566
+308,Killing of Brian Thompson,B,Low,daily_average_views,2558
+309,Mira Sorvino,C,Low,daily_average_views,2554
+310,Marsha P. Johnson,GA,Mid,daily_average_views,2546
+311,Warner Bros. Discovery,B,Mid,daily_average_views,2540
+312,Nas,B,Mid,daily_average_views,2539
+313,Julius and Ethel Rosenberg,B,Low,daily_average_views,2533
+314,Megalopolis (film),B,Low,daily_average_views,2533
+315,Julia Stiles,B,Low,daily_average_views,2532
+316,Calvin Klein,C,Mid,daily_average_views,2530
+317,Hakeem Jeffries,C,Low,daily_average_views,2528
+318,Stockard Channing,B,Low,daily_average_views,2525
+319,Cooper Hoffman,Start,Low,daily_average_views,2517
+320,Michael Burry,C,Low,daily_average_views,2516
+321,New York Mets,B,Top,daily_average_views,2513
+322,Mayor of New York City,C,High,daily_average_views,2508
+323,Jessica Seinfeld,C,Low,daily_average_views,2501
+324,2025 New York City mayoral election,B,High,daily_average_views,2498
+325,Disappearance of Etan Patz,B,Mid,daily_average_views,2497
+326,Estelle Getty,C,Low,daily_average_views,2493
+327,Nasdaq,B,Low,daily_average_views,2484
+328,Léon: The Professional,B,Low,daily_average_views,2479
+329,Lil Peep,B,Low,daily_average_views,2477
+330,Margin Call,GA,Low,daily_average_views,2474
+331,John C. McGinley,C,Low,daily_average_views,2459
+332,Brooklyn Nine-Nine,C,Low,daily_average_views,2442
+333,Kim Cattrall,B,Low,daily_average_views,2437
+334,Michael McKean,C,Low,daily_average_views,2434
+335,Cooke Maroney,Start,Low,daily_average_views,2426
+336,Sean Hannity,B,Low,daily_average_views,2417
+337,JPMorgan Chase,C,Mid,daily_average_views,2411
+338,Rodney Dangerfield,C,Low,daily_average_views,2408
+339,Ming Xi,Start,Low,daily_average_views,2403
+340,Burt Lancaster,C,Mid,daily_average_views,2400
+341,New York metropolitan area,C,High,daily_average_views,2380
+342,The Phantom of the Opera (1986 musical),B,Mid,daily_average_views,2374
+343,Rachel Sennott,C,Low,daily_average_views,2372
+344,Fox Broadcasting Company,C,High,daily_average_views,2364
+345,Michael K. Williams,C,Low,daily_average_views,2361
+346,US Airways Flight 1549,C,Mid,daily_average_views,2353
+347,Anna Wintour,GA,Mid,daily_average_views,2353
+348,A Complete Unknown,C,Low,daily_average_views,2350
+349,Talking Heads,B,Mid,daily_average_views,2349
+350,Frankie Grande,C,Low,daily_average_views,2348
+351,Kate Spade,B,Low,daily_average_views,2343
+352,Topher Grace,Start,Low,daily_average_views,2341
+353,MF Doom,GA,Low,daily_average_views,2332
+354,Five Families,C,Mid,daily_average_views,2325
+355,Richard Kuklinski,C,Low,daily_average_views,2318
+356,Bugsy Siegel,B,Low,daily_average_views,2309
+357,This Is Us,C,Low,daily_average_views,2304
+358,Carl Reiner,C,Low,daily_average_views,2297
+359,Lily Rabe,C,Low,daily_average_views,2278
+360,Blackstone Inc.,C,Low,daily_average_views,2276
+361,Amy Ryan,C,Low,daily_average_views,2274
+362,Fred Trump Jr.,Start,Low,daily_average_views,2269
+363,F. Scott Fitzgerald,GA,Low,daily_average_views,2265
+364,Munich (2005 film),B,Low,daily_average_views,2260
+365,Robin Byrd,Start,Low,daily_average_views,2257
+366,12 Angry Men,B,Low,daily_average_views,2254
+367,Do the Right Thing,C,Mid,daily_average_views,2249
+368,Lori Loughlin,B,Low,daily_average_views,2248
+369,Jessica Walter,C,Mid,daily_average_views,2248
+370,Anthony Fauci,B,High,daily_average_views,2240
+371,Jackie Gleason,B,Low,daily_average_views,2238
+372,Uncut Gems,Start,Low,daily_average_views,2234
+373,Joker: Folie à Deux,B,Low,daily_average_views,2214
+374,Judge Judy,B,Low,daily_average_views,2204
+375,Jamie Dimon,B,Low,daily_average_views,2196
+376,Donald Trump sexual misconduct allegations,B,Low,daily_average_views,2195
+377,Pete Seeger,B,Low,daily_average_views,2192
+378,Murder of John Lennon,GA,Low,daily_average_views,2191
+379,Peter Fonda,C,Low,daily_average_views,2171
+380,Once Upon a Time in America,C,Low,daily_average_views,2169
+381,Annabella Sciorra,C,Low,daily_average_views,2164
+382,One World Trade Center,GA,Top,daily_average_views,2164
+383,Rory Culkin,Start,Low,daily_average_views,2160
+384,Jenifer Lewis,C,Low,daily_average_views,2151
+385,Martha Plimpton,B,Low,daily_average_views,2148
+386,Jonah Falcon,C,Low,daily_average_views,2142
+387,New York Rangers,GA,Top,daily_average_views,2140
+388,Pamela Adlon,B,Low,daily_average_views,2137
+389,Ramones,GA,Low,daily_average_views,2135
+390,American Gangster (film),GA,Low,daily_average_views,2135
+391,New York's 12th congressional district,C,Mid,daily_average_views,2134
+392,RZA,B,Low,daily_average_views,2126
+393,Tony Danza,C,Low,daily_average_views,2126
+394,Ally Sheedy,C,Low,daily_average_views,2124
+395,Metta Sandiford-Artest,B,Low,daily_average_views,2112
+396,Billy Magnussen,Start,Low,daily_average_views,2104
+397,Richard Lewis (comedian),C,Low,daily_average_views,2104
+398,Genovese crime family,B,Mid,daily_average_views,2101
+399,Billy Crystal,B,Mid,daily_average_views,2098
+400,Black Swan (film),GA,Low,daily_average_views,2096
+401,Simon & Garfunkel,GA,Low,daily_average_views,2095
+402,American Airlines,B,Mid,daily_average_views,2092
+403,Lola Tung,C,Low,daily_average_views,2089
+404,Joe Anders,Start,Low,daily_average_views,2089
+405,Colin Powell,B,Low,daily_average_views,2084
+406,Drea de Matteo,Start,Unknown,daily_average_views,2080
+407,Columbia University,B,High,daily_average_views,2079
+408,New York's 13th congressional district,C,Mid,daily_average_views,2075
+409,New York Jets,B,Top,daily_average_views,2066
+410,List of Mad Men characters,List,Low,daily_average_views,2056
+411,Foreigner (band),C,Low,daily_average_views,2050
+412,Henry Hill,C,Low,daily_average_views,2049
+413,John F. Kennedy International Airport,C,Top,daily_average_views,2040
+414,Ruth Bader Ginsburg,GA,Low,daily_average_views,2037
+415,Ronnie Spector,C,Low,daily_average_views,2036
+416,A Cure for Wellness,C,Low,daily_average_views,2034
+417,The Bronx,B,Top,daily_average_views,2019
+418,Lucy Boynton,B,Low,daily_average_views,2018
+419,Bumpy Johnson,Start,High,daily_average_views,2017
+420,Ol' Dirty Bastard,C,Low,daily_average_views,2014
+421,Blue Bloods,C,Low,daily_average_views,2001
+422,Jeremy Piven,C,Low,daily_average_views,1993
+423,Anthony Ramos,Start,Low,daily_average_views,1993
+424,Emira D'Spain,Start,Low,daily_average_views,1992
+425,Long Island,B,High,daily_average_views,1989
+426,Hip-hop,B,High,daily_average_views,1989
+427,Robert Durst,C,Low,daily_average_views,1988
+428,HBO,B,Low,daily_average_views,1986
+429,Griselda Blanco,C,Low,daily_average_views,1977
+430,A Bronx Tale,Start,Low,daily_average_views,1974
+431,US Open (tennis),C,Mid,daily_average_views,1970
+432,Vincent Gigante,C,Mid,daily_average_views,1963
+433,John Cassavetes,C,Mid,daily_average_views,1962
+434,Azealia Banks,B,Low,daily_average_views,1958
+435,MTV,B,Mid,daily_average_views,1954
+436,Frank Grillo,C,Unknown,daily_average_views,1954
+437,Lea Michele,B,Low,daily_average_views,1952
+438,Ghostbusters,FA,Low,daily_average_views,1950
+439,Adam Yauch,Start,Low,daily_average_views,1944
+440,Gloria Vanderbilt,B,Mid,daily_average_views,1937
+441,Bobby Darin,B,Low,daily_average_views,1924
+442,Hannah Arendt,GA,Low,daily_average_views,1923
+443,Ving Rhames,C,Low,daily_average_views,1920
+444,Howard Stern,B,Mid,daily_average_views,1919
+445,Robert Vaughn,C,Low,daily_average_views,1917
+446,Sammy Gravano,B,Low,daily_average_views,1917
+447,The Little Prince,B,Low,daily_average_views,1916
+448,2 Broke Girls,B,Low,daily_average_views,1915
+449,Penny Marshall,B,Low,daily_average_views,1915
+450,Crispin Glover,B,Low,daily_average_views,1912
+451,"Hell's Kitchen, Manhattan",B,High,daily_average_views,1911
+452,Central Park jogger case,B,Low,daily_average_views,1902
+453,Estelle Harris,Start,Low,daily_average_views,1890
+454,French Montana,B,Low,daily_average_views,1885
+455,Andrew Cuomo,B,High,daily_average_views,1881
+456,Cynthia Nixon,B,Low,daily_average_views,1879
+457,The Amazing Spider-Man (film),GA,Low,daily_average_views,1876
+458,Castle (TV series),C,Mid,daily_average_views,1872
+459,Alex Rodriguez,B,Mid,daily_average_views,1871
+460,Suzanne Pleshette,B,Low,daily_average_views,1866
+461,NBC,B,Low,daily_average_views,1865
+462,David Geffen,B,Unknown,daily_average_views,1863
+463,Broadway theatre,B,High,daily_average_views,1860
+464,Andy Kaufman,C,Low,daily_average_views,1848
+465,Dog Day Afternoon,GA,Mid,daily_average_views,1847
+466,DC Comics,C,Low,daily_average_views,1844
+467,I Am Legend (film),GA,Mid,daily_average_views,1843
+468,Predestination (film),C,Low,daily_average_views,1840
+469,Matlock (2024 TV series),Start,Low,daily_average_views,1839
+470,Linda Lovelace,B,Low,daily_average_views,1839
+471,Edna Cintrón,Start,Low,daily_average_views,1838
+472,Cruel Intentions,Start,Unknown,daily_average_views,1836
+473,Rosemary's Baby (film),C,Mid,daily_average_views,1835
+474,Talia Balsam,Start,Low,daily_average_views,1824
+475,Abby Elliott,C,Low,daily_average_views,1810
+476,Charlie Day,Start,Unknown,daily_average_views,1809
+477,Fiona Apple,B,Low,daily_average_views,1807
+478,Freddie Prinze,Start,Low,daily_average_views,1806
+479,New York City FC,B,Low,daily_average_views,1798
+480,Ric Ocasek,C,Low,daily_average_views,1798
+481,Swizz Beatz,C,Low,daily_average_views,1791
+482,Jon Cryer,GA,Low,daily_average_views,1787
+483,Breakfast at Tiffany's (film),C,Low,daily_average_views,1786
+484,Lady Bird (film),B,Low,daily_average_views,1786
+485,Nora Ephron,B,Low,daily_average_views,1785
+486,Yasiin Bey,B,Mid,daily_average_views,1778
+487,The Producers (1967 film),C,Low,daily_average_views,1776
+488,Geese (band),Start,Low,daily_average_views,1775
+489,Glengarry Glen Ross (film),B,Low,daily_average_views,1775
+490,Goldman Sachs,B,High,daily_average_views,1767
+491,Chazz Palminteri,Start,Low,daily_average_views,1766
+492,Michael Franzese,B,Low,daily_average_views,1762
+493,Pop Smoke,B,Mid,daily_average_views,1754
+494,Sophia Lillis,Start,Unknown,daily_average_views,1751
+495,Queens,C,Top,daily_average_views,1750
+496,Eric Adams,B,High,daily_average_views,1747
+497,Josh Peck,Start,Low,daily_average_views,1742
+498,Barbara Bush,FA,Low,daily_average_views,1742
+499,Nancy Reagan,B,Mid,daily_average_views,1741
+500,List of ticker-tape parades in New York City,List,Mid,daily_average_views,1740
+501,Curtis Sliwa,B,Low,daily_average_views,1728
+502,Power (TV series),C,Low,daily_average_views,1722
+503,Devon Aoki,Start,Low,daily_average_views,1716
+504,Eli Wallach,B,Low,daily_average_views,1712
+505,American Airlines Flight 11,FA,High,daily_average_views,1711
+506,How to Lose a Guy in 10 Days,C,Low,daily_average_views,1710
+507,Rent (musical),B,Low,daily_average_views,1707
+508,Oliver Stone,B,Low,daily_average_views,1705
+509,Veronica Lake,B,Low,daily_average_views,1704
+510,Ferdinand Marcos,B,Low,daily_average_views,1702
+511,Noah Baumbach,C,Mid,daily_average_views,1697
+512,Amy Schumer,B,Low,daily_average_views,1697
+513,Harry Belafonte,C,Low,daily_average_views,1697
+514,Pan Am,B,Mid,daily_average_views,1696
+515,George Kennedy,C,Low,daily_average_views,1693
+516,New York's 10th congressional district,List,Mid,daily_average_views,1689
+517,Keith Haring,B,Low,daily_average_views,1688
+518,MS NOW,B,Low,daily_average_views,1688
+519,6ix9ine,B,Low,daily_average_views,1687
+520,Paul Sorvino,C,Low,daily_average_views,1681
+521,Harlem Globetrotters,C,Low,daily_average_views,1675
+522,Colombo crime family,C,Mid,daily_average_views,1654
+523,Sara Dylan,C,Low,daily_average_views,1654
+524,Wall Street crash of 1929,B,Top,daily_average_views,1651
+525,Will Peltz,Start,Low,daily_average_views,1649
+526,Ace Frehley,C,Low,daily_average_views,1646
+527,Roosevelt family,C,Low,daily_average_views,1644
+528,Marvel Comics,C,Mid,daily_average_views,1640
+529,Dean Winters,C,Low,daily_average_views,1640
+530,Alex Wolff,Start,Low,daily_average_views,1638
+531,J. D. Salinger,C,Mid,daily_average_views,1630
+532,Dom DeLuise,B,Low,daily_average_views,1623
+533,List of video games published by Rockstar Games,List,Low,daily_average_views,1617
+534,John Jacob Astor IV,C,Low,daily_average_views,1615
+535,John Mahoney,C,Low,daily_average_views,1613
+536,Gossip Girl,B,Mid,daily_average_views,1613
+537,James Burke (gangster),C,Low,daily_average_views,1609
+538,Sleepless in Seattle,Start,Low,daily_average_views,1607
+539,Stephen Sondheim,B,High,daily_average_views,1602
+540,Jurnee Smollett,C,Low,daily_average_views,1594
+541,Killing of Jordan Neely,B,Low,daily_average_views,1590
+542,Paul Castellano,C,Mid,daily_average_views,1589
+543,Chuck Connors,C,Low,daily_average_views,1588
+544,Maria Callas,B,Low,daily_average_views,1579
+545,Escape from New York,C,Mid,daily_average_views,1577
+546,Bethenny Frankel,B,Low,daily_average_views,1577
+547,Mary J. Blige,B,Mid,daily_average_views,1573
+548,Rolling Stone,B,Mid,daily_average_views,1566
+549,Sully (film),B,Mid,daily_average_views,1564
+550,Will & Grace,B,Mid,daily_average_views,1561
+551,James Cagney,B,Mid,daily_average_views,1561
+552,Carroll O'Connor,B,Low,daily_average_views,1560
+553,Ghost (1990 film),C,Low,daily_average_views,1557
+554,Regis Philbin,B,Low,daily_average_views,1548
+555,The Amazing Spider-Man 2,GA,Low,daily_average_views,1548
+556,Lake Bell,B,Low,daily_average_views,1544
+557,Busta Rhymes,B,Mid,daily_average_views,1541
+558,Ken Burns,B,Low,daily_average_views,1534
+559,Melissa Leo,C,Low,daily_average_views,1534
+560,The Affair (TV series),C,Low,daily_average_views,1532
+561,Precious (film),GA,Low,daily_average_views,1531
+562,New York City synagogue tunnel incident,Start,Low,daily_average_views,1531
+563,René Auberjonois,C,Low,daily_average_views,1528
+564,Staten Island,B,Top,daily_average_views,1526
+565,Robert Loggia,C,Low,daily_average_views,1526
+566,Consuelo Vanderbilt,B,Mid,daily_average_views,1526
+567,West Side Story,B,Low,daily_average_views,1525
+568,Edward Burns,Start,Low,daily_average_views,1524
+569,The Dictator,C,Low,daily_average_views,1523
+570,Death of Jeffrey Epstein,GA,Low,daily_average_views,1523
+571,Highest 2 Lowest,Start,Low,daily_average_views,1523
+572,Central Park,GA,Top,daily_average_views,1519
+573,Steve Witkoff,C,Mid,daily_average_views,1512
+574,Billy Dee Williams,C,Low,daily_average_views,1511
+575,Dominic Chianese,Start,Unknown,daily_average_views,1510
+576,Lillo Brancato,C,Low,daily_average_views,1505
+577,Marc Jacobs,C,Low,daily_average_views,1503
+578,David Horowitz (consumer advocate),Start,Low,daily_average_views,1501
+579,Tanya Roberts,B,Low,daily_average_views,1496
+580,Nurse Jackie,B,Unknown,daily_average_views,1495
+581,Saturday Night Fever,C,Low,daily_average_views,1495
+582,Nadine Macaluso,C,Low,daily_average_views,1493
+583,Groucho Marx,C,Mid,daily_average_views,1493
+584,Neil Sedaka,C,Mid,daily_average_views,1492
+585,Doubt (2008 film),C,Unknown,daily_average_views,1491
+586,Robin Givens,C,Unknown,daily_average_views,1487
+587,Scott Galloway (professor),C,Low,daily_average_views,1480
+588,Midnight Cowboy,C,Low,daily_average_views,1479
+589,Ashley Padilla,Start,Low,daily_average_views,1477
+590,Lee Radziwill,Start,Low,daily_average_views,1476
+591,Lehman Brothers,C,High,daily_average_views,1469
+592,1972–73 New York Knicks season,Stub,Low,daily_average_views,1469
+593,Madison Square Garden Sports,Start,Unknown,daily_average_views,1468
+594,Bryan Singer,C,Low,daily_average_views,1467
+595,Stacey Dash,C,Low,daily_average_views,1465
+596,Columbia Records,C,Low,daily_average_views,1457
+597,Dick Cavett,B,Low,daily_average_views,1457
+598,Larry King,B,Low,daily_average_views,1457
+599,Judd Hirsch,Start,Low,daily_average_views,1451
+600,Tony Bennett,GA,Low,daily_average_views,1450
+601,"Peter, Paul and Mary",C,Low,daily_average_views,1449
+602,Fran Lebowitz,B,Low,daily_average_views,1447
+603,Younger (TV series),C,Low,daily_average_views,1445
+604,King of New York,Start,Low,daily_average_views,1444
+605,Rear Window,C,Low,daily_average_views,1443
+606,Bonanno crime family,B,Mid,daily_average_views,1442
+607,Norman Rockwell,B,Low,daily_average_views,1440
+608,Blue Ivy Carter,C,Low,daily_average_views,1438
+609,List of tallest buildings in New York City,FL,High,daily_average_views,1438
+610,John G. Trump,B,Low,daily_average_views,1434
+611,Carlo Gambino,C,Mid,daily_average_views,1431
+612,Unfaithful (2002 film),B,Low,daily_average_views,1429
+613,Kathie Lee Gifford,C,Low,daily_average_views,1427
+614,Fatal Attraction,C,Low,daily_average_views,1425
+615,27 Dresses,Start,Low,daily_average_views,1424
+616,David Stern,C,Unknown,daily_average_views,1418
+617,And Just Like That...,Start,Low,daily_average_views,1416
+618,Andrew Giuliani,C,Low,daily_average_views,1415
+619,Lena Horne,C,Low,daily_average_views,1415
+620,Apollo Global Management,C,Low,daily_average_views,1407
+621,Gaby Hoffmann,C,Low,daily_average_views,1407
+622,Jack Cassidy,Start,Low,daily_average_views,1406
+623,Ella Fitzgerald,B,Mid,daily_average_views,1403
+624,Jackson Pollock,B,Mid,daily_average_views,1401
+625,Curly Howard,B,Unknown,daily_average_views,1401
+626,Maryanne Trump Barry,B,Low,daily_average_views,1399
+627,Forbes,C,Mid,daily_average_views,1395
+628,Oblivion (2013 film),C,Low,daily_average_views,1385
+629,Brennan Lee Mulligan,C,Low,daily_average_views,1385
+630,Sylvia Rhone,C,Low,daily_average_views,1382
+631,Dina Meyer,Start,Low,daily_average_views,1381
+632,Scott Baio,Start,Low,daily_average_views,1380
+633,Robert Trump,C,Low,daily_average_views,1378
+634,Al Sharpton,B,High,daily_average_views,1373
+635,Sophie's Choice (film),C,Low,daily_average_views,1373
+636,New York City Subway,GA,Top,daily_average_views,1372
+637,George Burns,C,Low,daily_average_views,1370
+638,Joe Gallo,Start,Low,daily_average_views,1368
+639,New York Stock Exchange,B,Top,daily_average_views,1368
+640,Cicely Tyson,B,Low,daily_average_views,1367
+641,Rikers Island,C,Mid,daily_average_views,1367
+642,Harvey Fierstein,C,Mid,daily_average_views,1365
+643,Casualties of the September 11 attacks,B,Mid,daily_average_views,1363
+644,New York Cosmos (1971–1985),GA,Mid,daily_average_views,1362
+645,Archie Panjabi,C,Low,daily_average_views,1362
+646,Sneako,C,Unknown,daily_average_views,1361
+647,2020 US Open – Men's singles,Start,Low,daily_average_views,1361
+648,Jason Gould,Start,Low,daily_average_views,1360
+649,Dianna Agron,GA,Low,daily_average_views,1356
+650,Billy Bush,C,Low,daily_average_views,1353
+651,Tab Hunter,C,Low,daily_average_views,1351
+652,Bleachers (band),C,Low,daily_average_views,1351
+653,Joy Behar,C,Low,daily_average_views,1347
+654,Emma Navarro,B,Low,daily_average_views,1341
+655,The Wiz (film),B,Low,daily_average_views,1341
+656,Lucchese crime family,B,Mid,daily_average_views,1335
+657,List of films based on Marvel Comics publications,List,Low,daily_average_views,1335
+658,New York Islanders,B,Low,daily_average_views,1332
+659,New York City Police Department,B,Top,daily_average_views,1329
+660,Merritt Wever,Start,Low,daily_average_views,1328
+661,Moe Howard,B,Low,daily_average_views,1327
+662,Barbara Bush (born 1981),Start,Low,daily_average_views,1327
+663,Live and Let Die (film),GA,Low,daily_average_views,1325
+664,Fun (band),C,Low,daily_average_views,1322
+665,Rosie Perez,C,Low,daily_average_views,1322
+666,Holt McCallany,Start,Low,daily_average_views,1321
+667,Skylar Astin,Start,Low,daily_average_views,1319
+668,The Daily Show,C,Low,daily_average_views,1316
+669,Patti Scialfa,Start,Low,daily_average_views,1316
+670,The View,GA,Low,daily_average_views,1313
+671,Mae West,B,High,daily_average_views,1308
+672,Herman Melville,B,Low,daily_average_views,1307
+673,NBCUniversal,B,High,daily_average_views,1305
+674,New York's 7th congressional district,List,Mid,daily_average_views,1302
+675,Burt Young,Start,Low,daily_average_views,1301
+676,Single White Female,Start,Low,daily_average_views,1298
+677,Chrysler Building,GA,Top,daily_average_views,1296
+678,Everybody Hates Chris,C,Low,daily_average_views,1294
+679,Bob Iger,B,Low,daily_average_views,1290
+680,Paul Reiser,C,Low,daily_average_views,1289
+681,Maurice Tempelsman,C,Low,daily_average_views,1286
+682,Charles Durning,Start,Low,daily_average_views,1286
+683,New York Penn Station,B,High,daily_average_views,1285
+684,Brooklyn Bridge,GA,Top,daily_average_views,1285
+685,Ja Rule,C,Low,daily_average_views,1284
+686,Nile Rodgers,C,Low,daily_average_views,1279
+687,Leslie Howard,C,Low,daily_average_views,1277
+688,New York University,B,High,daily_average_views,1274
+689,Birdman (film),B,Mid,daily_average_views,1273
+690,It's a Wonderful Life,B,Mid,daily_average_views,1273
+691,King Kong (2005 film),GA,Low,daily_average_views,1269
+692,Mark Epstein (property developer),C,Low,daily_average_views,1269
+693,Chabad,B,Mid,daily_average_views,1269
+694,1998–99 New York Knicks season,Stub,Low,daily_average_views,1269
+695,Mary Mallon,FA,Low,daily_average_views,1269
+696,AOL,B,Low,daily_average_views,1262
+697,Juilliard School,B,Mid,daily_average_views,1261
+698,Sony Music,C,Low,daily_average_views,1261
+699,The Secret Life of Walter Mitty (2013 film),C,Low,daily_average_views,1260
+700,Lance Henriksen,C,Unknown,daily_average_views,1255
+701,The Ronettes,C,Low,daily_average_views,1250
+702,American Express,B,Mid,daily_average_views,1248
+703,Big (film),C,Low,daily_average_views,1248
+704,Paris Is Burning (film),Start,Unknown,daily_average_views,1245
+705,List of mayors of New York City,List,High,daily_average_views,1242
+706,Cameron Winter,Start,Low,daily_average_views,1242
+707,Leonard Bernstein,B,Mid,daily_average_views,1240
+708,Ice Spice,B,Low,daily_average_views,1237
+709,Anthony Mason (basketball),Start,Unknown,daily_average_views,1233
+710,Arlo Guthrie,C,Low,daily_average_views,1233
+711,Armand Assante,Start,Low,daily_average_views,1233
+712,Elston Howard,C,Low,daily_average_views,1232
+713,Janet Yellen,B,Low,daily_average_views,1232
+714,Evelyn Nesbit,B,Low,daily_average_views,1228
+715,Martin Landau,C,Low,daily_average_views,1226
+716,Joseph Colombo,C,Low,daily_average_views,1225
+717,Studio 54,GA,Mid,daily_average_views,1224
+718,Elementary (TV series),B,Low,daily_average_views,1219
+719,Jessica Tisch,Start,Mid,daily_average_views,1217
+720,The Nanny,C,High,daily_average_views,1216
+721,William Zabka,C,Low,daily_average_views,1216
+722,JetBlue,B,Mid,daily_average_views,1214
+723,Sandy Koufax,FA,Low,daily_average_views,1214
+724,Babe Paley,C,Low,daily_average_views,1213
+725,Russell Simmons,Start,Low,daily_average_views,1212
+726,Hilaria Baldwin,B,Low,daily_average_views,1211
+727,Andrew Yang,C,Mid,daily_average_views,1211
+728,Limitless (film),C,Low,daily_average_views,1210
+729,Bokeem Woodbine,Start,Low,daily_average_views,1207
+730,Esai Morales,Start,Low,daily_average_views,1205
+731,Cara Buono,C,Low,daily_average_views,1203
+732,Morgan Stanley,B,Mid,daily_average_views,1201
+733,Jessica Tarlov,Start,Low,daily_average_views,1197
+734,Jeff Conaway,C,Low,daily_average_views,1192
+735,Relationship of Donald Trump and Jeffrey Epstein,C,Low,daily_average_views,1188
+736,Yankee Stadium,B,Top,daily_average_views,1187
+737,Sam Nivola,Start,Unknown,daily_average_views,1184
+738,Aaron Swartz,B,Low,daily_average_views,1179
+739,Jamie Hector,Start,Low,daily_average_views,1179
+740,Dan Bongino,C,Low,daily_average_views,1177
+741,Six Flags,B,Mid,daily_average_views,1177
+742,New York Liberty,C,Mid,daily_average_views,1176
+743,Geffen Records,Start,Low,daily_average_views,1176
+744,Candy Darling,B,Low,daily_average_views,1175
+745,1408 (film),C,Low,daily_average_views,1174
+746,Enchanted (film),GA,Low,daily_average_views,1171
+747,Frank Stallone,Start,Low,daily_average_views,1169
+748,13 Going on 30,C,Low,daily_average_views,1167
+749,Death Wish (1974 film),C,Low,daily_average_views,1165
+750,Louis Gossett Jr.,C,Low,daily_average_views,1165
+751,Gregory Scarpa Jr.,Start,Low,daily_average_views,1165
+752,False or misleading statements by Donald Trump,B,Low,daily_average_views,1165
+753,Jerry Nadler,C,Low,daily_average_views,1163
+754,The Real Housewives of New York City,C,Low,daily_average_views,1163
+755,Damien Dante Wayans,Stub,Unknown,daily_average_views,1162
+756,Empire State of Mind,GA,Mid,daily_average_views,1161
+757,All in the Family,C,Low,daily_average_views,1160
+758,Liza Colón-Zayas,C,Low,daily_average_views,1159
+759,Sal Mineo,B,Low,daily_average_views,1159
+760,Geraldo Rivera,Start,Low,daily_average_views,1156
+761,Metropolitan Museum of Art,B,Top,daily_average_views,1156
+762,Eva Amurri,C,Low,daily_average_views,1155
+763,William F. Buckley Jr.,B,Mid,daily_average_views,1153
+764,Dan Rather,B,Low,daily_average_views,1150
+765,Interpol (band),C,Low,daily_average_views,1150
+766,Lil' Kim,C,Low,daily_average_views,1149
+767,Cesar Romero,Start,Unknown,daily_average_views,1146
+768,Oliver & Company,B,Mid,daily_average_views,1145
+769,Sunny Hostin,C,Low,daily_average_views,1145
+770,Häagen-Dazs,B,Low,daily_average_views,1144
+771,Anthony Weiner,B,Mid,daily_average_views,1144
+772,Verizon,B,High,daily_average_views,1143
+773,Taxi (TV series),B,Low,daily_average_views,1142
+774,Barclays Center,C,Mid,daily_average_views,1138
+775,Knowing (film),B,Low,daily_average_views,1136
+776,Maggie Siff,Start,Low,daily_average_views,1133
+777,Love Story (1970 film),C,Low,daily_average_views,1133
+778,Carrie Hamilton,Start,Low,daily_average_views,1132
+779,Zoë Wanamaker,C,Low,daily_average_views,1129
+780,Brandon Flynn,Start,Low,daily_average_views,1129
+781,List of Mad Men episodes,List,Low,daily_average_views,1124
+782,Sarita Choudhury,C,Low,daily_average_views,1124
+783,Rod Steiger,FA,Low,daily_average_views,1122
+784,Talisa Soto,Start,Low,daily_average_views,1122
+785,Kit Culkin,Start,Low,daily_average_views,1120
+786,WeWork,B,Low,daily_average_views,1119
+787,Billy Eichner,Start,Low,daily_average_views,1119
+788,The French Connection (film),C,Low,daily_average_views,1118
+789,The Proposal (2009 film),GA,Low,daily_average_views,1117
+790,Martin Shkreli,B,Low,daily_average_views,1116
+791,John A. Gotti,C,Low,daily_average_views,1116
+792,Scott Rudin,B,Low,daily_average_views,1115
+793,Amanda Burden,C,Low,daily_average_views,1114
+794,Edie Sedgwick,C,Low,daily_average_views,1113
+795,Big Pun,Start,Low,daily_average_views,1113
+796,Gracie Mansion,GA,High,daily_average_views,1112
+797,Antonin Scalia,FA,Mid,daily_average_views,1110
+798,Bloomberg L.P.,C,Low,daily_average_views,1109
+799,Lucy DeVito,Start,Low,daily_average_views,1106
+800,Donald Trump and religion,C,Low,daily_average_views,1103
+801,The Night Of,Start,Unknown,daily_average_views,1103
+802,Dina Shihabi,Start,Low,daily_average_views,1102
+803,John Alite,C,Low,daily_average_views,1098
+804,Jack Kirby,GA,Low,daily_average_views,1097
+805,Moisés Arias,Start,Low,daily_average_views,1097
+806,Warner Music Group,C,Low,daily_average_views,1094
+807,Walter Becker,C,Low,daily_average_views,1094
+808,Kara Young (actress),Start,Low,daily_average_views,1094
+809,Morris Park Aerodrome,FA,Low,daily_average_views,1094
+810,Joel Schumacher,C,Low,daily_average_views,1093
+811,Nicholas Turturro,Start,Low,daily_average_views,1093
+812,Doctor Mike,C,Low,daily_average_views,1092
+813,New York Post,C,Mid,daily_average_views,1091
+814,Newark Liberty International Airport,GA,Low,daily_average_views,1091
+815,Debbie Gibson,B,High,daily_average_views,1090
+816,The Deuce (TV series),C,Low,daily_average_views,1089
+817,Tony Orlando,Start,Low,daily_average_views,1086
+818,The Women (2008 film),Start,Low,daily_average_views,1083
+819,Harlem,B,High,daily_average_views,1082
+820,Jim Jarmusch,Start,Low,daily_average_views,1080
+821,Alan Oppenheimer,Start,Low,daily_average_views,1079
+822,Jiah Khan,B,Low,daily_average_views,1076
+823,Duke Ellington,B,Mid,daily_average_views,1075
+824,George Gershwin,B,Mid,daily_average_views,1074
+825,Domenick Lombardozzi,Start,Low,daily_average_views,1072
+826,Bob Costas,C,Mid,daily_average_views,1072
+827,Astor family,Start,High,daily_average_views,1069
+828,Ed Sullivan,C,Low,daily_average_views,1069
+829,Marriage Story,B,Low,daily_average_views,1066
+830,Tammany Hall,B,High,daily_average_views,1066
+831,Terry Melcher,C,Unknown,daily_average_views,1063
+832,Carlito's Way,B,Low,daily_average_views,1054
+833,Tory Burch,GA,Mid,daily_average_views,1054
+834,Final Destination (film),GA,Low,daily_average_views,1051
+835,Bruno Kirby,Start,Low,daily_average_views,1051
+836,Milton Berle,C,Low,daily_average_views,1049
+837,Irene Cara,Start,Low,daily_average_views,1049
+838,Trans World Airlines,C,Low,daily_average_views,1049
+839,Ghostface Killah,C,Low,daily_average_views,1049
+840,DJ Spinderella,Start,Unknown,daily_average_views,1049
+841,Joel Rifkin,B,Low,daily_average_views,1048
+842,American Airlines Flight 587,GA,Mid,daily_average_views,1048
+843,Warriors (Lin-Manuel Miranda and Eisa Davis album),GA,Low,daily_average_views,1045
+844,Coyote Ugly,C,Low,daily_average_views,1043
+845,Lori Singer,Start,Low,daily_average_views,1042
+846,Ed Koch,C,High,daily_average_views,1040
+847,Diahann Carroll,C,Low,daily_average_views,1038
+848,Versant,Start,Low,daily_average_views,1038
+849,Coney Island,GA,Top,daily_average_views,1034
+850,Kramer vs. Kramer,C,Low,daily_average_views,1031
+851,Danielle Harris,C,Low,daily_average_views,1029
+852,Fiorello La Guardia,B,Top,daily_average_views,1027
+853,Mary Celeste,FA,Low,daily_average_views,1027
+854,The Cosby Show,B,Low,daily_average_views,1024
+855,Michael Penn,C,Low,daily_average_views,1024
+856,Authentic Brands Group,C,Low,daily_average_views,1022
+857,Robert Moses,B,High,daily_average_views,1021
+858,The Wall Street Journal,B,Mid,daily_average_views,1021
+859,Yo-Yo Ma,B,Low,daily_average_views,1019
+860,Sara Haines,Start,Low,daily_average_views,1018
+861,Julian Schnabel,C,Low,daily_average_views,1018
+862,Philip Morris International,C,Low,daily_average_views,1017
+863,Menachem Mendel Schneerson,B,Unknown,daily_average_views,1016
+864,Nancy Allen (actress),Start,Low,daily_average_views,1015
+865,Dan Hedaya,Start,Low,daily_average_views,1014
+866,Jane Street Capital,Start,Low,daily_average_views,1013
+867,Pose (TV series),C,Low,daily_average_views,1012
+868,Tovah Feldshuh,C,Low,daily_average_views,1012
+869,List of Friends episodes,List,Low,daily_average_views,1012
+870,Domino Kirke,Start,Low,daily_average_views,1011
+871,Shame (2011 film),C,Low,daily_average_views,1011
+872,Eddie Money,C,Low,daily_average_views,1010
+873,Anti-Defamation League,B,Low,daily_average_views,1008
+874,Tumblr,C,Low,daily_average_views,1002
+875,Gabourey Sidibe,C,Low,daily_average_views,1002
+876,Jean Stapleton,C,Low,daily_average_views,1001
+877,Bob Cousy,GA,Low,daily_average_views,1001
+878,Lee Strasberg,C,Mid,daily_average_views,998
+879,Essence Atkins,Start,Unknown,daily_average_views,998
+880,Times Square,B,Top,daily_average_views,997
+881,Lesley Gore,C,Low,daily_average_views,996
+882,Amanda Lepore,B,Low,daily_average_views,996
+883,Leni Klum,Start,Unknown,daily_average_views,995
+884,Jon Seda,Start,Low,daily_average_views,992
+885,The Late Show with Stephen Colbert,C,Mid,daily_average_views,992
+886,Langston Hughes,B,Low,daily_average_views,991
+887,Danny Aiello,Start,Low,daily_average_views,990
+888,Garry Marshall,C,Low,daily_average_views,990
+889,New Amsterdam (2018 TV series),C,Low,daily_average_views,990
+890,Henry James,C,Mid,daily_average_views,989
+891,Action Bronson,C,Low,daily_average_views,989
+892,List of Friends and Joey characters,C,Low,daily_average_views,988
+893,Jordan Matter,C,Low,daily_average_views,988
+894,2026 US Darts Masters,Start,Low,daily_average_views,987
+895,Sonny Franzese,B,Low,daily_average_views,986
+896,Dr. Luke,Start,Low,daily_average_views,985
+897,Tatyana Ali,C,Low,daily_average_views,983
+898,Clara Bow,B,Low,daily_average_views,982
+899,Anita Pallenberg,Start,Low,daily_average_views,981
+900,Super Bowl XLVIII,B,Mid,daily_average_views,980
+901,Salvatore Maranzano,C,Low,daily_average_views,978
+902,Ray Dalio,C,Low,daily_average_views,978
+903,Bill de Blasio,C,High,daily_average_views,977
+904,Ralph Bakshi,GA,Mid,daily_average_views,975
+905,Crocodile Dundee,C,Low,daily_average_views,974
+906,Daniel Chong,Start,Low,daily_average_views,973
+907,Terence Trent D'Arby,Start,Mid,daily_average_views,973
+908,Suleika Jaouad,B,Low,daily_average_views,972
+909,John Saxon,C,Low,daily_average_views,972
+910,Greenwich Village,B,Mid,daily_average_views,972
+911,Dick Van Patten,C,Low,daily_average_views,971
+912,Sara Rue,Start,Low,daily_average_views,971
+913,An American Tail,C,Low,daily_average_views,971
+914,Ghostbusters (2016 film),C,Low,daily_average_views,970
+915,Remy Ma,Start,Low,daily_average_views,969
+916,Nancy Spungen,Start,Low,daily_average_views,967
+917,Time (magazine),B,Top,daily_average_views,965
+918,Susan Hayward,B,Low,daily_average_views,964
+919,"Murder, Inc.",B,Mid,daily_average_views,964
+920,Saturday Night (2024 film),C,Low,daily_average_views,962
+921,Tony Gilroy,C,Low,daily_average_views,962
+922,Cyrus Grace Dunham,C,Low,daily_average_views,959
+923,Peter Berg,Start,Low,daily_average_views,959
+924,1993 World Trade Center bombing,B,High,daily_average_views,959
+925,Amityville murders,C,Low,daily_average_views,955
+926,John Ortiz,Start,Low,daily_average_views,952
+927,Gotham City,C,Low,daily_average_views,952
+928,Iliza Shlesinger,C,Low,daily_average_views,951
+929,Brooklyn Dodgers,B,Low,daily_average_views,951
+930,Murder of Kitty Genovese,B,High,daily_average_views,946
+931,Maria Bartiromo,B,Low,daily_average_views,945
+932,1984 New York City Subway shooting,GA,Mid,daily_average_views,945
+933,Charles Laughton,B,Low,daily_average_views,945
+934,New Amsterdam,C,High,daily_average_views,942
+935,Antonio Reynoso,Start,High,daily_average_views,940
+936,LaGuardia Airport,C,Top,daily_average_views,939
+937,Charlamagne tha God,Start,Low,daily_average_views,936
+938,NYPD Blue,C,Low,daily_average_views,935
+939,Ritchie Torres,B,Low,daily_average_views,935
+940,Robert Evans,C,Low,daily_average_views,934
+941,Coming to America,C,Low,daily_average_views,931
+942,Diff'rent Strokes,Start,Low,daily_average_views,931
+943,Inside Llewyn Davis,C,Low,daily_average_views,931
+944,Abe Vigoda,Start,Low,daily_average_views,930
+945,Dee Snider,C,Low,daily_average_views,930
+946,George A. Romero,B,Low,daily_average_views,927
+947,Tootsie,C,Low,daily_average_views,927
+948,Will McCormack,Start,Low,daily_average_views,926
+949,List of New York Knicks head coaches,FL,Low,daily_average_views,925
+950,Network (1976 film),B,Mid,daily_average_views,925
+951,The Apartment,C,Mid,daily_average_views,923
+952,Hustlers (film),C,Low,daily_average_views,922
+953,Dina Merrill,Start,Unknown,daily_average_views,922
+954,John Casablancas,Start,Low,daily_average_views,922
+955,Robert Desiderio,Stub,Low,daily_average_views,922
+956,Willie Mays,GA,Low,daily_average_views,921
+957,Lucas Hedges,Start,Low,daily_average_views,919
+958,Todd Phillips,C,Low,daily_average_views,917
+959,Passengers of the Titanic,B,Mid,daily_average_views,916
+960,Larry Silverstein,C,Low,daily_average_views,913
+961,Robert John Burke,Start,Low,daily_average_views,912
+962,Rob Base & DJ E-Z Rock,Start,Low,daily_average_views,910
+963,Joan Blondell,C,Low,daily_average_views,909
+964,Ramy Youssef,Start,Low,daily_average_views,909
+965,Chris Henchy,Stub,Unknown,daily_average_views,907
+966,Search Party (TV series),C,Low,daily_average_views,906
+967,Collapse of the World Trade Center,B,High,daily_average_views,906
+968,The Big Sick,C,Low,daily_average_views,905
+969,Klute,Start,Low,daily_average_views,905
+970,Yaphet Kotto,Start,Low,daily_average_views,905
+971,Jane Wickline,Start,Low,daily_average_views,905
+972,David Lander,Start,Low,daily_average_views,904
+973,Sam Robards,Start,Low,daily_average_views,900
+974,Ethel Merman,B,Low,daily_average_views,896
+975,The Other Guys,B,Low,daily_average_views,896
+976,Robert Downey Sr.,Start,Low,daily_average_views,896
+977,Flatiron Building,GA,High,daily_average_views,894
+978,Robert Alda,Start,Low,daily_average_views,890
+979,Associated Press,B,Low,daily_average_views,890
+980,West Side Story (1961 film),C,Mid,daily_average_views,889
+981,Weekend at Bernie's,Start,Low,daily_average_views,889
+982,Citigroup,B,Mid,daily_average_views,888
+983,Etika,FA,Low,daily_average_views,887
+984,The Trump Organization,B,Mid,daily_average_views,883
+985,Moonstruck,Start,Low,daily_average_views,879
+986,Emma Kenney,Start,Low,daily_average_views,878
+987,Triangle Shirtwaist Factory fire,B,Mid,daily_average_views,877
+988,Waka Flocka Flame,C,Low,daily_average_views,877
+989,Five-Percent Nation,C,Low,daily_average_views,877
+990,Ellis Island,GA,Top,daily_average_views,875
+991,Red Auerbach,C,Low,daily_average_views,875
+992,How to Be Single,Start,Low,daily_average_views,872
+993,Today (American TV program),B,High,daily_average_views,870
+994,Ben Gazzara,Start,Low,daily_average_views,870
+995,RKO Pictures,FA,Low,daily_average_views,869
+996,Liborio Bellomo,C,Low,daily_average_views,868
+997,Glenn Greenwald,B,Low,daily_average_views,868
+998,Paul Vario,C,Low,daily_average_views,865
+999,Carol Ann Susi,Start,Low,daily_average_views,865
+1000,Cannonball Run challenge,B,Low,daily_average_views,864
+1,New York Knicks,B,High,views,1469093
+2,Donald Trump,B,High,views,1421706
+3,Anne Hathaway,FA,Mid,views,1277480
+4,James Handy,C,Low,views,1089691
+5,Clive Davis,C,Low,views,779514
+6,Zohran Mamdani,B,High,views,773139
+7,Timothée Chalamet,GA,Low,views,758140
+8,Jennifer Lopez,B,Low,views,667478
+9,Taylor Swift,FA,Low,views,636779
+10,2026 NBA draft,List,Low,views,595771
+11,Alan Greenspan,B,Low,views,562070
+12,Jose Alvarado (basketball),C,Low,views,561471
+13,2026 NBA Finals,C,Low,views,551500
+14,Gilgo Beach serial killings,B,Low,views,509716
+15,Madonna,FA,Mid,views,493980
+16,Mel Brooks,B,Mid,views,435341
+17,Carmelo Anthony,B,Low,views,424907
+18,New York City,B,Top,views,424802
+19,Olivia Wilde,B,Mid,views,410295
+20,Bari Weiss,B,Low,views,410258
+21,Morena Baccarin,C,Low,views,407974
+22,The Boys (TV series),B,Low,views,374019
+23,Jeffrey Epstein,B,Mid,views,366036
+24,Darializa Avila Chevalier,C,Low,views,356145
+25,September 11 attacks,GA,Top,views,341006
+26,Melanie Martinez,C,Low,views,334999
+27,Andrea Mitchell,C,Low,views,334576
+28,Theodore Roosevelt,B,Top,views,332177
+29,Scarlett Johansson,FA,Mid,views,320101
+30,Anthony Bourdain,B,Low,views,304014
+31,Ben Stiller,B,Mid,views,298492
+32,Melania Trump,GA,Low,views,298333
+33,Sylvester Stallone,B,Mid,views,293837
+34,Jeremy Lin,GA,Low,views,291204
+35,A24,B,Low,views,283389
+36,National Basketball Association,C,Top,views,276747
+37,Eddie Murphy,B,Mid,views,263760
+38,John Lennon,FA,Mid,views,247503
+39,Jacqueline Kennedy Onassis,B,Low,views,245794
+40,Jeremy Allen White,GA,Low,views,245639
+41,Jennifer Aniston,B,Low,views,245095
+42,Kareem Abdul-Jabbar,B,Mid,views,244922
+43,Larry David,GA,Mid,views,237213
+44,Neil Diamond,C,Low,views,236812
+45,Robert De Niro,GA,Mid,views,232139
+46,Alexander Hamilton,GA,High,views,227923
+47,James Caan,C,Low,views,225908
+48,Alexandra Daddario,C,Low,views,222128
+49,Al Pacino,GA,High,views,219516
+50,Amanda Peet,C,Unknown,views,218620
+51,Jack Schlossberg,B,Low,views,212060
+52,Charlie Sheen,B,Low,views,210884
+53,Adam Sandler,B,Mid,views,209833
+54,Michael J. Fox,GA,Low,views,208888
+55,Michelle Trachtenberg,B,Low,views,207000
+56,Rob Reiner,B,Low,views,206265
+57,Caroline Kennedy,B,Low,views,204037
+58,Martin Scorsese,B,Mid,views,203430
+59,Brad Lander,C,Low,views,202622
+60,Law & Order: Special Victims Unit,C,Low,views,202152
+61,Jared Kushner,B,Mid,views,197778
+62,Teyana Taylor,C,Low,views,196683
+63,Sean Combs,GA,Mid,views,196418
+64,Ivana Trump,B,Mid,views,195178
+65,Mike Tyson,B,Mid,views,194791
+66,Brooklyn,B,Top,views,194590
+67,Madison Square Garden,B,High,views,194053
+68,Brooklyn Nets,C,Mid,views,192218
+69,Lady Gaga,FA,Low,views,191624
+70,Brooke Shields,B,Mid,views,191292
+71,Jerry Seinfeld,B,Low,views,189960
+72,Rama Duwaji,C,Low,views,189710
+73,Tom Steyer,C,Low,views,187750
+74,Jane Fonda,GA,Low,views,186846
+75,Midsommar,GA,Low,views,185817
+76,Donald Trump Jr.,C,Low,views,184977
+77,Deborah Ann Woll,C,Unknown,views,184781
+78,Barry Manilow,B,Mid,views,181281
+79,Priscilla Presley,B,Low,views,180286
+80,Titanic,B,Low,views,178639
+81,Lana Del Rey,B,Mid,views,178034
+82,Philip Seymour Hoffman,FA,Low,views,176037
+83,Alexandria Ocasio-Cortez,GA,High,views,175627
+84,Nikola Tesla,GA,Mid,views,174620
+85,Jay-Z,B,Mid,views,174421
+86,Larry Ellison,C,Mid,views,174054
+87,Stonewall riots,FA,High,views,173784
+88,Fred Trump,C,Low,views,171947
+89,Sarah Michelle Gellar,B,Mid,views,171212
+90,John Williams,B,Low,views,169967
+91,2025 NBA draft,List,Low,views,168903
+92,Stanley Kubrick,GA,Low,views,168739
+93,Claire Danes,B,Low,views,168035
+94,The Devil Wears Prada (film),GA,Low,views,167808
+95,Lena Dunham,B,Low,views,167381
+96,Uma Thurman,B,Low,views,166276
+97,Barron Trump,GA,Low,views,165448
+98,The Godfather,GA,Low,views,164980
+99,Matthew Broderick,C,Low,views,164474
+100,Alicia Keys,B,Mid,views,163625
+101,Harvey Weinstein,B,Mid,views,163207
+102,Ivanka Trump,GA,Low,views,163157
+103,Person of Interest (TV series),C,Low,views,161956
+104,Woody Allen,B,Mid,views,161638
+105,Cardi B,B,Low,views,161113
+106,Halsey (singer),B,Low,views,160857
+107,Dan Goldman,Start,Low,views,160542
+108,D4vd,C,Low,views,159352
+109,Andy Warhol,B,High,views,158669
+110,Alan Alda,C,Low,views,158533
+111,Lenny Kravitz,B,Mid,views,157742
+112,Robert Downey Jr.,FA,Mid,views,152783
+113,2025–26 New York Knicks season,Start,Low,views,152238
+114,Anne Bancroft,C,Low,views,152169
+115,Rockstar Games,C,Low,views,151856
+116,Luigi Mangione,B,Low,views,151083
+117,Marisa Tomei,B,Low,views,150012
+118,Liv Tyler,GA,Mid,views,144692
+119,Malcolm X,FA,High,views,144534
+120,Ethan Hawke,FA,Low,views,142119
+121,Wallace Shawn,C,Low,views,140835
+122,Ron Perlman,C,Low,views,140749
+123,Statue of Liberty,FA,Top,views,139098
+124,David Harbour,C,Low,views,138733
+125,Jerry Stiller,C,Low,views,138652
+126,ASAP Rocky,C,High,views,137507
+127,Tony Curtis,B,Low,views,137222
+128,John Turturro,C,Mid,views,137064
+129,Whoopi Goldberg,B,Low,views,136361
+130,Gregory Scarpa,C,Low,views,136256
+131,Al Capone,GA,Mid,views,136219
+132,J. Robert Oppenheimer,FA,Mid,views,135971
+133,Disco,B,High,views,135892
+134,Friends,GA,Mid,views,135759
+135,Alexis Ohanian,C,Low,views,135128
+136,50 Cent,C,Mid,views,134430
+137,Democratic Socialists of America,B,Low,views,134029
+138,Mad Men,B,Mid,views,133827
+139,Don Rickles,B,Low,views,133607
+140,Bebe Rexha,B,Low,views,132954
+141,Natasha Lyonne,B,Low,views,131513
+142,Jon Favreau,B,Low,views,131160
+143,Natasha Richardson,B,Low,views,130183
+144,Christopher Reeve,B,Low,views,129684
+145,Jordan Belfort,C,Low,views,129590
+146,2024 NBA draft,List,Low,views,128691
+147,Suits (American TV series),C,Low,views,128061
+148,Susan Sarandon,C,Low,views,127907
+149,The Notorious B.I.G.,FA,Mid,views,126622
+150,Ghislaine Maxwell,B,Low,views,126073
+151,Leah Remini,B,Low,views,123756
+152,Sigourney Weaver,C,Mid,views,123168
+153,Jesse Eisenberg,GA,Low,views,122837
+154,The New York Times,B,High,views,122426
+155,Dylan O'Brien,Start,Low,views,122375
+156,Nicki Minaj,B,Low,views,122196
+157,Lou Gehrig,B,Mid,views,121558
+158,Nia Long,C,Low,views,121184
+159,David Berkowitz,B,Mid,views,120436
+160,Trump family,B,Mid,views,118282
+161,Kyra Sedgwick,C,Mid,views,117878
+162,John Gotti,GA,Mid,views,117635
+163,Lindsay Lohan,GA,Mid,views,117420
+164,Charlie Murphy (actor),C,Low,views,117232
+165,Mia Sara,C,Low,views,117188
+166,Chester A. Arthur,FA,Mid,views,117115
+167,Miles Davis,B,Low,views,116457
+168,The Gilded Age (TV series),C,Mid,views,115997
+169,Tatiana Schlossberg,B,Low,views,115829
+170,Michael Bloomberg,B,Top,views,115135
+171,Humphrey Bogart,B,Low,views,114246
+172,Kiawentiio,Start,Low,views,113924
+173,Bea Arthur,C,Low,views,113571
+174,Melanie Griffith,C,Low,views,113351
+175,Todd Blanche,B,Low,views,113015
+176,New York Yankees,GA,Top,views,112756
+177,Keith David,C,Low,views,112733
+178,Emmy Rossum,C,Low,views,112674
+179,Herbert Hoover,C,Low,views,112401
+180,Law & Order,B,Low,views,112336
+181,Tiffany Trump,C,Low,views,111906
+182,Kieran Culkin,C,Low,views,110869
+183,Emilio Estevez,C,Low,views,110797
+184,Micah Lasher,Start,Low,views,110236
+185,Hank Azaria,GA,Low,views,110028
+186,Michael Rapaport,Start,Low,views,109858
+187,Adrien Brody,C,Low,views,108406
+188,Marty Reisman,Start,Low,views,106718
+189,Lauren Bacall,B,Mid,views,105420
+190,Saoirse Ronan,B,Low,views,105160
+191,Lin-Manuel Miranda,B,Mid,views,104827
+192,Aaron Sorkin,FA,Mid,views,104539
+193,Neil deGrasse Tyson,B,Mid,views,104375
+194,Joan Baez,B,Low,views,104272
+195,Chevy Chase,B,Low,views,104154
+196,Manhattan,C,Top,views,104120
+197,One Night Only (2026 film),Start,Low,views,103621
+198,Rosie O'Donnell,B,Mid,views,103374
+199,Frank Lucas,C,Low,views,103139
+200,Richard Dreyfuss,C,Low,views,102853
+201,Bernie Madoff,B,Low,views,102515
+202,Adriano Espaillat,C,High,views,102143
+203,Rita Hayworth,B,Low,views,102100
+204,Laura Linney,B,Mid,views,100922
+205,Ron Jeremy,B,Low,views,100898
+206,Jimmy Fallon,C,Mid,views,100840
+207,David Benioff,B,Low,views,100737
+208,Seinfeld,B,Mid,views,100704
+209,Stephen A. Smith,B,Low,views,100368
+210,Stan Lee,B,Low,views,99830
+211,Debbie Harry,B,Low,views,99298
+212,Roy Cohn,GA,Low,views,99095
+213,Sex and the City,B,Mid,views,98902
+214,How I Met Your Mother,B,Low,views,98670
+215,Maggie Haberman,C,Low,views,98534
+216,David Duchovny,B,Low,views,98290
+217,Cyndi Lauper,B,Low,views,98156
+218,Rosario Dawson,B,Low,views,98084
+219,Jean-Michel Basquiat,GA,High,views,97954
+220,The Wolf of Wall Street (2013 film),GA,Low,views,97930
+221,BlackRock,B,Low,views,97693
+222,Requiem for a Dream,GA,Low,views,97683
+223,Tony Awards,B,Low,views,97554
+224,Arthur Miller,B,High,views,96552
+225,Julia Garner,C,Low,views,95973
+226,Lou Reed,B,Low,views,95774
+227,Jon Stewart,B,Low,views,95558
+228,Taxi Driver,B,Mid,views,95072
+229,Goodfellas,B,High,views,94639
+230,American Psycho (film),C,Low,views,94335
+231,Cuba Gooding Jr.,C,Low,views,94269
+232,Eleanor Roosevelt,C,Low,views,94239
+233,Sarah Hyland,C,Low,views,94056
+234,Lucky Luciano,B,Mid,views,93787
+235,Vera Wang,B,Low,views,93497
+236,Mark David Chapman,B,Low,views,92680
+237,Fat Joe,B,Low,views,91477
+238,Phil Spector,C,Low,views,91435
+239,Patty Duke,B,Low,views,91419
+240,Lorraine Bracco,C,Low,views,91353
+241,Anna Delvey,GA,Low,views,91083
+242,Bill Maher,B,Low,views,90593
+243,The Devil's Advocate (1997 film),C,Low,views,90447
+244,Anthony Perkins,B,Low,views,90409
+245,Anora,C,Low,views,90268
+246,Paul Dano,C,Low,views,90189
+247,Rhea Perlman,B,Low,views,90165
+248,World Trade Center (1973–2001),GA,Top,views,89121
+249,Carole King,B,Low,views,89041
+250,Awkwafina,B,Low,views,89036
+251,Take-Two Interactive,B,Low,views,88603
+252,Remember Me (2010 film),Start,Low,views,88452
+253,New York Giants,B,High,views,88226
+254,Derek Jeter,FA,Mid,views,88133
+255,Judd Apatow,B,Low,views,88008
+256,Kerry Washington,C,Low,views,87809
+257,Rudy Giuliani,C,High,views,87155
+258,Sammy Davis Jr.,B,Low,views,86564
+259,30 Rock,GA,Mid,views,86442
+260,Empire State Building,GA,Top,views,86254
+261,Havana Rose Liu,Start,Low,views,86252
+262,Jimmy Kimmel,B,Low,views,85922
+263,Wayne Knight,Start,Low,views,85562
+264,Ms. Rachel,C,Low,views,85384
+265,Kim Wayans,C,Low,views,85213
+266,Lyle and Erik Menendez,B,Mid,views,85107
+267,David Schwimmer,C,Low,views,84696
+268,Peggy Lipton,C,Low,views,84535
+269,Henry Winkler,GA,High,views,84352
+270,David Cassidy,C,Low,views,84030
+271,Joss Whedon,B,High,views,84000
+272,LL Cool J,C,Low,views,83798
+273,Angela Bassett,B,Low,views,82990
+274,Salman Rushdie,B,Mid,views,82947
+275,Caitríona Balfe,B,Low,views,82928
+276,Joan Rivers,B,Mid,views,82754
+277,Fox News,C,Mid,views,82233
+278,Alyssa Milano,B,Low,views,82177
+279,Mary Tyler Moore,B,Low,views,81216
+280,Debra Messing,B,Low,views,81194
+281,Mickey Rooney,B,Low,views,80938
+282,Abigail Breslin,C,Low,views,80837
+283,Eugene O'Neill,B,Low,views,80743
+284,Judy Sheindlin,B,Low,views,80712
+285,The Great Gatsby,FA,Top,views,80621
+286,Girls (TV series),C,Mid,views,80392
+287,Isaac Asimov,B,Low,views,80353
+288,West Side Story (2021 film),GA,Low,views,80315
+289,Smile 2,Start,Low,views,80150
+290,Nickelodeon,C,Low,views,79781
+291,The Marvelous Mrs. Maisel,C,Low,views,79609
+292,Billy the Kid,B,Low,views,79363
+293,Eric Trump,C,Low,views,79332
+294,Spider-Man (2002 film),GA,Mid,views,79329
+295,Nick Kroll,C,Low,views,78773
+296,John Wick (film),FA,Low,views,78695
+297,Sara Bareilles,B,Low,views,78628
+298,Lamar Odom,B,Low,views,78610
+299,Christa Miller,Start,Low,views,78475
+300,Gambino crime family,B,Mid,views,78325
+301,Barbie Ferreira,C,Low,views,78324
+302,The Exorcist,GA,Low,views,78245
+303,The Girl on the Train (2016 film),C,Low,views,78028
+304,The Irishman,GA,Low,views,77637
+305,Boroughs of New York City,C,Top,views,77282
+306,Anne Meara,C,Low,views,77194
+307,J. P. Morgan,B,Unknown,views,76981
+308,Killing of Brian Thompson,B,Low,views,76764
+309,Mira Sorvino,C,Low,views,76645
+310,Marsha P. Johnson,GA,Mid,views,76393
+311,Warner Bros. Discovery,B,Mid,views,76208
+312,Nas,B,Mid,views,76183
+313,Julius and Ethel Rosenberg,B,Low,views,76004
+314,Megalopolis (film),B,Low,views,76004
+315,Julia Stiles,B,Low,views,75966
+316,Calvin Klein,C,Mid,views,75919
+317,Hakeem Jeffries,C,Low,views,75863
+318,Stockard Channing,B,Low,views,75754
+319,Cooper Hoffman,Start,Low,views,75537
+320,Michael Burry,C,Low,views,75508
+321,New York Mets,B,Top,views,75411
+322,Mayor of New York City,C,High,views,75240
+323,Jessica Seinfeld,C,Low,views,75053
+324,2025 New York City mayoral election,B,High,views,74955
+325,Disappearance of Etan Patz,B,Mid,views,74911
+326,Estelle Getty,C,Low,views,74805
+327,Nasdaq,B,Low,views,74541
+328,Léon: The Professional,B,Low,views,74374
+329,Lil Peep,B,Low,views,74320
+330,Margin Call,GA,Low,views,74225
+331,John C. McGinley,C,Low,views,73798
+332,Brooklyn Nine-Nine,C,Low,views,73262
+333,Kim Cattrall,B,Low,views,73128
+334,Michael McKean,C,Low,views,73043
+335,Cooke Maroney,Start,Low,views,72790
+336,Sean Hannity,B,Low,views,72530
+337,JPMorgan Chase,C,Mid,views,72333
+338,Rodney Dangerfield,C,Low,views,72249
+339,Ming Xi,Start,Low,views,72112
+340,Burt Lancaster,C,Mid,views,72008
+341,New York metropolitan area,C,High,views,71411
+342,The Phantom of the Opera (1986 musical),B,Mid,views,71235
+343,Rachel Sennott,C,Low,views,71185
+344,Fox Broadcasting Company,C,High,views,70931
+345,Michael K. Williams,C,Low,views,70853
+346,US Airways Flight 1549,C,Mid,views,70603
+347,Anna Wintour,GA,Mid,views,70599
+348,A Complete Unknown,C,Low,views,70509
+349,Talking Heads,B,Mid,views,70493
+350,Frankie Grande,C,Low,views,70453
+351,Kate Spade,B,Low,views,70310
+352,Topher Grace,Start,Low,views,70240
+353,MF Doom,GA,Low,views,69966
+354,Five Families,C,Mid,views,69769
+355,Richard Kuklinski,C,Low,views,69558
+356,Bugsy Siegel,B,Low,views,69281
+357,This Is Us,C,Low,views,69148
+358,Carl Reiner,C,Low,views,68921
+359,Lily Rabe,C,Low,views,68359
+360,Blackstone Inc.,C,Low,views,68292
+361,Amy Ryan,C,Low,views,68243
+362,Fred Trump Jr.,Start,Low,views,68088
+363,F. Scott Fitzgerald,GA,Low,views,67960
+364,Munich (2005 film),B,Low,views,67820
+365,Robin Byrd,Start,Low,views,67730
+366,12 Angry Men,B,Low,views,67620
+367,Do the Right Thing,C,Mid,views,67476
+368,Lori Loughlin,B,Low,views,67457
+369,Jessica Walter,C,Mid,views,67442
+370,Anthony Fauci,B,High,views,67223
+371,Jackie Gleason,B,Low,views,67144
+372,Uncut Gems,Start,Low,views,67041
+373,Joker: Folie à Deux,B,Low,views,66447
+374,Judge Judy,B,Low,views,66142
+375,Jamie Dimon,B,Low,views,65890
+376,Donald Trump sexual misconduct allegations,B,Low,views,65875
+377,Pete Seeger,B,Low,views,65760
+378,Murder of John Lennon,GA,Low,views,65755
+379,Peter Fonda,C,Low,views,65131
+380,Once Upon a Time in America,C,Low,views,65087
+381,Annabella Sciorra,C,Low,views,64944
+382,One World Trade Center,GA,Top,views,64941
+383,Rory Culkin,Start,Low,views,64824
+384,Jenifer Lewis,C,Low,views,64558
+385,Martha Plimpton,B,Low,views,64451
+386,Jonah Falcon,C,Low,views,64279
+387,New York Rangers,GA,Top,views,64210
+388,Pamela Adlon,B,Low,views,64138
+389,Ramones,GA,Low,views,64072
+390,American Gangster (film),GA,Low,views,64057
+391,New York's 12th congressional district,C,Mid,views,64032
+392,RZA,B,Low,views,63809
+393,Tony Danza,C,Low,views,63807
+394,Ally Sheedy,C,Low,views,63745
+395,Metta Sandiford-Artest,B,Low,views,63388
+396,Billy Magnussen,Start,Low,views,63135
+397,Richard Lewis (comedian),C,Low,views,63128
+398,Genovese crime family,B,Mid,views,63036
+399,Billy Crystal,B,Mid,views,62946
+400,Black Swan (film),GA,Low,views,62902
+401,Simon & Garfunkel,GA,Low,views,62856
+402,American Airlines,B,Mid,views,62767
+403,Lola Tung,C,Low,views,62682
+404,Joe Anders,Start,Low,views,62671
+405,Colin Powell,B,Low,views,62528
+406,Drea de Matteo,Start,Unknown,views,62405
+407,Columbia University,B,High,views,62371
+408,New York's 13th congressional district,C,Mid,views,62273
+409,New York Jets,B,Top,views,61997
+410,List of Mad Men characters,List,Low,views,61683
+411,Foreigner (band),C,Low,views,61527
+412,Henry Hill,C,Low,views,61475
+413,John F. Kennedy International Airport,C,Top,views,61211
+414,Ruth Bader Ginsburg,GA,Low,views,61129
+415,Ronnie Spector,C,Low,views,61104
+416,A Cure for Wellness,C,Low,views,61021
+417,The Bronx,B,Top,views,60579
+418,Lucy Boynton,B,Low,views,60546
+419,Bumpy Johnson,Start,High,views,60534
+420,Ol' Dirty Bastard,C,Low,views,60434
+421,Blue Bloods,C,Low,views,60059
+422,Jeremy Piven,C,Low,views,59802
+423,Anthony Ramos,Start,Low,views,59796
+424,Emira D'Spain,Start,Low,views,59768
+425,Long Island,B,High,views,59694
+426,Hip-hop,B,High,views,59680
+427,Robert Durst,C,Low,views,59658
+428,HBO,B,Low,views,59580
+429,Griselda Blanco,C,Low,views,59324
+430,A Bronx Tale,Start,Low,views,59227
+431,US Open (tennis),C,Mid,views,59104
+432,Vincent Gigante,C,Mid,views,58915
+433,John Cassavetes,C,Mid,views,58872
+434,Azealia Banks,B,Low,views,58752
+435,MTV,B,Mid,views,58644
+436,Frank Grillo,C,Unknown,views,58627
+437,Lea Michele,B,Low,views,58578
+438,Ghostbusters,FA,Low,views,58504
+439,Adam Yauch,Start,Low,views,58323
+440,Gloria Vanderbilt,B,Mid,views,58113
+441,Bobby Darin,B,Low,views,57748
+442,Hannah Arendt,GA,Low,views,57716
+443,Ving Rhames,C,Low,views,57615
+444,Howard Stern,B,Mid,views,57585
+445,Robert Vaughn,C,Low,views,57529
+446,Sammy Gravano,B,Low,views,57512
+447,The Little Prince,B,Low,views,57507
+448,2 Broke Girls,B,Low,views,57468
+449,Penny Marshall,B,Low,views,57451
+450,Crispin Glover,B,Low,views,57381
+451,"Hell's Kitchen, Manhattan",B,High,views,57357
+452,Central Park jogger case,B,Low,views,57079
+453,Estelle Harris,Start,Low,views,56706
+454,French Montana,B,Low,views,56564
+455,Andrew Cuomo,B,High,views,56452
+456,Cynthia Nixon,B,Low,views,56387
+457,The Amazing Spider-Man (film),GA,Low,views,56309
+458,Castle (TV series),C,Mid,views,56185
+459,Alex Rodriguez,B,Mid,views,56134
+460,Suzanne Pleshette,B,Low,views,55985
+461,NBC,B,Low,views,55970
+462,David Geffen,B,Unknown,views,55908
+463,Broadway theatre,B,High,views,55809
+464,Andy Kaufman,C,Low,views,55464
+465,Dog Day Afternoon,GA,Mid,views,55420
+466,DC Comics,C,Low,views,55349
+467,I Am Legend (film),GA,Mid,views,55318
+468,Predestination (film),C,Low,views,55212
+469,Matlock (2024 TV series),Start,Low,views,55193
+470,Linda Lovelace,B,Low,views,55192
+471,Edna Cintrón,Start,Low,views,55154
+472,Cruel Intentions,Start,Unknown,views,55089
+473,Rosemary's Baby (film),C,Mid,views,55064
+474,Talia Balsam,Start,Low,views,54744
+475,Abby Elliott,C,Low,views,54320
+476,Charlie Day,Start,Unknown,views,54276
+477,Fiona Apple,B,Low,views,54233
+478,Freddie Prinze,Start,Low,views,54193
+479,New York City FC,B,Low,views,53967
+480,Ric Ocasek,C,Low,views,53953
+481,Swizz Beatz,C,Low,views,53753
+482,Jon Cryer,GA,Low,views,53636
+483,Breakfast at Tiffany's (film),C,Low,views,53605
+484,Lady Bird (film),B,Low,views,53592
+485,Nora Ephron,B,Low,views,53553
+486,Yasiin Bey,B,Mid,views,53359
+487,The Producers (1967 film),C,Low,views,53286
+488,Geese (band),Start,Low,views,53273
+489,Glengarry Glen Ross (film),B,Low,views,53262
+490,Goldman Sachs,B,High,views,53013
+491,Chazz Palminteri,Start,Low,views,52992
+492,Michael Franzese,B,Low,views,52876
+493,Pop Smoke,B,Mid,views,52642
+494,Sophia Lillis,Start,Unknown,views,52539
+495,Queens,C,Top,views,52519
+496,Eric Adams,B,High,views,52422
+497,Josh Peck,Start,Low,views,52269
+498,Barbara Bush,FA,Low,views,52265
+499,Nancy Reagan,B,Mid,views,52251
+500,List of ticker-tape parades in New York City,List,Mid,views,52200
+501,Curtis Sliwa,B,Low,views,51863
+502,Power (TV series),C,Low,views,51686
+503,Devon Aoki,Start,Low,views,51499
+504,Eli Wallach,B,Low,views,51379
+505,American Airlines Flight 11,FA,High,views,51351
+506,How to Lose a Guy in 10 Days,C,Low,views,51304
+507,Rent (musical),B,Low,views,51236
+508,Oliver Stone,B,Low,views,51179
+509,Veronica Lake,B,Low,views,51137
+510,Ferdinand Marcos,B,Low,views,51086
+511,Noah Baumbach,C,Mid,views,50921
+512,Amy Schumer,B,Low,views,50919
+513,Harry Belafonte,C,Low,views,50911
+514,Pan Am,B,Mid,views,50896
+515,George Kennedy,C,Low,views,50804
+516,New York's 10th congressional district,List,Mid,views,50676
+517,Keith Haring,B,Low,views,50658
+518,MS NOW,B,Low,views,50645
+519,6ix9ine,B,Low,views,50637
+520,Paul Sorvino,C,Low,views,50459
+521,Harlem Globetrotters,C,Low,views,50259
+522,Colombo crime family,C,Mid,views,49640
+523,Sara Dylan,C,Low,views,49634
+524,Wall Street crash of 1929,B,Top,views,49544
+525,Will Peltz,Start,Low,views,49471
+526,Ace Frehley,C,Low,views,49394
+527,Roosevelt family,C,Low,views,49342
+528,Marvel Comics,C,Mid,views,49228
+529,Dean Winters,C,Low,views,49220
+530,Alex Wolff,Start,Low,views,49154
+531,J. D. Salinger,C,Mid,views,48927
+532,Dom DeLuise,B,Low,views,48715
+533,List of video games published by Rockstar Games,List,Low,views,48538
+534,John Jacob Astor IV,C,Low,views,48466
+535,John Mahoney,C,Low,views,48402
+536,Gossip Girl,B,Mid,views,48395
+537,James Burke (gangster),C,Low,views,48294
+538,Sleepless in Seattle,Start,Low,views,48228
+539,Stephen Sondheim,B,High,views,48076
+540,Jurnee Smollett,C,Low,views,47821
+541,Killing of Jordan Neely,B,Low,views,47724
+542,Paul Castellano,C,Mid,views,47670
+543,Chuck Connors,C,Low,views,47668
+544,Maria Callas,B,Low,views,47398
+545,Escape from New York,C,Mid,views,47338
+546,Bethenny Frankel,B,Low,views,47318
+547,Mary J. Blige,B,Mid,views,47206
+548,Rolling Stone,B,Mid,views,46995
+549,Sully (film),B,Mid,views,46945
+550,Will & Grace,B,Mid,views,46845
+551,James Cagney,B,Mid,views,46832
+552,Carroll O'Connor,B,Low,views,46821
+553,Ghost (1990 film),C,Low,views,46726
+554,Regis Philbin,B,Low,views,46452
+555,The Amazing Spider-Man 2,GA,Low,views,46448
+556,Lake Bell,B,Low,views,46338
+557,Busta Rhymes,B,Mid,views,46241
+558,Ken Burns,B,Low,views,46049
+559,Melissa Leo,C,Low,views,46023
+560,The Affair (TV series),C,Low,views,45966
+561,Precious (film),GA,Low,views,45939
+562,New York City synagogue tunnel incident,Start,Low,views,45939
+563,René Auberjonois,C,Low,views,45861
+564,Staten Island,B,Top,views,45808
+565,Robert Loggia,C,Low,views,45803
+566,Consuelo Vanderbilt,B,Mid,views,45795
+567,West Side Story,B,Low,views,45765
+568,Edward Burns,Start,Low,views,45736
+569,The Dictator,C,Low,views,45719
+570,Death of Jeffrey Epstein,GA,Low,views,45704
+571,Highest 2 Lowest,Start,Low,views,45700
+572,Central Park,GA,Top,views,45596
+573,Steve Witkoff,C,Mid,views,45387
+574,Billy Dee Williams,C,Low,views,45333
+575,Dominic Chianese,Start,Unknown,views,45312
+576,Lillo Brancato,C,Low,views,45171
+577,Marc Jacobs,C,Low,views,45107
+578,David Horowitz (consumer advocate),Start,Low,views,45051
+579,Tanya Roberts,B,Low,views,44897
+580,Nurse Jackie,B,Unknown,views,44877
+581,Saturday Night Fever,C,Low,views,44851
+582,Nadine Macaluso,C,Low,views,44816
+583,Groucho Marx,C,Mid,views,44804
+584,Neil Sedaka,C,Mid,views,44787
+585,Doubt (2008 film),C,Unknown,views,44730
+586,Robin Givens,C,Unknown,views,44621
+587,Scott Galloway (professor),C,Low,views,44405
+588,Midnight Cowboy,C,Low,views,44385
+589,Ashley Padilla,Start,Low,views,44323
+590,Lee Radziwill,Start,Low,views,44292
+591,Lehman Brothers,C,High,views,44089
+592,1972–73 New York Knicks season,Stub,Low,views,44085
+593,Madison Square Garden Sports,Start,Unknown,views,44068
+594,Bryan Singer,C,Low,views,44016
+595,Stacey Dash,C,Low,views,43968
+596,Columbia Records,C,Low,views,43738
+597,Dick Cavett,B,Low,views,43733
+598,Larry King,B,Low,views,43720
+599,Judd Hirsch,Start,Low,views,43532
+600,Tony Bennett,GA,Low,views,43503
+601,"Peter, Paul and Mary",C,Low,views,43488
+602,Fran Lebowitz,B,Low,views,43428
+603,Younger (TV series),C,Low,views,43361
+604,King of New York,Start,Low,views,43329
+605,Rear Window,C,Low,views,43300
+606,Bonanno crime family,B,Mid,views,43260
+607,Norman Rockwell,B,Low,views,43216
+608,Blue Ivy Carter,C,Low,views,43167
+609,List of tallest buildings in New York City,FL,High,views,43158
+610,John G. Trump,B,Low,views,43037
+611,Carlo Gambino,C,Mid,views,42956
+612,Unfaithful (2002 film),B,Low,views,42890
+613,Kathie Lee Gifford,C,Low,views,42821
+614,Fatal Attraction,C,Low,views,42769
+615,27 Dresses,Start,Low,views,42745
+616,David Stern,C,Unknown,views,42564
+617,And Just Like That...,Start,Low,views,42506
+618,Andrew Giuliani,C,Low,views,42466
+619,Lena Horne,C,Low,views,42452
+620,Apollo Global Management,C,Low,views,42235
+621,Gaby Hoffmann,C,Low,views,42214
+622,Jack Cassidy,Start,Low,views,42208
+623,Ella Fitzgerald,B,Mid,views,42119
+624,Jackson Pollock,B,Mid,views,42055
+625,Curly Howard,B,Unknown,views,42040
+626,Maryanne Trump Barry,B,Low,views,41979
+627,Forbes,C,Mid,views,41864
+628,Oblivion (2013 film),C,Low,views,41566
+629,Brennan Lee Mulligan,C,Low,views,41551
+630,Sylvia Rhone,C,Low,views,41468
+631,Dina Meyer,Start,Low,views,41439
+632,Scott Baio,Start,Low,views,41409
+633,Robert Trump,C,Low,views,41368
+634,Al Sharpton,B,High,views,41213
+635,Sophie's Choice (film),C,Low,views,41196
+636,New York City Subway,GA,Top,views,41172
+637,George Burns,C,Low,views,41113
+638,Joe Gallo,Start,Low,views,41056
+639,New York Stock Exchange,B,Top,views,41045
+640,Cicely Tyson,B,Low,views,41029
+641,Rikers Island,C,Mid,views,41010
+642,Harvey Fierstein,C,Mid,views,40956
+643,Casualties of the September 11 attacks,B,Mid,views,40908
+644,New York Cosmos (1971–1985),GA,Mid,views,40875
+645,Archie Panjabi,C,Low,views,40867
+646,Sneako,C,Unknown,views,40857
+647,2020 US Open – Men's singles,Start,Low,views,40831
+648,Jason Gould,Start,Low,views,40803
+649,Dianna Agron,GA,Low,views,40698
+650,Billy Bush,C,Low,views,40591
+651,Tab Hunter,C,Low,views,40554
+652,Bleachers (band),C,Low,views,40546
+653,Joy Behar,C,Low,views,40439
+654,Emma Navarro,B,Low,views,40253
+655,The Wiz (film),B,Low,views,40247
+656,Lucchese crime family,B,Mid,views,40068
+657,List of films based on Marvel Comics publications,List,Low,views,40055
+658,New York Islanders,B,Low,views,39977
+659,New York City Police Department,B,Top,views,39885
+660,Merritt Wever,Start,Low,views,39851
+661,Moe Howard,B,Low,views,39822
+662,Barbara Bush (born 1981),Start,Low,views,39821
+663,Live and Let Die (film),GA,Low,views,39758
+664,Fun (band),C,Low,views,39678
+665,Rosie Perez,C,Low,views,39665
+666,Holt McCallany,Start,Low,views,39642
+667,Skylar Astin,Start,Low,views,39582
+668,The Daily Show,C,Low,views,39506
+669,Patti Scialfa,Start,Low,views,39486
+670,The View,GA,Low,views,39413
+671,Mae West,B,High,views,39249
+672,Herman Melville,B,Low,views,39211
+673,NBCUniversal,B,High,views,39175
+674,New York's 7th congressional district,List,Mid,views,39072
+675,Burt Young,Start,Low,views,39034
+676,Single White Female,Start,Low,views,38956
+677,Chrysler Building,GA,Top,views,38887
+678,Everybody Hates Chris,C,Low,views,38822
+679,Bob Iger,B,Low,views,38728
+680,Paul Reiser,C,Low,views,38692
+681,Maurice Tempelsman,C,Low,views,38601
+682,Charles Durning,Start,Low,views,38600
+683,New York Penn Station,B,High,views,38561
+684,Brooklyn Bridge,GA,Top,views,38557
+685,Ja Rule,C,Low,views,38526
+686,Nile Rodgers,C,Low,views,38395
+687,Leslie Howard,C,Low,views,38335
+688,New York University,B,High,views,38229
+689,Birdman (film),B,Mid,views,38209
+690,It's a Wonderful Life,B,Mid,views,38204
+691,King Kong (2005 film),GA,Low,views,38098
+692,Mark Epstein (property developer),C,Low,views,38098
+693,Chabad,B,Mid,views,38085
+694,1998–99 New York Knicks season,Stub,Low,views,38084
+695,Mary Mallon,FA,Low,views,38082
+696,AOL,B,Low,views,37860
+697,Juilliard School,B,Mid,views,37837
+698,Sony Music,C,Low,views,37834
+699,The Secret Life of Walter Mitty (2013 film),C,Low,views,37805
+700,Lance Henriksen,C,Unknown,views,37650
+701,The Ronettes,C,Low,views,37500
+702,American Express,B,Mid,views,37454
+703,Big (film),C,Low,views,37445
+704,Paris Is Burning (film),Start,Unknown,views,37354
+705,List of mayors of New York City,List,High,views,37277
+706,Cameron Winter,Start,Low,views,37274
+707,Leonard Bernstein,B,Mid,views,37208
+708,Ice Spice,B,Low,views,37131
+709,Anthony Mason (basketball),Start,Unknown,views,37016
+710,Arlo Guthrie,C,Low,views,36999
+711,Armand Assante,Start,Low,views,36997
+712,Elston Howard,C,Low,views,36974
+713,Janet Yellen,B,Low,views,36962
+714,Evelyn Nesbit,B,Low,views,36846
+715,Martin Landau,C,Low,views,36804
+716,Joseph Colombo,C,Low,views,36767
+717,Studio 54,GA,Mid,views,36735
+718,Elementary (TV series),B,Low,views,36599
+719,Jessica Tisch,Start,Mid,views,36515
+720,The Nanny,C,High,views,36507
+721,William Zabka,C,Low,views,36493
+722,JetBlue,B,Mid,views,36449
+723,Sandy Koufax,FA,Low,views,36442
+724,Babe Paley,C,Low,views,36414
+725,Russell Simmons,Start,Low,views,36360
+726,Hilaria Baldwin,B,Low,views,36351
+727,Andrew Yang,C,Mid,views,36334
+728,Limitless (film),C,Low,views,36310
+729,Bokeem Woodbine,Start,Low,views,36233
+730,Esai Morales,Start,Low,views,36171
+731,Cara Buono,C,Low,views,36101
+732,Morgan Stanley,B,Mid,views,36037
+733,Jessica Tarlov,Start,Low,views,35939
+734,Jeff Conaway,C,Low,views,35777
+735,Relationship of Donald Trump and Jeffrey Epstein,C,Low,views,35642
+736,Yankee Stadium,B,Top,views,35631
+737,Sam Nivola,Start,Unknown,views,35521
+738,Aaron Swartz,B,Low,views,35389
+739,Jamie Hector,Start,Low,views,35373
+740,Dan Bongino,C,Low,views,35320
+741,Six Flags,B,Mid,views,35317
+742,New York Liberty,C,Mid,views,35309
+743,Geffen Records,Start,Low,views,35303
+744,Candy Darling,B,Low,views,35278
+745,1408 (film),C,Low,views,35240
+746,Enchanted (film),GA,Low,views,35137
+747,Frank Stallone,Start,Low,views,35079
+748,13 Going on 30,C,Low,views,35016
+749,Death Wish (1974 film),C,Low,views,34979
+750,Louis Gossett Jr.,C,Low,views,34975
+751,Gregory Scarpa Jr.,Start,Low,views,34963
+752,False or misleading statements by Donald Trump,B,Low,views,34960
+753,Jerry Nadler,C,Low,views,34915
+754,The Real Housewives of New York City,C,Low,views,34907
+755,Damien Dante Wayans,Stub,Unknown,views,34882
+756,Empire State of Mind,GA,Mid,views,34832
+757,All in the Family,C,Low,views,34826
+758,Liza Colón-Zayas,C,Low,views,34778
+759,Sal Mineo,B,Low,views,34773
+760,Geraldo Rivera,Start,Low,views,34698
+761,Metropolitan Museum of Art,B,Top,views,34685
+762,Eva Amurri,C,Low,views,34660
+763,William F. Buckley Jr.,B,Mid,views,34592
+764,Dan Rather,B,Low,views,34527
+765,Interpol (band),C,Low,views,34505
+766,Lil' Kim,C,Low,views,34472
+767,Cesar Romero,Start,Unknown,views,34409
+768,Oliver & Company,B,Mid,views,34361
+769,Sunny Hostin,C,Low,views,34358
+770,Häagen-Dazs,B,Low,views,34344
+771,Anthony Weiner,B,Mid,views,34326
+772,Verizon,B,High,views,34306
+773,Taxi (TV series),B,Low,views,34275
+774,Barclays Center,C,Mid,views,34143
+775,Knowing (film),B,Low,views,34102
+776,Maggie Siff,Start,Low,views,34014
+777,Love Story (1970 film),C,Low,views,34007
+778,Carrie Hamilton,Start,Low,views,33989
+779,Zoë Wanamaker,C,Low,views,33897
+780,Brandon Flynn,Start,Low,views,33890
+781,List of Mad Men episodes,List,Low,views,33729
+782,Sarita Choudhury,C,Low,views,33725
+783,Rod Steiger,FA,Low,views,33684
+784,Talisa Soto,Start,Low,views,33682
+785,Kit Culkin,Start,Low,views,33606
+786,WeWork,B,Low,views,33585
+787,Billy Eichner,Start,Low,views,33577
+788,The French Connection (film),C,Low,views,33553
+789,The Proposal (2009 film),GA,Low,views,33534
+790,Martin Shkreli,B,Low,views,33506
+791,John A. Gotti,C,Low,views,33486
+792,Scott Rudin,B,Low,views,33475
+793,Amanda Burden,C,Low,views,33449
+794,Edie Sedgwick,C,Low,views,33418
+795,Big Pun,Start,Low,views,33391
+796,Gracie Mansion,GA,High,views,33373
+797,Antonin Scalia,FA,Mid,views,33317
+798,Bloomberg L.P.,C,Low,views,33282
+799,Lucy DeVito,Start,Low,views,33197
+800,Donald Trump and religion,C,Low,views,33101
+801,The Night Of,Start,Unknown,views,33091
+802,Dina Shihabi,Start,Low,views,33083
+803,John Alite,C,Low,views,32959
+804,Jack Kirby,GA,Low,views,32939
+805,Moisés Arias,Start,Low,views,32927
+806,Warner Music Group,C,Low,views,32836
+807,Walter Becker,C,Low,views,32836
+808,Kara Young (actress),Start,Low,views,32832
+809,Morris Park Aerodrome,FA,Low,views,32825
+810,Joel Schumacher,C,Low,views,32817
+811,Nicholas Turturro,Start,Low,views,32799
+812,Doctor Mike,C,Low,views,32760
+813,New York Post,C,Mid,views,32757
+814,Newark Liberty International Airport,GA,Low,views,32739
+815,Debbie Gibson,B,High,views,32705
+816,The Deuce (TV series),C,Low,views,32688
+817,Tony Orlando,Start,Low,views,32593
+818,The Women (2008 film),Start,Low,views,32511
+819,Harlem,B,High,views,32487
+820,Jim Jarmusch,Start,Low,views,32421
+821,Alan Oppenheimer,Start,Low,views,32399
+822,Jiah Khan,B,Low,views,32290
+823,Duke Ellington,B,Mid,views,32255
+824,George Gershwin,B,Mid,views,32246
+825,Domenick Lombardozzi,Start,Low,views,32166
+826,Bob Costas,C,Mid,views,32161
+827,Astor family,Start,High,views,32098
+828,Ed Sullivan,C,Low,views,32076
+829,Marriage Story,B,Low,views,32005
+830,Tammany Hall,B,High,views,31995
+831,Terry Melcher,C,Unknown,views,31892
+832,Carlito's Way,B,Low,views,31640
+833,Tory Burch,GA,Mid,views,31624
+834,Final Destination (film),GA,Low,views,31549
+835,Bruno Kirby,Start,Low,views,31547
+836,Milton Berle,C,Low,views,31481
+837,Irene Cara,Start,Low,views,31481
+838,Trans World Airlines,C,Low,views,31476
+839,Ghostface Killah,C,Low,views,31476
+840,DJ Spinderella,Start,Unknown,views,31471
+841,Joel Rifkin,B,Low,views,31464
+842,American Airlines Flight 587,GA,Mid,views,31462
+843,Warriors (Lin-Manuel Miranda and Eisa Davis album),GA,Low,views,31378
+844,Coyote Ugly,C,Low,views,31318
+845,Lori Singer,Start,Low,views,31279
+846,Ed Koch,C,High,views,31207
+847,Diahann Carroll,C,Low,views,31167
+848,Versant,Start,Low,views,31160
+849,Coney Island,GA,Top,views,31030
+850,Kramer vs. Kramer,C,Low,views,30941
+851,Danielle Harris,C,Low,views,30870
+852,Fiorello La Guardia,B,Top,views,30813
+853,Mary Celeste,FA,Low,views,30812
+854,The Cosby Show,B,Low,views,30739
+855,Michael Penn,C,Low,views,30724
+856,Authentic Brands Group,C,Low,views,30665
+857,Robert Moses,B,High,views,30643
+858,The Wall Street Journal,B,Mid,views,30630
+859,Yo-Yo Ma,B,Low,views,30573
+860,Sara Haines,Start,Low,views,30557
+861,Julian Schnabel,C,Low,views,30548
+862,Philip Morris International,C,Low,views,30519
+863,Menachem Mendel Schneerson,B,Unknown,views,30506
+864,Nancy Allen (actress),Start,Low,views,30458
+865,Dan Hedaya,Start,Low,views,30442
+866,Jane Street Capital,Start,Low,views,30400
+867,Pose (TV series),C,Low,views,30383
+868,Tovah Feldshuh,C,Low,views,30365
+869,List of Friends episodes,List,Low,views,30361
+870,Domino Kirke,Start,Low,views,30359
+871,Shame (2011 film),C,Low,views,30358
+872,Eddie Money,C,Low,views,30326
+873,Anti-Defamation League,B,Low,views,30256
+874,Tumblr,C,Low,views,30065
+875,Gabourey Sidibe,C,Low,views,30064
+876,Jean Stapleton,C,Low,views,30031
+877,Bob Cousy,GA,Low,views,30030
+878,Lee Strasberg,C,Mid,views,29969
+879,Essence Atkins,Start,Unknown,views,29943
+880,Times Square,B,Top,views,29926
+881,Lesley Gore,C,Low,views,29909
+882,Amanda Lepore,B,Low,views,29889
+883,Leni Klum,Start,Unknown,views,29862
+884,Jon Seda,Start,Low,views,29784
+885,The Late Show with Stephen Colbert,C,Mid,views,29770
+886,Langston Hughes,B,Low,views,29732
+887,Danny Aiello,Start,Low,views,29726
+888,Garry Marshall,C,Low,views,29726
+889,New Amsterdam (2018 TV series),C,Low,views,29719
+890,Henry James,C,Mid,views,29692
+891,Action Bronson,C,Low,views,29684
+892,List of Friends and Joey characters,C,Low,views,29656
+893,Jordan Matter,C,Low,views,29644
+894,2026 US Darts Masters,Start,Low,views,29626
+895,Sonny Franzese,B,Low,views,29585
+896,Dr. Luke,Start,Low,views,29564
+897,Tatyana Ali,C,Low,views,29502
+898,Clara Bow,B,Low,views,29461
+899,Anita Pallenberg,Start,Low,views,29440
+900,Super Bowl XLVIII,B,Mid,views,29422
+901,Salvatore Maranzano,C,Low,views,29356
+902,Ray Dalio,C,Low,views,29344
+903,Bill de Blasio,C,High,views,29327
+904,Ralph Bakshi,GA,Mid,views,29264
+905,Crocodile Dundee,C,Low,views,29249
+906,Daniel Chong,Start,Low,views,29211
+907,Terence Trent D'Arby,Start,Mid,views,29191
+908,Suleika Jaouad,B,Low,views,29174
+909,John Saxon,C,Low,views,29172
+910,Greenwich Village,B,Mid,views,29164
+911,Dick Van Patten,C,Low,views,29151
+912,Sara Rue,Start,Low,views,29141
+913,An American Tail,C,Low,views,29135
+914,Ghostbusters (2016 film),C,Low,views,29124
+915,Remy Ma,Start,Low,views,29073
+916,Nancy Spungen,Start,Low,views,29011
+917,Time (magazine),B,Top,views,28950
+918,Susan Hayward,B,Low,views,28942
+919,"Murder, Inc.",B,Mid,views,28920
+920,Saturday Night (2024 film),C,Low,views,28880
+921,Tony Gilroy,C,Low,views,28863
+922,Cyrus Grace Dunham,C,Low,views,28798
+923,Peter Berg,Start,Low,views,28796
+924,1993 World Trade Center bombing,B,High,views,28784
+925,Amityville murders,C,Low,views,28655
+926,John Ortiz,Start,Low,views,28574
+927,Gotham City,C,Low,views,28568
+928,Iliza Shlesinger,C,Low,views,28556
+929,Brooklyn Dodgers,B,Low,views,28538
+930,Murder of Kitty Genovese,B,High,views,28384
+931,Maria Bartiromo,B,Low,views,28368
+932,1984 New York City Subway shooting,GA,Mid,views,28361
+933,Charles Laughton,B,Low,views,28355
+934,New Amsterdam,C,High,views,28287
+935,Antonio Reynoso,Start,High,views,28217
+936,LaGuardia Airport,C,Top,views,28197
+937,Charlamagne tha God,Start,Low,views,28086
+938,NYPD Blue,C,Low,views,28073
+939,Ritchie Torres,B,Low,views,28063
+940,Robert Evans,C,Low,views,28042
+941,Coming to America,C,Low,views,27952
+942,Diff'rent Strokes,Start,Low,views,27944
+943,Inside Llewyn Davis,C,Low,views,27939
+944,Abe Vigoda,Start,Low,views,27921
+945,Dee Snider,C,Low,views,27918
+946,George A. Romero,B,Low,views,27836
+947,Tootsie,C,Low,views,27816
+948,Will McCormack,Start,Low,views,27780
+949,List of New York Knicks head coaches,FL,Low,views,27769
+950,Network (1976 film),B,Mid,views,27762
+951,The Apartment,C,Mid,views,27694
+952,Hustlers (film),C,Low,views,27688
+953,Dina Merrill,Start,Unknown,views,27686
+954,John Casablancas,Start,Low,views,27670
+955,Robert Desiderio,Stub,Low,views,27667
+956,Willie Mays,GA,Low,views,27641
+957,Lucas Hedges,Start,Low,views,27590
+958,Todd Phillips,C,Low,views,27533
+959,Passengers of the Titanic,B,Mid,views,27487
+960,Larry Silverstein,C,Low,views,27412
+961,Robert John Burke,Start,Low,views,27374
+962,Rob Base & DJ E-Z Rock,Start,Low,views,27315
+963,Joan Blondell,C,Low,views,27299
+964,Ramy Youssef,Start,Low,views,27270
+965,Chris Henchy,Stub,Unknown,views,27217
+966,Search Party (TV series),C,Low,views,27192
+967,Collapse of the World Trade Center,B,High,views,27180
+968,The Big Sick,C,Low,views,27170
+969,Klute,Start,Low,views,27160
+970,Yaphet Kotto,Start,Low,views,27159
+971,Jane Wickline,Start,Low,views,27155
+972,David Lander,Start,Low,views,27142
+973,Sam Robards,Start,Low,views,27015
+974,Ethel Merman,B,Low,views,26906
+975,The Other Guys,B,Low,views,26903
+976,Robert Downey Sr.,Start,Low,views,26892
+977,Flatiron Building,GA,High,views,26826
+978,Robert Alda,Start,Low,views,26720
+979,Associated Press,B,Low,views,26716
+980,West Side Story (1961 film),C,Mid,views,26688
+981,Weekend at Bernie's,Start,Low,views,26683
+982,Citigroup,B,Mid,views,26662
+983,Etika,FA,Low,views,26626
+984,The Trump Organization,B,Mid,views,26518
+985,Moonstruck,Start,Low,views,26371
+986,Emma Kenney,Start,Low,views,26358
+987,Triangle Shirtwaist Factory fire,B,Mid,views,26324
+988,Waka Flocka Flame,C,Low,views,26318
+989,Five-Percent Nation,C,Low,views,26313
+990,Ellis Island,GA,Top,views,26267
+991,Red Auerbach,C,Low,views,26265
+992,How to Be Single,Start,Low,views,26162
+993,Today (American TV program),B,High,views,26126
+994,Ben Gazzara,Start,Low,views,26115
+995,RKO Pictures,FA,Low,views,26075
+996,Liborio Bellomo,C,Low,views,26048
+997,Glenn Greenwald,B,Low,views,26045
+998,Paul Vario,C,Low,views,25979
+999,Carol Ann Susi,Start,Low,views,25952
+1000,Cannonball Run challenge,B,Low,views,25920

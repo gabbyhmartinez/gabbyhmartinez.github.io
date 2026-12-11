@@ -62,8 +62,8 @@
           <li><a href="#cc2"><div class="menu-line"><span class="dish">Building charts</span><span class="leader"></span><span class="tag">Charts 3 and 4</span></div></a></li>
           <li><a href="#cc3"><div class="menu-line"><span class="dish">Policy debate</span><span class="leader"></span><span class="tag">Charts 5 and 6</span></div></a></li>
           <li><a href="#cc4"><div class="menu-line"><span class="dish">Replication</span><span class="leader"></span><span class="tag">Charts 7 and 8</span></div></a></li>
-          <li><a href="#cc5"><div class="menu-line"><span class="dish">APIs and scraping</span><span class="leader"></span><span class="tag">Chart 9</span></div></a></li>
-          <li><a href="#cc6"><div class="menu-line"><span class="dish">UK devolution dashboard</span><span class="leader"></span><span class="tag">Coming soon</span></div></a></li>
+          <li><a href="#cc5"><div class="menu-line"><span class="dish">APIs and scraping</span><span class="leader"></span><span class="tag">Charts 9 and 10</span></div></a></li>
+          <li><a href="#cc6"><div class="menu-line"><span class="dish">UK devolution dashboard</span><span class="leader"></span><span class="tag">Charts 11 to 16</span></div></a></li>
           <li><a href="#cc7"><div class="menu-line"><span class="dish">Maps</span><span class="leader"></span><span class="tag">Coming soon</span></div></a></li>
         </ul>
       </div>
@@ -204,18 +204,69 @@
     </section>
 
     <!-- ===================== CC5 ===================== -->
-    <section class="panel flip" data-tone="latte" id="cc5" aria-labelledby="chart9-title">
+    <section class="panel" data-tone="latte" id="cc5" aria-labelledby="chart9-title">
       <div class="panel-grid">
         <div class="panel-text">
           <p class="panel-kicker">Coding Challenge 5: Accessing data through an API and scraping</p>
-          <h2 id="chart9-title">Chart 9: API chart</h2>
+          <h2 id="chart9-title">Chart 9: Inflation, live from the World Bank API</h2>
           <p class="panel-lead">
             This task practices displaying a chart built from an API and a chart built from scraped data.
           </p>
+          <p class="takeaway">
+            Chart 9 asks the World Bank's API for annual inflation in the UK, US, Germany and Japan every time
+            the page loads. Prices jumped in all four around 2022, while Japan spent much of the period near zero.
+          </p>
         </div>
-        <!-- When Chart 9 is ready: replace this box with <figure class="chart-card" id="Location9"></figure>
-             and add { id: "Location9", spec: "your_file.json" } to the charts list in the script at the bottom. -->
-        <p class="coming-soon"><strong>Chart in progress.</strong><br>The API chart will appear here once it is finished.</p>
+
+        <div class="api-column">
+          <figure class="chart-card" id="Location9"></figure>
+
+          <div class="api-notes">
+            <h3>How this API call works</h3>
+            <dl>
+              <dt>Base URL</dt>
+              <dd><code>https://api.worldbank.org/v2/</code></dd>
+
+              <dt>What the call needs</dt>
+              <dd>
+                A path with the countries (ISO codes separated by semicolons) and the indicator code:
+                <code>country/GBR;USA;DEU;JPN/indicator/FP.CPI.TOTL.ZG</code>.
+                Then query parameters: <code>format=json</code> (otherwise it returns XML),
+                <code>date=2000:2024</code> (the year range) and <code>per_page=200</code> (so all 100 rows come back on one page).
+              </dd>
+
+              <dt>What comes back</dt>
+              <dd>
+                JSON, but not tidy straight away. It is a two-item array: the first item is page metadata,
+                the second is the list of records. Each record has one country-year value, but the country sits in a
+                nested object and the year is text, so the chart reads the second item and converts both.
+                Missing years come back as null and are filtered out.
+              </dd>
+
+              <dt>Full URL used in the chart</dt>
+              <dd><code class="url">https://api.worldbank.org/v2/country/GBR;USA;DEU;JPN/indicator/FP.CPI.TOTL.ZG?format=json&amp;date=2000:2024&amp;per_page=200</code></dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CC5 (scraper) ===================== -->
+    <section class="panel" data-tone="foam" aria-labelledby="chart10-title">
+      <div class="panel-grid">
+        <div class="panel-text">
+          <p class="panel-kicker">Coding Challenge 5: Accessing data through an API and scraping</p>
+          <h2 id="chart10-title">Chart 10: The most viewed NYC pages on Wikipedia</h2>
+          <!-- TODO: replace YOUR_COLAB_LINK with the public share link, then edit the comment below in your own words (25 words max) -->
+          <p class="takeaway">
+            I scraped Wikipedia's NYC Popular pages table with requests and pandas, cleaned the view counts and reshaped them to long format.
+          </p>
+          <p class="source-note">
+            <a href="YOUR_COLAB_LINK">Open the Google Colab notebook</a> |
+            <a href="https://en.wikipedia.org/wiki/Wikipedia:WikiProject_New_York_City/Popular_pages">Data source</a>
+          </p>
+        </div>
+        <figure class="chart-card" id="Location10"></figure>
       </div>
     </section>
 
@@ -223,10 +274,28 @@
     <section class="panel" data-tone="espresso" id="cc6" aria-labelledby="cc6-title">
       <div class="panel-grid">
         <div class="panel-text">
-          <p class="panel-kicker">Coding Challenge 6</p>
-          <h2 id="cc6-title">Loops: building a UK devolution dashboard</h2>
+          <p class="panel-kicker">Coding Challenge 6: Loops</p>
+          <h2 id="cc6-title">Charts 11 to 16: UK devolution dashboard</h2>
+          <p class="panel-lead">
+            This task builds a dashboard of six charts, using loops to download the data and to draw the charts.
+          </p>
+          <p class="takeaway">
+            Devolution gives Scotland, Wales, Northern Ireland and some English areas their own decision-makers.
+            I compared how many working-age people claim unemployment-related benefits in six of these places.
+          </p>
+          <p><a class="button" href="DevolutionDashboard.html">Open the dashboard</a></p>
         </div>
-        <p class="coming-soon"><strong>Coming soon.</strong><br>The dashboard will be added after this task.</p>
+
+        <figure class="chart-card">
+          <ul class="menu place-list" aria-label="The six places on the dashboard">
+            <li><div class="menu-line"><span class="dish">Scotland</span><span class="leader"></span><span class="tag">Devolved nation</span></div></li>
+            <li><div class="menu-line"><span class="dish">Wales</span><span class="leader"></span><span class="tag">Devolved nation</span></div></li>
+            <li><div class="menu-line"><span class="dish">Northern Ireland</span><span class="leader"></span><span class="tag">Devolved nation</span></div></li>
+            <li><div class="menu-line"><span class="dish">Greater Manchester</span><span class="leader"></span><span class="tag">English combined authority</span></div></li>
+            <li><div class="menu-line"><span class="dish">West Midlands</span><span class="leader"></span><span class="tag">English combined authority</span></div></li>
+            <li><div class="menu-line"><span class="dish">Liverpool City Region</span><span class="leader"></span><span class="tag">English combined authority</span></div></li>
+          </ul>
+        </figure>
       </div>
     </section>
 
@@ -259,7 +328,9 @@
       { id: "Location5", spec: "mentalhealth_drugs.json" },
       { id: "Location6", spec: "WHO_mental_health.json" },
       { id: "Location7", spec: "pop_recreated.json" },
-      { id: "Location8", spec: "pop_new.json" }
+      { id: "Location8", spec: "pop_new.json" },
+      { id: "Location9", spec: "api_inflation.json" },
+      { id: "Location10", spec: "scraped_nyc_pages.json" }
     ];
 
     // Scales a finished chart down to fit its card (never larger than its natural size).

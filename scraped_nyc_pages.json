@@ -1,0 +1,131 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Top 20 most viewed NYC-related Wikipedia pages, scraped from the WikiProject New York City Popular pages report.",
+  "title": {
+    "text": "Most viewed NYC-related Wikipedia pages",
+    "subtitle": "Top 20 by page views. Scraped from WikiProject New York City's Popular pages report.",
+    "anchor": "start",
+    "font": "Fraunces",
+    "fontSize": 18,
+    "subtitleFont": "Karla",
+    "subtitleFontSize": 12,
+    "subtitleColor": "#6B5648",
+    "color": "#3A2A20"
+  },
+  "width": 420,
+  "height": 440,
+  "background": "#FBF7EF",
+  "data": {
+    "url": "nyc_popular_pages.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "rank": "number",
+        "value": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "filter": "datum.metric == 'views'"
+    },
+    {
+      "calculate": "toNumber(datum.value)",
+      "as": "views"
+    },
+    {
+      "calculate": "toNumber(datum.rank)",
+      "as": "rankNum"
+    },
+    {
+      "filter": "isValid(datum.views) && datum.rankNum <= 20"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#1F6B4F",
+        "cornerRadiusEnd": 2
+      },
+      "encoding": {
+        "y": {
+          "field": "page",
+          "type": "nominal",
+          "sort": "-x",
+          "title": null,
+          "axis": {
+            "labelLimit": 220
+          }
+        },
+        "x": {
+          "field": "views",
+          "type": "quantitative",
+          "title": "Page views in June 2026",
+          "axis": {
+            "format": "~s"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "page",
+            "title": "Page"
+          },
+          {
+            "field": "views",
+            "title": "Views",
+            "format": ","
+          },
+          {
+            "field": "rankNum",
+            "title": "Rank in report"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 4,
+        "color": "#3A2A20",
+        "fontSize": 11
+      },
+      "encoding": {
+        "y": {
+          "field": "page",
+          "type": "nominal",
+          "sort": "-x"
+        },
+        "x": {
+          "field": "views",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "views",
+          "type": "quantitative",
+          "format": ","
+        }
+      }
+    }
+  ],
+  "config": {
+    "font": "Karla",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#6B5648",
+      "titleColor": "#3A2A20",
+      "gridColor": "#E6D9C3",
+      "domainColor": "#CDB99C",
+      "tickColor": "#CDB99C"
+    }
+  },
+  "padding": {
+    "left": 5,
+    "right": 60,
+    "top": 5,
+    "bottom": 5
+  }
+}

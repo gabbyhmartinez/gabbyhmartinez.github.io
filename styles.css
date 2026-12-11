@@ -573,3 +573,50 @@
 @media (prefers-reduced-motion: reduce) {
   .panel { position: relative; top: auto !important; }
 }
+/* ---------- API notes (Chart 9 and any other chart that needs a written description) ---------- */
+.api-column { min-width: 0; display: grid; gap: 1.25rem; }
+.api-notes { padding-top: 1rem; border-top: 1px solid var(--panel-rule); }
+.panel .api-notes h3 {
+  margin: 0 0 0.6rem;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: var(--panel-fg);
+}
+.api-notes dl { margin: 0; display: grid; gap: 0.2rem; font-size: 0.95rem; line-height: 1.5; }
+.api-notes dt { font-weight: 700; color: var(--panel-fg); margin-top: 0.5rem; }
+.api-notes dd { margin: 0; color: var(--panel-soft); }
+.api-notes code {
+  padding: 0.1rem 0.35rem;
+  background: rgba(251, 247, 239, 0.6);
+  border-radius: 3px;
+  font-size: 0.88em;
+  overflow-wrap: anywhere;
+}
+.api-notes code.url { display: block; padding: 0.5rem 0.6rem; }
+
+
+/* ---------- Devolution dashboard page (DevolutionDashboard.html) ---------- */
+main.dashboard { max-width: 74rem; padding-bottom: 3rem; }
+.back-link { margin: 1.75rem 0 0; }
+.dash-kicker { margin: 1.5rem 0 0; color: var(--emerald); font-weight: 700; font-size: 0.95rem; }
+.dashboard .page-title { margin-top: 0.25rem; }
+.dash-lead { font-family: var(--serif); font-size: 1.25rem; line-height: 1.5; max-width: 44rem; }
+.dash-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2.5rem 0;
+}
+.dash-grid .chart-card { background: #FBF7EF; }
+.dash-notes { padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.dash-notes h2 { font-family: var(--serif); font-weight: 500; font-size: 1.5rem; margin: 0 0 0.75rem; }
+.dash-notes p { color: var(--espresso-soft); }
+@media (max-width: 980px) { .dash-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 620px) { .dash-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Button and place list inside a stacking panel ---------- */
+.panel .button { background: var(--panel-fg); color: var(--panel-bg); }
+.panel .button:hover { background: var(--strawberry); color: var(--cream); text-decoration: none; }
+.place-list li { padding: 0.8rem 0.5rem; }
+.place-list .menu-line { color: var(--espresso); }

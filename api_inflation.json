@@ -1,0 +1,77 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Annual consumer price inflation for the UK, US, Germany and Japan, pulled live from the World Bank API.",
+  "title": {
+    "text": "Inflation in four major economies, 2000 to 2024",
+    "subtitle": "Annual change in consumer prices (%). Source: World Bank, loaded live from its API.",
+    "anchor": "start",
+    "font": "Fraunces",
+    "fontSize": 18,
+    "subtitleFont": "Karla",
+    "subtitleFontSize": 12,
+    "subtitleColor": "#6B5648",
+    "color": "#3A2A20"
+  },
+  "width": 560,
+  "height": 340,
+  "background": "#FBF7EF",
+  "data": {
+    "url": "https://api.worldbank.org/v2/country/GBR;USA;DEU;JPN/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2024&per_page=200",
+    "format": { "type": "json", "property": "1" }
+  },
+  "transform": [
+    { "filter": "datum.value != null" },
+    { "calculate": "toNumber(datum.date)", "as": "year" },
+    { "calculate": "datum.country.value", "as": "countryName" }
+  ],
+  "layer": [
+    {
+      "mark": { "type": "rule", "color": "#CDB99C", "strokeDash": [4, 4] },
+      "encoding": { "y": { "datum": 0 } }
+    },
+    {
+      "mark": { "type": "line", "strokeWidth": 2.5, "interpolate": "monotone" },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "title": null,
+          "axis": { "format": "d", "tickCount": 6 },
+          "scale": { "domain": [2000, 2024] }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": "Annual inflation (%)"
+        },
+        "color": {
+          "field": "countryName",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": ["United Kingdom", "United States", "Germany", "Japan"],
+            "range": ["#B8283F", "#3A2A20", "#1F6B4F", "#B07A3C"]
+          },
+          "legend": { "orient": "bottom", "symbolType": "stroke", "symbolStrokeWidth": 3 }
+        },
+        "tooltip": [
+          { "field": "countryName", "title": "Country" },
+          { "field": "year", "title": "Year", "format": "d" },
+          { "field": "value", "title": "Inflation (%)", "format": ".1f" }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "font": "Karla",
+    "view": { "stroke": null },
+    "axis": {
+      "labelColor": "#6B5648",
+      "titleColor": "#3A2A20",
+      "gridColor": "#E6D9C3",
+      "domainColor": "#CDB99C",
+      "tickColor": "#CDB99C"
+    },
+    "legend": { "labelColor": "#3A2A20", "labelFontSize": 12 }
+  }
+}
