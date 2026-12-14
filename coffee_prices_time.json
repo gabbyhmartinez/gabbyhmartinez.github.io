@@ -1,0 +1,340 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "UK median menu price of a latte, cappuccino and flat white, 2017 to 2026.",
+  "title": {
+    "text": "The price of a coffee in the UK",
+    "subtitle": "Median menu price, 2017 to 2026 (2026 is January to August). Source: LSE Growth Lab, AutoCPI.",
+    "anchor": "start",
+    "font": "Fraunces",
+    "fontSize": 18,
+    "color": "#3A2A20",
+    "subtitleFont": "Karla",
+    "subtitleFontSize": 12,
+    "subtitleColor": "#6B5648"
+  },
+  "width": 480,
+  "height": 300,
+  "background": "#FBF7EF",
+  "padding": {
+    "left": 5,
+    "right": 110,
+    "top": 5,
+    "bottom": 5
+  },
+  "data": {
+    "url": "data/menu/coffee_prices.csv"
+  },
+  "transform": [
+    {
+      "filter": "datum.itl1_id == 'UK'"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "line",
+        "strokeWidth": 2.5
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative",
+          "title": null,
+          "axis": {
+            "format": "d",
+            "tickMinStep": 1
+          },
+          "scale": {
+            "domain": [
+              2017,
+              2026
+            ]
+          }
+        },
+        "y": {
+          "field": "median_price",
+          "type": "quantitative",
+          "title": "Median price (\u00a3)",
+          "scale": {
+            "zero": false,
+            "domain": [
+              2.2,
+              4.2
+            ]
+          },
+          "axis": {
+            "format": ".2f",
+            "tickCount": 5
+          }
+        },
+        "color": {
+          "field": "item",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "latte",
+              "cappuccino",
+              "flat white"
+            ],
+            "range": [
+              "#B8283F",
+              "#3A2A20",
+              "#1F6B4F"
+            ]
+          },
+          "legend": null
+        },
+        "strokeDash": {
+          "field": "item",
+          "type": "nominal",
+          "legend": null,
+          "scale": {
+            "domain": [
+              "latte",
+              "cappuccino",
+              "flat white"
+            ],
+            "range": [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                6,
+                4
+              ]
+            ]
+          }
+        },
+        "order": {
+          "field": "item",
+          "type": "nominal",
+          "sort": "descending"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 45
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "median_price",
+          "type": "quantitative"
+        },
+        "color": {
+          "field": "item",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "latte",
+              "cappuccino",
+              "flat white"
+            ],
+            "range": [
+              "#B8283F",
+              "#3A2A20",
+              "#1F6B4F"
+            ]
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "item",
+            "title": "Coffee"
+          },
+          {
+            "field": "year",
+            "title": "Year",
+            "format": "d"
+          },
+          {
+            "field": "median_price",
+            "title": "Median price (\u00a3)",
+            "format": ".2f"
+          },
+          {
+            "field": "prices",
+            "title": "Prices behind it",
+            "format": ","
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.item == 'latte' && datum.year == 2026"
+        },
+        {
+          "calculate": "datum.item == 'flat white' ? 'Flat white' : upper(slice(datum.item, 0, 1)) + slice(datum.item, 1) + '  \u00a3' + format(datum.median_price, '.2f')",
+          "as": "label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 9,
+        "dy": 0,
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "median_price",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label"
+        },
+        "color": {
+          "field": "item",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "latte",
+              "cappuccino",
+              "flat white"
+            ],
+            "range": [
+              "#B8283F",
+              "#3A2A20",
+              "#1F6B4F"
+            ]
+          },
+          "legend": null
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.item == 'cappuccino' && datum.year == 2026"
+        },
+        {
+          "calculate": "datum.item == 'flat white' ? 'Flat white' : upper(slice(datum.item, 0, 1)) + slice(datum.item, 1) + '  \u00a3' + format(datum.median_price, '.2f')",
+          "as": "label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 9,
+        "dy": -8,
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "median_price",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label"
+        },
+        "color": {
+          "field": "item",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "latte",
+              "cappuccino",
+              "flat white"
+            ],
+            "range": [
+              "#B8283F",
+              "#3A2A20",
+              "#1F6B4F"
+            ]
+          },
+          "legend": null
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.item == 'flat white' && datum.year == 2026"
+        },
+        {
+          "calculate": "datum.item == 'flat white' ? 'Flat white' : upper(slice(datum.item, 0, 1)) + slice(datum.item, 1) + '  \u00a3' + format(datum.median_price, '.2f')",
+          "as": "label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 9,
+        "dy": 9,
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "x": {
+          "field": "year",
+          "type": "quantitative"
+        },
+        "y": {
+          "field": "median_price",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "label"
+        },
+        "color": {
+          "field": "item",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "latte",
+              "cappuccino",
+              "flat white"
+            ],
+            "range": [
+              "#B8283F",
+              "#3A2A20",
+              "#1F6B4F"
+            ]
+          },
+          "legend": null
+        }
+      }
+    }
+  ],
+  "config": {
+    "font": "Karla",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#6B5648",
+      "titleColor": "#3A2A20",
+      "gridColor": "#E6D9C3",
+      "domainColor": "#CDB99C",
+      "tickColor": "#CDB99C"
+    },
+    "legend": {
+      "labelColor": "#3A2A20",
+      "titleColor": "#3A2A20"
+    }
+  }
+}

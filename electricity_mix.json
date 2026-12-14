@@ -1,0 +1,190 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Interactive stacked area chart of the sources of a country's electricity, 1985 to 2024, with a country drop-down and a clickable legend.",
+  "title": {
+    "text": {
+      "expr": "country + ': where the electricity comes from'"
+    },
+    "subtitle": [
+      "Share of electricity generation by source. Pick a country, then click a source in the legend.",
+      "Source: Our World in Data."
+    ],
+    "anchor": "start",
+    "font": "Fraunces",
+    "fontSize": 18,
+    "color": "#3A2A20",
+    "offset": 12,
+    "subtitleFont": "Karla",
+    "subtitleFontSize": 12,
+    "subtitleColor": "#6B5648"
+  },
+  "width": 520,
+  "height": 300,
+  "background": "#FBF7EF",
+  "data": {
+    "url": "data/energy/electricity_mix.csv"
+  },
+  "params": [
+    {
+      "name": "country",
+      "value": "United Kingdom",
+      "bind": {
+        "input": "select",
+        "options": [
+          "Australia",
+          "Brazil",
+          "Canada",
+          "China",
+          "France",
+          "Germany",
+          "India",
+          "Italy",
+          "Japan",
+          "Norway",
+          "Poland",
+          "South Africa",
+          "Spain",
+          "Turkey",
+          "United Kingdom",
+          "United States"
+        ],
+        "name": "Country: "
+      }
+    },
+    {
+      "name": "pick",
+      "select": {
+        "type": "point",
+        "fields": [
+          "source"
+        ]
+      },
+      "bind": "legend"
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.country == country"
+    },
+    {
+      "calculate": "indexof(['coal','oil','gas','nuclear','hydro','wind','solar','other renewables'], datum.source)",
+      "as": "stackOrder"
+    }
+  ],
+  "mark": {
+    "type": "area",
+    "stroke": "#FBF7EF",
+    "strokeWidth": 0.5
+  },
+  "encoding": {
+    "x": {
+      "field": "year",
+      "type": "quantitative",
+      "title": null,
+      "axis": {
+        "format": "d",
+        "tickCount": 8
+      },
+      "scale": {
+        "domain": [
+          1985,
+          2024
+        ],
+        "nice": false
+      }
+    },
+    "y": {
+      "field": "share",
+      "type": "quantitative",
+      "stack": "zero",
+      "title": null,
+      "scale": {
+        "domain": [
+          0,
+          100
+        ]
+      },
+      "axis": {
+        "labelExpr": "datum.value + '%'",
+        "tickCount": 5
+      }
+    },
+    "color": {
+      "field": "source",
+      "type": "nominal",
+      "title": null,
+      "scale": {
+        "domain": [
+          "coal",
+          "oil",
+          "gas",
+          "nuclear",
+          "hydro",
+          "wind",
+          "solar",
+          "other renewables"
+        ],
+        "range": [
+          "#3A2A20",
+          "#7A5A44",
+          "#C49A6C",
+          "#7A4E9E",
+          "#4C7FA8",
+          "#6BAF92",
+          "#E3B341",
+          "#1F6B4F"
+        ]
+      },
+      "legend": {
+        "orient": "bottom",
+        "columns": 4,
+        "symbolType": "square",
+        "symbolOpacity": 1,
+        "labelFontSize": 12,
+        "labelExpr": "upper(slice(datum.label, 0, 1)) + slice(datum.label, 1)"
+      }
+    },
+    "order": {
+      "field": "stackOrder",
+      "type": "quantitative"
+    },
+    "opacity": {
+      "condition": {
+        "param": "pick",
+        "value": 1
+      },
+      "value": 0.25
+    },
+    "tooltip": [
+      {
+        "field": "source",
+        "title": "Source"
+      },
+      {
+        "field": "year",
+        "title": "Year",
+        "format": "d"
+      },
+      {
+        "field": "share",
+        "title": "Share (%)",
+        "format": ".1f"
+      }
+    ]
+  },
+  "config": {
+    "font": "Karla",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#6B5648",
+      "gridColor": "#E6D9C3",
+      "domainColor": "#CDB99C",
+      "tickColor": "#CDB99C"
+    },
+    "legend": {
+      "labelColor": "#3A2A20"
+    }
+  }
+}

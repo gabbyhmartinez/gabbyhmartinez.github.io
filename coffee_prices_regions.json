@@ -1,0 +1,236 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Average of the median latte, cappuccino and flat white prices in each of England's nine regions in 2025.",
+  "title": {
+    "text": "Average coffee price by region in England, 2025",
+    "subtitle": [
+      "Average of the median latte, cappuccino and flat white prices (\u00a3).",
+      "Dashed line: UK average. Source: LSE Growth Lab, AutoCPI."
+    ],
+    "anchor": "start",
+    "font": "Fraunces",
+    "fontSize": 18,
+    "color": "#3A2A20",
+    "offset": 14,
+    "subtitlePadding": 4,
+    "subtitleFont": "Karla",
+    "subtitleFontSize": 12,
+    "subtitleColor": "#6B5648"
+  },
+  "width": 400,
+  "height": {
+    "step": 30
+  },
+  "background": "#FBF7EF",
+  "data": {
+    "url": "data/menu/coffee_prices.csv"
+  },
+  "transform": [
+    {
+      "filter": "datum.year == 2025 && indexof(['TLC', 'TLD', 'TLE', 'TLF', 'TLG', 'TLH', 'TLI', 'TLJ', 'TLK'], datum.itl1_id) >= 0"
+    },
+    {
+      "calculate": "datum.itl1 == 'East (England)' ? 'East of England' : replace(datum.itl1, ' (England)', '')",
+      "as": "region"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "sum",
+          "field": "prices",
+          "as": "n"
+        }
+      ],
+      "groupby": [
+        "region"
+      ]
+    },
+    {
+      "pivot": "item",
+      "value": "median_price",
+      "groupby": [
+        "region",
+        "n"
+      ]
+    },
+    {
+      "calculate": "datum['flat white']",
+      "as": "flatWhite"
+    },
+    {
+      "calculate": "(datum.latte + datum.cappuccino + datum['flat white']) / 3",
+      "as": "avg"
+    }
+  ],
+  "layer": [
+    {
+      "data": {
+        "url": "data/menu/coffee_prices.csv"
+      },
+      "transform": [
+        {
+          "filter": "datum.year == 2025 && datum.itl1_id == 'UK'"
+        },
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "median_price",
+              "as": "ukAvg"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "color": "#3A2A20",
+        "strokeDash": [
+          4,
+          4
+        ],
+        "strokeWidth": 1.2
+      },
+      "encoding": {
+        "x": {
+          "field": "ukAvg",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "data": {
+        "url": "data/menu/coffee_prices.csv"
+      },
+      "transform": [
+        {
+          "filter": "datum.year == 2025 && datum.itl1_id == 'UK'"
+        },
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "median_price",
+              "as": "ukAvg"
+            }
+          ]
+        },
+        {
+          "calculate": "'UK average \u00a3' + format(datum.ukAvg, '.2f')",
+          "as": "label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "baseline": "middle",
+        "dx": -7,
+        "fontSize": 11,
+        "color": "#3A2A20",
+        "fontStyle": "italic"
+      },
+      "encoding": {
+        "x": {
+          "field": "ukAvg",
+          "type": "quantitative"
+        },
+        "y": {
+          "value": 14
+        },
+        "text": {
+          "field": "label"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 160,
+        "color": "#B07A3C",
+        "opacity": 0.95,
+        "stroke": "#FBF7EF",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "y": {
+          "field": "region",
+          "type": "nominal",
+          "title": null,
+          "axis": {
+            "labelLimit": 170
+          },
+          "sort": {
+            "field": "avg",
+            "op": "max",
+            "order": "descending"
+          }
+        },
+        "x": {
+          "field": "avg",
+          "type": "quantitative",
+          "title": "Average coffee price (\u00a3)",
+          "scale": {
+            "zero": false,
+            "domain": [
+              3.4,
+              3.8
+            ]
+          },
+          "axis": {
+            "values": [
+              3.4,
+              3.5,
+              3.6,
+              3.7,
+              3.8
+            ],
+            "format": ".2f"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "region",
+            "title": "Region"
+          },
+          {
+            "field": "avg",
+            "title": "Average (\u00a3)",
+            "format": ".2f"
+          },
+          {
+            "field": "latte",
+            "title": "Latte (\u00a3)",
+            "format": ".2f"
+          },
+          {
+            "field": "cappuccino",
+            "title": "Cappuccino (\u00a3)",
+            "format": ".2f"
+          },
+          {
+            "field": "flatWhite",
+            "title": "Flat white (\u00a3)",
+            "format": ".2f"
+          },
+          {
+            "field": "n",
+            "title": "Prices behind it",
+            "format": ","
+          }
+        ]
+      }
+    }
+  ],
+  "config": {
+    "font": "Karla",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#6B5648",
+      "titleColor": "#3A2A20",
+      "gridColor": "#E6D9C3",
+      "domainColor": "#CDB99C",
+      "tickColor": "#CDB99C"
+    }
+  }
+}

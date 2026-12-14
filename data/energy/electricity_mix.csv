@@ -1,0 +1,5121 @@
+country,year,source,share
+Australia,1985,coal,74.8
+Australia,1986,coal,74.57
+Australia,1987,coal,76.75
+Australia,1988,coal,77.09
+Australia,1989,coal,77.8
+Australia,1990,coal,80.02
+Australia,1991,coal,81.05
+Australia,1992,coal,81.09
+Australia,1993,coal,81.12
+Australia,1994,coal,80.93
+Australia,1995,coal,81.55
+Australia,1996,coal,82.99
+Australia,1997,coal,83.92
+Australia,1998,coal,83.79
+Australia,1999,coal,83.33
+Australia,2000,coal,83.13
+Australia,2001,coal,80.21
+Australia,2002,coal,76.9
+Australia,2003,coal,76.84
+Australia,2004,coal,78.07
+Australia,2005,coal,79.3
+Australia,2006,coal,78.05
+Australia,2007,coal,76.27
+Australia,2008,coal,75.08
+Australia,2009,coal,72.84
+Australia,2010,coal,70.14
+Australia,2011,coal,67.11
+Australia,2012,coal,65.98
+Australia,2013,coal,62.29
+Australia,2014,coal,62.68
+Australia,2015,coal,63.86
+Australia,2016,coal,62.87
+Australia,2017,coal,61.46
+Australia,2018,coal,59.61
+Australia,2019,coal,56.35
+Australia,2020,coal,53.91
+Australia,2021,coal,51.37
+Australia,2022,coal,47.34
+Australia,2023,coal,45.99
+Australia,2024,coal,45.21
+Brazil,1985,coal,2.59
+Brazil,1986,coal,3.11
+Brazil,1987,coal,2.71
+Brazil,1988,coal,2.23
+Brazil,1989,coal,2.5
+Brazil,1990,coal,2.11
+Brazil,1991,coal,2.4
+Brazil,1992,coal,2.11
+Brazil,1993,coal,1.99
+Brazil,1994,coal,1.95
+Brazil,1995,coal,2.02
+Brazil,1996,coal,2.12
+Brazil,1997,coal,2.43
+Brazil,1998,coal,2.22
+Brazil,1999,coal,2.98
+Brazil,2000,coal,3.13
+Brazil,2001,coal,3.37
+Brazil,2002,coal,2.64
+Brazil,2003,coal,2.47
+Brazil,2004,coal,2.68
+Brazil,2005,coal,2.65
+Brazil,2006,coal,2.5
+Brazil,2007,coal,2.26
+Brazil,2008,coal,2.58
+Brazil,2009,coal,2.14
+Brazil,2010,coal,2.19
+Brazil,2011,coal,2.37
+Brazil,2012,coal,2.62
+Brazil,2013,coal,3.85
+Brazil,2014,coal,4.56
+Brazil,2015,coal,4.64
+Brazil,2016,coal,4.43
+Brazil,2017,coal,3.88
+Brazil,2018,coal,3.46
+Brazil,2019,coal,3.42
+Brazil,2020,coal,2.82
+Brazil,2021,coal,3.69
+Brazil,2022,coal,2.13
+Brazil,2023,coal,1.88
+Brazil,2024,coal,2.17
+Canada,1985,coal,17.38
+Canada,1986,coal,15.35
+Canada,1987,coal,17.05
+Canada,1988,coal,18.23
+Canada,1989,coal,18.55
+Canada,1990,coal,17.26
+Canada,1991,coal,17.6
+Canada,1992,coal,17.52
+Canada,1993,coal,15.68
+Canada,1994,coal,15.84
+Canada,1995,coal,16.68
+Canada,1996,coal,15.93
+Canada,1997,coal,17.23
+Canada,1998,coal,19.23
+Canada,1999,coal,18.73
+Canada,2000,coal,19.25
+Canada,2001,coal,19.0
+Canada,2002,coal,18.46
+Canada,2003,coal,18.62
+Canada,2004,coal,16.69
+Canada,2005,coal,16.58
+Canada,2006,coal,15.77
+Canada,2007,coal,16.79
+Canada,2008,coal,15.87
+Canada,2009,coal,13.8
+Canada,2010,coal,14.24
+Canada,2011,coal,12.52
+Canada,2012,coal,10.89
+Canada,2013,coal,10.76
+Canada,2014,coal,10.63
+Canada,2015,coal,9.83
+Canada,2016,coal,9.75
+Canada,2017,coal,9.38
+Canada,2018,coal,8.02
+Canada,2019,coal,7.65
+Canada,2020,coal,5.95
+Canada,2021,coal,5.34
+Canada,2022,coal,3.99
+Canada,2023,coal,3.7
+Canada,2024,coal,3.95
+China,1985,coal,63.47
+China,1986,coal,66.65
+China,1987,coal,68.35
+China,1988,coal,68.53
+China,1989,coal,69.26
+China,1990,coal,71.04
+China,1991,coal,73.57
+China,1992,coal,75.26
+China,1993,coal,72.61
+China,1994,coal,74.77
+China,1995,coal,73.89
+China,1996,coal,76.33
+China,1997,coal,76.54
+China,1998,coal,76.57
+China,1999,coal,78.4
+China,2000,coal,78.21
+China,2001,coal,76.25
+China,2002,coal,77.54
+China,2003,coal,79.56
+China,2004,coal,78.17
+China,2005,coal,79.2
+China,2006,coal,80.34
+China,2007,coal,80.96
+China,2008,coal,77.49
+China,2009,coal,78.38
+China,2010,coal,76.86
+China,2011,coal,78.31
+China,2012,coal,75.15
+China,2013,coal,75.07
+China,2014,coal,72.54
+China,2015,coal,69.59
+China,2016,coal,67.77
+China,2017,coal,67.08
+China,2018,coal,66.48
+China,2019,coal,64.71
+China,2020,coal,63.27
+China,2021,coal,62.5
+China,2022,coal,61.19
+China,2023,coal,60.83
+China,2024,coal,57.77
+France,1985,coal,12.27
+France,1986,coal,8.75
+France,1987,coal,7.4
+France,1988,coal,6.5
+France,1989,coal,8.15
+France,1990,coal,7.56
+France,1991,coal,8.8
+France,1992,coal,7.46
+France,1993,coal,4.48
+France,1994,coal,4.42
+France,1995,coal,4.94
+France,1996,coal,5.52
+France,1997,coal,4.44
+France,1998,coal,6.63
+France,1999,coal,5.64
+France,2000,coal,5.07
+France,2001,coal,3.77
+France,2002,coal,4.29
+France,2003,coal,4.7
+France,2004,coal,4.3
+France,2005,coal,4.83
+France,2006,coal,4.03
+France,2007,coal,4.35
+France,2008,coal,4.07
+France,2009,coal,4.1
+France,2010,coal,4.15
+France,2011,coal,3.06
+France,2012,coal,3.78
+France,2013,coal,4.13
+France,2014,coal,1.99
+France,2015,coal,2.07
+France,2016,coal,1.83
+France,2017,coal,2.31
+France,2018,coal,1.44
+France,2019,coal,0.64
+France,2020,coal,0.59
+France,2021,coal,0.99
+France,2022,coal,0.89
+France,2023,coal,0.31
+France,2024,coal,0.18
+Germany,1985,coal,61.77
+Germany,1986,coal,62.09
+Germany,1987,coal,59.63
+Germany,1988,coal,58.32
+Germany,1989,coal,57.76
+Germany,1990,coal,57.18
+Germany,1991,coal,57.4
+Germany,1992,coal,55.39
+Germany,1993,coal,56.32
+Germany,1994,coal,55.71
+Germany,1995,coal,54.48
+Germany,1996,coal,53.99
+Germany,1997,coal,52.04
+Germany,1998,coal,53.21
+Germany,1999,coal,51.21
+Germany,2000,coal,52.15
+Germany,2001,coal,50.74
+Germany,2002,coal,51.32
+Germany,2003,coal,50.6
+Germany,2004,coal,49.01
+Germany,2005,coal,46.98
+Germany,2006,coal,45.85
+Germany,2007,coal,47.08
+Germany,2008,coal,43.53
+Germany,2009,coal,43.11
+Germany,2010,coal,42.12
+Germany,2011,coal,43.38
+Germany,2012,coal,44.57
+Germany,2013,coal,45.77
+Germany,2014,coal,44.35
+Germany,2015,coal,42.59
+Germany,2016,coal,40.8
+Germany,2017,coal,37.44
+Germany,2018,coal,36.09
+Germany,2019,coal,28.57
+Germany,2020,coal,23.75
+Germany,2021,coal,28.45
+Germany,2022,coal,31.74
+Germany,2023,coal,24.63
+Germany,2024,coal,21.44
+India,1985,coal,62.26
+India,1986,coal,64.09
+India,1987,coal,68.31
+India,1988,coal,68.24
+India,1989,coal,67.89
+India,1990,coal,66.6
+India,1991,coal,66.84
+India,1992,coal,68.07
+India,1993,coal,69.84
+India,1994,coal,68.27
+India,1995,coal,69.46
+India,1996,coal,70.57
+India,1997,coal,69.6
+India,1998,coal,66.79
+India,1999,coal,66.97
+India,2000,coal,68.29
+India,2001,coal,69.66
+India,2002,coal,69.99
+India,2003,coal,69.18
+India,2004,coal,66.3
+India,2005,coal,67.92
+India,2006,coal,67.9
+India,2007,coal,66.97
+India,2008,coal,69.18
+India,2009,coal,69.55
+India,2010,coal,68.66
+India,2011,coal,67.93
+India,2012,coal,72.32
+India,2013,coal,74.3
+India,2014,coal,75.47
+India,2015,coal,76.8
+India,2016,coal,76.96
+India,2017,coal,76.26
+India,2018,coal,76.28
+India,2019,coal,74.88
+India,2020,coal,73.16
+India,2021,coal,74.79
+India,2022,coal,74.5
+India,2023,coal,75.35
+India,2024,coal,74.53
+Italy,1985,coal,16.77
+Italy,1986,coal,16.74
+Italy,1987,coal,16.99
+Italy,1988,coal,17.23
+Italy,1989,coal,15.69
+Italy,1990,coal,15.04
+Italy,1991,coal,13.05
+Italy,1992,coal,9.59
+Italy,1993,coal,7.58
+Italy,1994,coal,8.68
+Italy,1995,coal,10.16
+Italy,1996,coal,9.22
+Italy,1997,coal,8.32
+Italy,1998,coal,9.19
+Italy,1999,coal,9.18
+Italy,2000,coal,9.74
+Italy,2001,coal,11.67
+Italy,2002,coal,12.77
+Italy,2003,coal,13.56
+Italy,2004,coal,15.5
+Italy,2005,coal,14.8
+Italy,2006,coal,14.47
+Italy,2007,coal,14.41
+Italy,2008,coal,13.82
+Italy,2009,coal,13.88
+Italy,2010,coal,13.39
+Italy,2011,coal,14.99
+Italy,2012,coal,16.64
+Italy,2013,coal,15.77
+Italy,2014,coal,15.71
+Italy,2015,coal,15.45
+Italy,2016,coal,12.45
+Italy,2017,coal,11.17
+Italy,2018,coal,9.95
+Italy,2019,coal,6.5
+Italy,2020,coal,4.83
+Italy,2021,coal,4.91
+Italy,2022,coal,8.07
+Italy,2023,coal,5.05
+Italy,2024,coal,1.48
+Japan,1985,coal,15.2
+Japan,1986,coal,15.04
+Japan,1987,coal,15.39
+Japan,1988,coal,15.34
+Japan,1989,coal,15.06
+Japan,1990,coal,13.85
+Japan,1991,coal,14.13
+Japan,1992,coal,14.74
+Japan,1993,coal,15.55
+Japan,1994,coal,16.34
+Japan,1995,coal,17.13
+Japan,1996,coal,17.8
+Japan,1997,coal,18.36
+Japan,1998,coal,18.66
+Japan,1999,coal,20.14
+Japan,2000,coal,21.66
+Japan,2001,coal,23.44
+Japan,2002,coal,23.97
+Japan,2003,coal,26.73
+Japan,2004,coal,26.35
+Japan,2005,coal,27.68
+Japan,2006,coal,26.74
+Japan,2007,coal,26.89
+Japan,2008,coal,28.19
+Japan,2009,coal,28.01
+Japan,2010,coal,27.41
+Japan,2011,coal,25.82
+Japan,2012,coal,30.2
+Japan,2013,coal,33.33
+Japan,2014,coal,33.46
+Japan,2015,coal,33.94
+Japan,2016,coal,31.83
+Japan,2017,coal,33.75
+Japan,2018,coal,33.3
+Japan,2019,coal,33.49
+Japan,2020,coal,33.65
+Japan,2021,coal,33.66
+Japan,2022,coal,33.73
+Japan,2023,coal,32.47
+Japan,2024,coal,32.19
+Norway,1985,coal,0.0
+Norway,1986,coal,0.0
+Norway,1987,coal,0.0
+Norway,1988,coal,0.0
+Norway,1989,coal,0.0
+Norway,1990,coal,0.03
+Norway,1991,coal,0.05
+Norway,1992,coal,0.04
+Norway,1993,coal,0.04
+Norway,1994,coal,0.05
+Norway,1995,coal,0.05
+Norway,1996,coal,0.05
+Norway,1997,coal,0.04
+Norway,1998,coal,0.03
+Norway,1999,coal,0.03
+Norway,2000,coal,0.03
+Norway,2001,coal,0.03
+Norway,2002,coal,0.03
+Norway,2003,coal,0.04
+Norway,2004,coal,0.04
+Norway,2005,coal,0.03
+Norway,2006,coal,0.03
+Norway,2007,coal,0.03
+Norway,2008,coal,0.03
+Norway,2009,coal,0.03
+Norway,2010,coal,0.03
+Norway,2011,coal,0.03
+Norway,2012,coal,0.03
+Norway,2013,coal,0.03
+Norway,2014,coal,0.03
+Norway,2015,coal,0.03
+Norway,2016,coal,0.03
+Norway,2017,coal,0.03
+Norway,2018,coal,0.03
+Norway,2019,coal,0.03
+Norway,2020,coal,0.03
+Norway,2021,coal,0.03
+Norway,2022,coal,0.03
+Norway,2023,coal,0.02
+Norway,2024,coal,0.0
+Poland,1985,coal,97.33
+Poland,1986,coal,97.65
+Poland,1987,coal,97.54
+Poland,1988,coal,97.52
+Poland,1989,coal,97.61
+Poland,1990,coal,96.97
+Poland,1991,coal,97.01
+Poland,1992,coal,96.86
+Poland,1993,coal,96.88
+Poland,1994,coal,96.32
+Poland,1995,coal,96.15
+Poland,1996,coal,95.96
+Poland,1997,coal,95.6
+Poland,1998,coal,95.35
+Poland,1999,coal,95.24
+Poland,2000,coal,94.91
+Poland,2001,coal,93.91
+Poland,2002,coal,93.3
+Poland,2003,coal,93.77
+Poland,2004,coal,92.51
+Poland,2005,coal,91.36
+Poland,2006,coal,91.48
+Poland,2007,coal,90.85
+Poland,2008,coal,89.9
+Poland,2009,coal,88.41
+Poland,2010,coal,87.08
+Poland,2011,coal,85.81
+Poland,2012,coal,83.34
+Poland,2013,coal,84.09
+Poland,2014,coal,81.79
+Poland,2015,coal,79.44
+Poland,2016,coal,78.51
+Poland,2017,coal,77.19
+Poland,2018,coal,77.06
+Poland,2019,coal,72.38
+Poland,2020,coal,68.34
+Poland,2021,coal,71.35
+Poland,2022,coal,69.84
+Poland,2023,coal,59.72
+Poland,2024,coal,54.32
+South Africa,1985,coal,95.77
+South Africa,1986,coal,92.85
+South Africa,1987,coal,94.8
+South Africa,1988,coal,91.26
+South Africa,1989,coal,91.46
+South Africa,1990,coal,94.28
+South Africa,1991,coal,93.32
+South Africa,1992,coal,93.98
+South Africa,1993,coal,95.73
+South Africa,1994,coal,94.02
+South Africa,1995,coal,93.62
+South Africa,1996,coal,93.38
+South Africa,1997,coal,92.9
+South Africa,1998,coal,92.5
+South Africa,1999,coal,93.23
+South Africa,2000,coal,93.07
+South Africa,2001,coal,93.88
+South Africa,2002,coal,93.4
+South Africa,2003,coal,94.05
+South Africa,2004,coal,93.98
+South Africa,2005,coal,94.62
+South Africa,2006,coal,94.72
+South Africa,2007,coal,93.96
+South Africa,2008,coal,94.2
+South Africa,2009,coal,94.06
+South Africa,2010,coal,93.78
+South Africa,2011,coal,93.13
+South Africa,2012,coal,92.95
+South Africa,2013,coal,91.22
+South Africa,2014,coal,90.19
+South Africa,2015,coal,90.9
+South Africa,2016,coal,90.81
+South Africa,2017,coal,89.64
+South Africa,2018,coal,90.13
+South Africa,2019,coal,89.01
+South Africa,2020,coal,88.93
+South Africa,2021,coal,85.93
+South Africa,2022,coal,84.36
+South Africa,2023,coal,82.55
+South Africa,2024,coal,83.55
+Spain,1985,coal,43.97
+Spain,1986,coal,43.13
+Spain,1987,coal,41.68
+Spain,1988,coal,31.42
+Spain,1989,coal,40.93
+Spain,1990,coal,39.52
+Spain,1991,coal,38.01
+Spain,1992,coal,41.0
+Spain,1993,coal,40.24
+Spain,1994,coal,38.44
+Spain,1995,coal,39.93
+Spain,1996,coal,31.14
+Spain,1997,coal,33.14
+Spain,1998,coal,31.84
+Spain,1999,coal,35.8
+Spain,2000,coal,35.8
+Spain,2001,coal,30.15
+Spain,2002,coal,33.84
+Spain,2003,coal,29.04
+Spain,2004,coal,28.6
+Spain,2005,coal,27.31
+Spain,2006,coal,22.58
+Spain,2007,coal,24.12
+Spain,2008,coal,15.72
+Spain,2009,coal,12.35
+Spain,2010,coal,8.51
+Spain,2011,coal,15.09
+Spain,2012,coal,18.73
+Spain,2013,coal,14.19
+Spain,2014,coal,15.96
+Spain,2015,coal,18.53
+Spain,2016,coal,13.46
+Spain,2017,coal,16.57
+Spain,2018,coal,13.76
+Spain,2019,coal,4.75
+Spain,2020,coal,2.13
+Spain,2021,coal,1.8
+Spain,2022,coal,2.74
+Spain,2023,coal,1.3
+Spain,2024,coal,0.92
+Turkey,1985,coal,43.92
+Turkey,1986,coal,49.02
+Turkey,1987,coal,39.85
+Turkey,1988,coal,26.02
+Turkey,1989,coal,39.0
+Turkey,1990,coal,35.07
+Turkey,1991,coal,35.79
+Turkey,1992,coal,36.5
+Turkey,1993,coal,32.19
+Turkey,1994,coal,36.05
+Turkey,1995,coal,32.51
+Turkey,1996,coal,32.06
+Turkey,1997,coal,32.78
+Turkey,1998,coal,32.15
+Turkey,1999,coal,31.8
+Turkey,2000,coal,30.7
+Turkey,2001,coal,31.43
+Turkey,2002,coal,25.03
+Turkey,2003,coal,23.11
+Turkey,2004,coal,23.01
+Turkey,2005,coal,26.73
+Turkey,2006,coal,26.47
+Turkey,2007,coal,27.9
+Turkey,2008,coal,29.1
+Turkey,2009,coal,28.59
+Turkey,2010,coal,26.07
+Turkey,2011,coal,28.87
+Turkey,2012,coal,28.4
+Turkey,2013,coal,26.56
+Turkey,2014,coal,30.27
+Turkey,2015,coal,29.09
+Turkey,2016,coal,33.63
+Turkey,2017,coal,32.79
+Turkey,2018,coal,37.25
+Turkey,2019,coal,37.6
+Turkey,2020,coal,35.19
+Turkey,2021,coal,31.76
+Turkey,2022,coal,35.44
+Turkey,2023,coal,36.91
+Turkey,2024,coal,35.55
+United Kingdom,1985,coal,60.38
+United Kingdom,1986,coal,67.53
+United Kingdom,1987,coal,69.94
+United Kingdom,1988,coal,66.7
+United Kingdom,1989,coal,64.32
+United Kingdom,1990,coal,64.56
+United Kingdom,1991,coal,65.49
+United Kingdom,1992,coal,60.32
+United Kingdom,1993,coal,53.0
+United Kingdom,1994,coal,49.41
+United Kingdom,1995,coal,46.0
+United Kingdom,1996,coal,41.97
+United Kingdom,1997,coal,34.78
+United Kingdom,1998,coal,33.9
+United Kingdom,1999,coal,28.84
+United Kingdom,2000,coal,31.81
+United Kingdom,2001,coal,34.17
+United Kingdom,2002,coal,32.09
+United Kingdom,2003,coal,34.77
+United Kingdom,2004,coal,33.46
+United Kingdom,2005,coal,33.8
+United Kingdom,2006,coal,37.47
+United Kingdom,2007,coal,34.26
+United Kingdom,2008,coal,31.98
+United Kingdom,2009,coal,27.35
+United Kingdom,2010,coal,28.16
+United Kingdom,2011,coal,29.47
+United Kingdom,2012,coal,39.24
+United Kingdom,2013,coal,36.36
+United Kingdom,2014,coal,29.65
+United Kingdom,2015,coal,22.39
+United Kingdom,2016,coal,9.04
+United Kingdom,2017,coal,6.66
+United Kingdom,2018,coal,5.04
+United Kingdom,2019,coal,2.11
+United Kingdom,2020,coal,1.84
+United Kingdom,2021,coal,2.21
+United Kingdom,2022,coal,1.83
+United Kingdom,2023,coal,1.29
+United Kingdom,2024,coal,0.67
+United States,1985,coal,57.54
+United States,1986,coal,56.51
+United States,1987,coal,57.67
+United States,1988,coal,57.69
+United States,1989,coal,55.18
+United States,1990,coal,54.51
+United States,1991,coal,53.88
+United States,1992,coal,54.82
+United States,1993,coal,55.09
+United States,1994,coal,54.23
+United States,1995,coal,53.09
+United States,1996,coal,54.29
+United States,1997,coal,54.98
+United States,1998,coal,53.77
+United States,1999,coal,52.91
+United States,2000,coal,51.72
+United States,2001,coal,51.08
+United States,2002,coal,50.29
+United States,2003,coal,51.02
+United States,2004,coal,50.06
+United States,2005,coal,49.89
+United States,2006,coal,49.19
+United States,2007,coal,48.68
+United States,2008,coal,48.35
+United States,2009,coal,44.57
+United States,2010,coal,44.9
+United States,2011,coal,42.39
+United States,2012,coal,37.47
+United States,2013,coal,38.99
+United States,2014,coal,38.62
+United States,2015,coal,33.11
+United States,2016,coal,30.32
+United States,2017,coal,29.76
+United States,2018,coal,27.36
+United States,2019,coal,23.21
+United States,2020,coal,19.13
+United States,2021,coal,21.62
+United States,2022,coal,19.4
+United States,2023,coal,15.87
+United States,2024,coal,14.85
+Australia,1985,oil,3.91
+Australia,1986,oil,3.04
+Australia,1987,oil,2.14
+Australia,1988,oil,1.78
+Australia,1989,oil,2.07
+Australia,1990,oil,2.25
+Australia,1991,oil,1.83
+Australia,1992,oil,1.49
+Australia,1993,oil,1.44
+Australia,1994,oil,1.5
+Australia,1995,oil,1.59
+Australia,1996,oil,1.39
+Australia,1997,oil,1.06
+Australia,1998,oil,0.9
+Australia,1999,oil,0.86
+Australia,2000,oil,1.05
+Australia,2001,oil,1.17
+Australia,2002,oil,1.4
+Australia,2003,oil,1.56
+Australia,2004,oil,1.54
+Australia,2005,oil,1.64
+Australia,2006,oil,1.6
+Australia,2007,oil,1.65
+Australia,2008,oil,2.33
+Australia,2009,oil,2.64
+Australia,2010,oil,2.39
+Australia,2011,oil,1.92
+Australia,2012,oil,2.07
+Australia,2013,oil,2.35
+Australia,2014,oil,2.42
+Australia,2015,oil,2.47
+Australia,2016,oil,2.33
+Australia,2017,oil,2.13
+Australia,2018,oil,1.95
+Australia,2019,oil,1.91
+Australia,2020,oil,1.84
+Australia,2021,oil,1.93
+Australia,2022,oil,2.0
+Australia,2023,oil,2.11
+Australia,2024,oil,2.28
+Brazil,1985,oil,2.05
+Brazil,1986,oil,5.12
+Brazil,1987,oil,3.9
+Brazil,1988,oil,3.4
+Brazil,1989,oil,2.82
+Brazil,1990,oil,2.32
+Brazil,1991,oil,2.28
+Brazil,1992,oil,2.67
+Brazil,1993,oil,2.52
+Brazil,1994,oil,2.53
+Brazil,1995,oil,2.81
+Brazil,1996,oil,3.28
+Brazil,1997,oil,3.32
+Brazil,1998,oil,3.57
+Brazil,1999,oil,5.1
+Brazil,2000,oil,4.48
+Brazil,2001,oil,4.97
+Brazil,2002,oil,4.03
+Brazil,2003,oil,3.1
+Brazil,2004,oil,3.32
+Brazil,2005,oil,3.11
+Brazil,2006,oil,3.12
+Brazil,2007,oil,3.25
+Brazil,2008,oil,3.87
+Brazil,2009,oil,3.17
+Brazil,2010,oil,3.12
+Brazil,2011,oil,2.77
+Brazil,2012,oil,3.45
+Brazil,2013,oil,4.53
+Brazil,2014,oil,5.83
+Brazil,2015,oil,4.94
+Brazil,2016,oil,2.6
+Brazil,2017,oil,3.07
+Brazil,2018,oil,2.5
+Brazil,2019,oil,2.23
+Brazil,2020,oil,2.32
+Brazil,2021,oil,3.45
+Brazil,2022,oil,1.8
+Brazil,2023,oil,1.63
+Brazil,2024,oil,1.84
+Canada,1985,oil,1.48
+Canada,1986,oil,1.32
+Canada,1987,oil,2.04
+Canada,1988,oil,2.35
+Canada,1989,oil,3.68
+Canada,1990,oil,3.46
+Canada,1991,oil,2.81
+Canada,1992,oil,3.03
+Canada,1993,oil,2.29
+Canada,1994,oil,1.84
+Canada,1995,oil,1.15
+Canada,1996,oil,1.32
+Canada,1997,oil,2.14
+Canada,1998,oil,3.06
+Canada,1999,oil,2.61
+Canada,2000,oil,2.24
+Canada,2001,oil,2.74
+Canada,2002,oil,2.59
+Canada,2003,oil,3.29
+Canada,2004,oil,3.22
+Canada,2005,oil,2.68
+Canada,2006,oil,1.72
+Canada,2007,oil,1.93
+Canada,2008,oil,1.58
+Canada,2009,oil,1.64
+Canada,2010,oil,1.17
+Canada,2011,oil,0.97
+Canada,2012,oil,1.0
+Canada,2013,oil,1.02
+Canada,2014,oil,0.73
+Canada,2015,oil,0.76
+Canada,2016,oil,0.73
+Canada,2017,oil,0.59
+Canada,2018,oil,0.61
+Canada,2019,oil,0.52
+Canada,2020,oil,1.06
+Canada,2021,oil,1.01
+Canada,2022,oil,1.21
+Canada,2023,oil,1.07
+Canada,2024,oil,1.15
+China,1985,oil,13.8
+China,1986,oil,11.94
+China,1987,oil,10.99
+China,1988,oil,11.07
+China,1989,oil,9.85
+China,1990,oil,8.11
+China,1991,oil,7.66
+China,1992,oil,7.06
+China,1993,oil,8.07
+China,1994,oil,5.2
+China,1995,oil,5.49
+China,1996,oil,4.66
+China,1997,oil,4.16
+China,1998,oil,4.58
+China,1999,oil,4.06
+China,2000,oil,3.49
+China,2001,oil,3.28
+China,2002,oil,3.07
+China,2003,oil,2.87
+China,2004,oil,2.97
+China,2005,oil,2.02
+China,2006,oil,1.32
+China,2007,oil,0.86
+China,2008,oil,0.54
+China,2009,oil,0.33
+China,2010,oil,0.83
+China,2011,oil,0.72
+China,2012,oil,0.63
+China,2013,oil,0.61
+China,2014,oil,0.62
+China,2015,oil,0.63
+China,2016,oil,0.86
+China,2017,oil,0.85
+China,2018,oil,0.79
+China,2019,oil,0.7
+China,2020,oil,0.69
+China,2021,oil,0.67
+China,2022,oil,0.79
+China,2023,oil,0.81
+China,2024,oil,0.88
+France,1985,oil,2.09
+France,1986,oil,1.53
+France,1987,oil,1.55
+France,1988,oil,1.46
+France,1989,oil,2.95
+France,1990,oil,3.09
+France,1991,oil,3.98
+France,1992,oil,2.85
+France,1993,oil,2.17
+France,1994,oil,1.93
+France,1995,oil,2.15
+France,1996,oil,2.2
+France,1997,oil,2.4
+France,1998,oil,3.16
+France,1999,oil,2.81
+France,2000,oil,2.08
+France,2001,oil,1.81
+France,2002,oil,1.77
+France,2003,oil,1.96
+France,2004,oil,1.8
+France,2005,oil,2.12
+France,2006,oil,2.04
+France,2007,oil,2.02
+France,2008,oil,1.81
+France,2009,oil,1.67
+France,2010,oil,1.79
+France,2011,oil,2.18
+France,2012,oil,2.24
+France,2013,oil,1.98
+France,2014,oil,2.01
+France,2015,oil,2.06
+France,2016,oil,2.05
+France,2017,oil,2.19
+France,2018,oil,1.84
+France,2019,oil,1.9
+France,2020,oil,1.91
+France,2021,oil,1.84
+France,2022,oil,2.23
+France,2023,oil,1.82
+France,2024,oil,1.7
+Germany,1985,oil,1.89
+Germany,1986,oil,2.69
+Germany,1987,oil,2.67
+Germany,1988,oil,2.22
+Germany,1989,oil,1.93
+Germany,1990,oil,4.56
+Germany,1991,oil,5.19
+Germany,1992,oil,4.98
+Germany,1993,oil,4.01
+Germany,1994,oil,3.94
+Germany,1995,oil,4.05
+Germany,1996,oil,3.67
+Germany,1997,oil,3.76
+Germany,1998,oil,3.59
+Germany,1999,oil,3.18
+Germany,2000,oil,3.17
+Germany,2001,oil,3.54
+Germany,2002,oil,3.17
+Germany,2003,oil,3.83
+Germany,2004,oil,3.79
+Germany,2005,oil,4.33
+Germany,2006,oil,4.24
+Germany,2007,oil,4.21
+Germany,2008,oil,4.07
+Germany,2009,oil,3.95
+Germany,2010,oil,4.26
+Germany,2011,oil,4.04
+Germany,2012,oil,4.0
+Germany,2013,oil,4.01
+Germany,2014,oil,3.99
+Germany,2015,oil,4.0
+Germany,2016,oil,3.96
+Germany,2017,oil,3.9
+Germany,2018,oil,3.74
+Germany,2019,oil,3.73
+Germany,2020,oil,3.75
+Germany,2021,oil,3.84
+Germany,2022,oil,3.82
+Germany,2023,oil,4.14
+Germany,2024,oil,4.11
+India,1985,oil,6.37
+India,1986,oil,5.68
+India,1987,oil,5.52
+India,1988,oil,5.11
+India,1989,oil,4.7
+India,1990,oil,4.63
+India,1991,oil,4.2
+India,1992,oil,4.39
+India,1993,oil,3.93
+India,1994,oil,4.06
+India,1995,oil,3.94
+India,1996,oil,4.49
+India,1997,oil,4.46
+India,1998,oil,4.18
+India,1999,oil,4.55
+India,2000,oil,5.1
+India,2001,oil,4.57
+India,2002,oil,4.58
+India,2003,oil,4.87
+India,2004,oil,4.05
+India,2005,oil,3.6
+India,2006,oil,2.56
+India,2007,oil,1.68
+India,2008,oil,1.84
+India,2009,oil,1.49
+India,2010,oil,1.15
+India,2011,oil,0.91
+India,2012,oil,0.93
+India,2013,oil,0.93
+India,2014,oil,0.92
+India,2015,oil,0.71
+India,2016,oil,0.67
+India,2017,oil,0.6
+India,2018,oil,0.41
+India,2019,oil,0.19
+India,2020,oil,0.2
+India,2021,oil,0.2
+India,2022,oil,0.19
+India,2023,oil,0.2
+India,2024,oil,0.2
+Italy,1985,oil,42.55
+Italy,1986,oil,41.83
+Italy,1987,oil,46.27
+Italy,1988,oil,45.6
+Italy,1989,oil,50.6
+Italy,1990,oil,49.96
+Italy,1991,oil,49.47
+Italy,1992,oil,53.92
+Italy,1993,oil,53.65
+Italy,1994,oil,52.39
+Italy,1995,oil,52.57
+Italy,1996,oil,50.5
+Italy,1997,oil,48.08
+Italy,1998,oil,44.54
+Italy,1999,oil,37.47
+Italy,2000,oil,33.87
+Italy,2001,oil,30.02
+Italy,2002,oil,34.0
+Italy,2003,oil,29.1
+Italy,2004,oil,21.95
+Italy,2005,oil,18.08
+Italy,2006,oil,17.22
+Italy,2007,oil,13.6
+Italy,2008,oil,12.06
+Italy,2009,oil,10.48
+Italy,2010,oil,9.14
+Italy,2011,oil,8.74
+Italy,2012,oil,8.38
+Italy,2013,oil,7.0
+Italy,2014,oil,6.78
+Italy,2015,oil,5.98
+Italy,2016,oil,5.65
+Italy,2017,oil,5.21
+Italy,2018,oil,5.11
+Italy,2019,oil,4.7
+Italy,2020,oil,4.63
+Italy,2021,oil,3.9
+Italy,2022,oil,5.58
+Italy,2023,oil,4.89
+Italy,2024,oil,4.03
+Japan,1985,oil,28.13
+Japan,1986,oil,27.54
+Japan,1987,oil,27.49
+Japan,1988,oil,29.13
+Japan,1989,oil,29.88
+Japan,1990,oil,33.39
+Japan,1991,oil,31.0
+Japan,1992,oil,31.51
+Japan,1993,oil,26.48
+Japan,1994,oil,29.29
+Japan,1995,oil,25.27
+Japan,1996,oil,23.67
+Japan,1997,oil,20.4
+Japan,1998,oil,18.68
+Japan,1999,oil,18.39
+Japan,2000,oil,16.62
+Japan,2001,oil,14.2
+Japan,2002,oil,15.68
+Japan,2003,oil,16.95
+Japan,2004,oil,15.13
+Japan,2005,oil,16.04
+Japan,2006,oil,13.24
+Japan,2007,oil,15.69
+Japan,2008,oil,14.48
+Japan,2009,oil,9.45
+Japan,2010,oil,8.87
+Japan,2011,oil,14.75
+Japan,2012,oil,18.77
+Japan,2013,oil,15.3
+Japan,2014,oil,11.51
+Japan,2015,oil,10.14
+Japan,2016,oil,9.14
+Japan,2017,oil,5.28
+Japan,2018,oil,4.82
+Japan,2019,oil,3.59
+Japan,2020,oil,2.5
+Japan,2021,oil,3.02
+Japan,2022,oil,4.4
+Japan,2023,oil,3.23
+Japan,2024,oil,2.46
+Norway,1985,oil,0.0
+Norway,1986,oil,0.0
+Norway,1987,oil,0.0
+Norway,1988,oil,0.0
+Norway,1989,oil,0.0
+Norway,1990,oil,0.17
+Norway,1991,oil,0.15
+Norway,1992,oil,0.14
+Norway,1993,oil,0.15
+Norway,1994,oil,0.17
+Norway,1995,oil,0.14
+Norway,1996,oil,0.18
+Norway,1997,oil,0.17
+Norway,1998,oil,0.15
+Norway,1999,oil,0.18
+Norway,2000,oil,0.11
+Norway,2001,oil,0.25
+Norway,2002,oil,0.23
+Norway,2003,oil,0.28
+Norway,2004,oil,0.27
+Norway,2005,oil,0.23
+Norway,2006,oil,0.26
+Norway,2007,oil,0.27
+Norway,2008,oil,0.25
+Norway,2009,oil,0.17
+Norway,2010,oil,0.28
+Norway,2011,oil,0.21
+Norway,2012,oil,0.21
+Norway,2013,oil,0.46
+Norway,2014,oil,0.48
+Norway,2015,oil,0.48
+Norway,2016,oil,0.43
+Norway,2017,oil,0.47
+Norway,2018,oil,0.46
+Norway,2019,oil,0.49
+Norway,2020,oil,0.41
+Norway,2021,oil,0.46
+Norway,2022,oil,0.54
+Norway,2023,oil,0.51
+Norway,2024,oil,0.46
+Poland,1985,oil,1.24
+Poland,1986,oil,1.18
+Poland,1987,oil,1.19
+Poland,1988,oil,1.15
+Poland,1989,oil,1.18
+Poland,1990,oil,1.82
+Poland,1991,oil,1.78
+Poland,1992,oil,1.82
+Poland,1993,oil,1.87
+Poland,1994,oil,2.23
+Poland,1995,oil,2.23
+Poland,1996,oil,2.36
+Poland,1997,oil,2.73
+Poland,1998,oil,2.63
+Poland,1999,oil,2.64
+Poland,2000,oil,2.81
+Poland,2001,oil,3.21
+Poland,2002,oil,3.21
+Poland,2003,oil,3.12
+Poland,2004,oil,3.28
+Poland,2005,oil,2.83
+Poland,2006,oil,3.0
+Poland,2007,oil,2.9
+Poland,2008,oil,2.8
+Poland,2009,oil,2.65
+Poland,2010,oil,2.92
+Poland,2011,oil,2.55
+Poland,2012,oil,2.33
+Poland,2013,oil,2.28
+Poland,2014,oil,2.31
+Poland,2015,oil,2.86
+Poland,2016,oil,3.04
+Poland,2017,oil,2.7
+Poland,2018,oil,2.73
+Poland,2019,oil,2.95
+Poland,2020,oil,2.69
+Poland,2021,oil,2.71
+Poland,2022,oil,2.7
+Poland,2023,oil,2.61
+Poland,2024,oil,2.64
+South Africa,1985,oil,0.03
+South Africa,1986,oil,0.03
+South Africa,1987,oil,0.03
+South Africa,1988,oil,0.03
+South Africa,1989,oil,0.0
+South Africa,1990,oil,0.0
+South Africa,1991,oil,0.0
+South Africa,1992,oil,0.0
+South Africa,1993,oil,0.0
+South Africa,1994,oil,0.0
+South Africa,1995,oil,0.0
+South Africa,1996,oil,0.0
+South Africa,1997,oil,0.0
+South Africa,1998,oil,0.0
+South Africa,1999,oil,0.0
+South Africa,2000,oil,0.0
+South Africa,2001,oil,0.0
+South Africa,2002,oil,0.0
+South Africa,2003,oil,0.0
+South Africa,2004,oil,0.0
+South Africa,2005,oil,0.0
+South Africa,2006,oil,0.0
+South Africa,2007,oil,0.44
+South Africa,2008,oil,0.05
+South Africa,2009,oil,0.02
+South Africa,2010,oil,0.08
+South Africa,2011,oil,0.27
+South Africa,2012,oil,0.75
+South Africa,2013,oil,1.43
+South Africa,2014,oil,1.48
+South Africa,2015,oil,1.6
+South Africa,2016,oil,0.01
+South Africa,2017,oil,0.05
+South Africa,2018,oil,0.48
+South Africa,2019,oil,0.54
+South Africa,2020,oil,0.62
+South Africa,2021,oil,1.33
+South Africa,2022,oil,1.54
+South Africa,2023,oil,1.58
+South Africa,2024,oil,0.78
+Spain,1985,oil,6.24
+Spain,1986,oil,4.87
+Spain,1987,oil,4.9
+Spain,1988,oil,5.06
+Spain,1989,oil,6.27
+Spain,1990,oil,6.36
+Spain,1991,oil,7.21
+Spain,1992,oil,9.79
+Spain,1993,oil,6.65
+Spain,1994,oil,6.87
+Spain,1995,oil,9.43
+Spain,1996,oil,8.6
+Spain,1997,oil,8.47
+Spain,1998,oil,10.2
+Spain,1999,oil,13.08
+Spain,2000,oil,11.29
+Spain,2001,oil,11.34
+Spain,2002,oil,12.57
+Spain,2003,oil,9.94
+Spain,2004,oil,10.23
+Spain,2005,oil,10.91
+Spain,2006,oil,8.8
+Spain,2007,oil,6.91
+Spain,2008,oil,6.18
+Spain,2009,oil,6.96
+Spain,2010,oil,6.0
+Spain,2011,oil,5.76
+Spain,2012,oil,5.83
+Spain,2013,oil,5.63
+Spain,2014,oil,5.75
+Spain,2015,oil,6.86
+Spain,2016,oil,6.72
+Spain,2017,oil,6.33
+Spain,2018,oil,6.05
+Spain,2019,oil,5.4
+Spain,2020,oil,4.67
+Spain,2021,oil,4.46
+Spain,2022,oil,4.07
+Spain,2023,oil,3.75
+Spain,2024,oil,3.71
+Turkey,1985,oil,20.7
+Turkey,1986,oil,17.66
+Turkey,1987,oil,12.41
+Turkey,1988,oil,6.89
+Turkey,1989,oil,8.17
+Turkey,1990,oil,6.85
+Turkey,1991,oil,5.46
+Turkey,1992,oil,7.82
+Turkey,1993,oil,7.0
+Turkey,1994,oil,7.09
+Turkey,1995,oil,6.69
+Turkey,1996,oil,6.9
+Turkey,1997,oil,6.93
+Turkey,1998,oil,7.13
+Turkey,1999,oil,6.94
+Turkey,2000,oil,6.83
+Turkey,2001,oil,7.99
+Turkey,2002,oil,7.64
+Turkey,2003,oil,5.87
+Turkey,2004,oil,4.49
+Turkey,2005,oil,3.22
+Turkey,2006,oil,2.49
+Turkey,2007,oil,3.45
+Turkey,2008,oil,3.81
+Turkey,2009,oil,2.5
+Turkey,2010,oil,1.07
+Turkey,2011,oil,0.45
+Turkey,2012,oil,0.74
+Turkey,2013,oil,0.85
+Turkey,2014,oil,0.99
+Turkey,2015,oil,1.05
+Turkey,2016,oil,0.97
+Turkey,2017,oil,0.7
+Turkey,2018,oil,0.48
+Turkey,2019,oil,0.32
+Turkey,2020,oil,0.11
+Turkey,2021,oil,0.11
+Turkey,2022,oil,0.23
+Turkey,2023,oil,0.29
+Turkey,2024,oil,0.29
+United Kingdom,1985,oil,16.46
+United Kingdom,1986,oil,10.47
+United Kingdom,1987,oil,8.75
+United Kingdom,1988,oil,9.31
+United Kingdom,1989,oil,9.47
+United Kingdom,1990,oil,11.52
+United Kingdom,1991,oil,9.24
+United Kingdom,1992,oil,9.87
+United Kingdom,1993,oil,7.04
+United Kingdom,1994,oil,5.11
+United Kingdom,1995,oil,6.77
+United Kingdom,1996,oil,5.46
+United Kingdom,1997,oil,3.54
+United Kingdom,1998,oil,3.8
+United Kingdom,1999,oil,3.89
+United Kingdom,2000,oil,3.73
+United Kingdom,2001,oil,3.06
+United Kingdom,2002,oil,3.02
+United Kingdom,2003,oil,2.89
+United Kingdom,2004,oil,2.77
+United Kingdom,2005,oil,3.14
+United Kingdom,2006,oil,3.53
+United Kingdom,2007,oil,3.12
+United Kingdom,2008,oil,3.58
+United Kingdom,2009,oil,3.42
+United Kingdom,2010,oil,2.75
+United Kingdom,2011,oil,2.41
+United Kingdom,2012,oil,2.54
+United Kingdom,2013,oil,2.33
+United Kingdom,2014,oil,2.57
+United Kingdom,2015,oil,2.78
+United Kingdom,2016,oil,3.14
+United Kingdom,2017,oil,2.87
+United Kingdom,2018,oil,3.07
+United Kingdom,2019,oil,3.44
+United Kingdom,2020,oil,2.85
+United Kingdom,2021,oil,3.14
+United Kingdom,2022,oil,3.41
+United Kingdom,2023,oil,3.7
+United Kingdom,2024,oil,4.03
+United States,1985,oil,4.11
+United States,1986,oil,5.57
+United States,1987,oil,4.67
+United States,1988,oil,5.58
+United States,1989,oil,5.7
+United States,1990,oil,4.3
+United States,1991,oil,4.03
+United States,1992,oil,3.36
+United States,1993,oil,3.65
+United States,1994,oil,3.37
+United States,1995,oil,2.3
+United States,1996,oil,2.44
+United States,1997,oil,2.74
+United States,1998,oil,3.67
+United States,1999,oil,3.3
+United States,2000,oil,3.05
+United States,2001,oil,3.64
+United States,2002,oil,2.7
+United States,2003,oil,3.42
+United States,2004,oil,3.29
+United States,2005,oil,3.13
+United States,2006,oil,1.77
+United States,2007,oil,1.82
+United States,2008,oil,1.35
+United States,2009,oil,1.23
+United States,2010,oil,1.15
+United States,2011,oil,1.02
+United States,2012,oil,0.97
+United States,2013,oil,0.99
+United States,2014,oil,1.07
+United States,2015,oil,1.09
+United States,2016,oil,0.97
+United States,2017,oil,0.94
+United States,2018,oil,1.02
+United States,2019,oil,0.9
+United States,2020,oil,0.85
+United States,2021,oil,0.85
+United States,2022,oil,0.9
+United States,2023,oil,0.78
+United States,2024,oil,0.69
+Australia,1985,gas,9.63
+Australia,1986,gas,11.1
+Australia,1987,gas,10.7
+Australia,1988,gas,10.7
+Australia,1989,gas,10.36
+Australia,1990,gas,8.15
+Australia,1991,gas,7.14
+Australia,1992,gas,7.46
+Australia,1993,gas,7.45
+Australia,1994,gas,8.01
+Australia,1995,gas,7.86
+Australia,1996,gas,6.67
+Australia,1997,gas,6.49
+Australia,1998,gas,7.31
+Australia,1999,gas,7.85
+Australia,2000,gas,7.73
+Australia,2001,gas,10.92
+Australia,2002,gas,13.67
+Australia,2003,gas,13.34
+Australia,2004,gas,11.94
+Australia,2005,gas,10.08
+Australia,2006,gas,11.47
+Australia,2007,gas,13.73
+Australia,2008,gas,14.8
+Australia,2009,gas,16.45
+Australia,2010,gas,18.64
+Australia,2011,gas,19.03
+Australia,2012,gas,19.87
+Australia,2013,gas,21.13
+Australia,2014,gas,21.67
+Australia,2015,gas,19.57
+Australia,2016,gas,18.63
+Australia,2017,gas,21.27
+Australia,2018,gas,19.59
+Australia,2019,gas,20.95
+Australia,2020,gas,20.01
+Australia,2021,gas,17.81
+Australia,2022,gas,18.62
+Australia,2023,gas,17.09
+Australia,2024,gas,17.43
+Brazil,1985,gas,0.0
+Brazil,1986,gas,0.0
+Brazil,1987,gas,0.0
+Brazil,1988,gas,0.0
+Brazil,1989,gas,0.1
+Brazil,1990,gas,0.15
+Brazil,1991,gas,0.16
+Brazil,1992,gas,0.16
+Brazil,1993,gas,0.16
+Brazil,1994,gas,0.19
+Brazil,1995,gas,0.21
+Brazil,1996,gas,0.34
+Brazil,1997,gas,0.39
+Brazil,1998,gas,0.42
+Brazil,1999,gas,0.81
+Brazil,2000,gas,1.17
+Brazil,2001,gas,3.02
+Brazil,2002,gas,3.59
+Brazil,2003,gas,3.6
+Brazil,2004,gas,4.97
+Brazil,2005,gas,4.67
+Brazil,2006,gas,4.35
+Brazil,2007,gas,3.48
+Brazil,2008,gas,6.21
+Brazil,2009,gas,2.86
+Brazil,2010,gas,7.07
+Brazil,2011,gas,4.72
+Brazil,2012,gas,8.46
+Brazil,2013,gas,12.09
+Brazil,2014,gas,13.73
+Brazil,2015,gas,13.68
+Brazil,2016,gas,9.76
+Brazil,2017,gas,11.13
+Brazil,2018,gas,9.08
+Brazil,2019,gas,10.41
+Brazil,2020,gas,9.46
+Brazil,2021,gas,13.25
+Brazil,2022,gas,6.22
+Brazil,2023,gas,5.45
+Brazil,2024,gas,6.54
+Canada,1985,gas,1.49
+Canada,1986,gas,1.48
+Canada,1987,gas,1.25
+Canada,1988,gas,1.87
+Canada,1989,gas,3.0
+Canada,1990,gas,2.03
+Canada,1991,gas,1.71
+Canada,1992,gas,2.55
+Canada,1993,gas,2.91
+Canada,1994,gas,2.82
+Canada,1995,gas,3.64
+Canada,1996,gas,3.31
+Canada,1997,gas,4.06
+Canada,1998,gas,4.79
+Canada,1999,gas,4.92
+Canada,2000,gas,5.93
+Canada,2001,gas,7.2
+Canada,2002,gas,6.47
+Canada,2003,gas,6.58
+Canada,2004,gas,6.76
+Canada,2005,gas,5.94
+Canada,2006,gas,6.64
+Canada,2007,gas,6.78
+Canada,2008,gas,6.24
+Canada,2009,gas,7.37
+Canada,2010,gas,8.69
+Canada,2011,gas,9.8
+Canada,2012,gas,9.93
+Canada,2013,gas,9.19
+Canada,2014,gas,9.96
+Canada,2015,gas,10.28
+Canada,2016,gas,9.87
+Canada,2017,gas,9.18
+Canada,2018,gas,10.7
+Canada,2019,gas,11.12
+Canada,2020,gas,11.52
+Canada,2021,gas,12.81
+Canada,2022,gas,13.62
+Canada,2023,gas,16.04
+Canada,2024,gas,17.21
+China,1985,gas,0.24
+China,1986,gas,0.38
+China,1987,gas,0.55
+China,1988,gas,0.38
+China,1989,gas,0.63
+China,1990,gas,0.45
+China,1991,gas,0.36
+China,1992,gas,0.33
+China,1993,gas,0.38
+China,1994,gas,0.34
+China,1995,gas,0.3
+China,1996,gas,0.26
+China,1997,gas,0.71
+China,1998,gas,0.52
+China,1999,gas,0.39
+China,2000,gas,0.43
+China,2001,gas,0.33
+China,2002,gas,0.25
+China,2003,gas,0.27
+China,2004,gas,0.34
+China,2005,gas,0.49
+China,2006,gas,0.83
+China,2007,gas,1.03
+China,2008,gas,0.99
+China,2009,gas,1.52
+China,2010,gas,1.85
+China,2011,gas,2.31
+China,2012,gas,2.21
+China,2013,gas,2.14
+China,2014,gas,2.3
+China,2015,gas,2.87
+China,2016,gas,3.07
+China,2017,gas,3.08
+China,2018,gas,3.01
+China,2019,gas,3.1
+China,2020,gas,3.25
+China,2021,gas,3.36
+China,2022,gas,3.11
+China,2023,gas,3.15
+China,2024,gas,3.18
+France,1985,gas,0.93
+France,1986,gas,0.8
+France,1987,gas,0.66
+France,1988,gas,0.63
+France,1989,gas,0.75
+France,1990,gas,0.73
+France,1991,gas,0.68
+France,1992,gas,0.69
+France,1993,gas,0.75
+France,1994,gas,0.77
+France,1995,gas,0.78
+France,1996,gas,0.81
+France,1997,gas,0.98
+France,1998,gas,0.98
+France,1999,gas,1.48
+France,2000,gas,2.16
+France,2001,gas,2.79
+France,2002,gas,3.33
+France,2003,gas,3.46
+France,2004,gas,3.72
+France,2005,gas,4.05
+France,2006,gas,3.84
+France,2007,gas,3.91
+France,2008,gas,3.86
+France,2009,gas,3.88
+France,2010,gas,4.23
+France,2011,gas,5.2
+France,2012,gas,4.01
+France,2013,gas,3.19
+France,2014,gas,2.32
+France,2015,gas,3.68
+France,2016,gas,6.26
+France,2017,gas,7.29
+France,2018,gas,5.3
+France,2019,gas,6.94
+France,2020,gas,6.69
+France,2021,gas,6.05
+France,2022,gas,9.76
+France,2023,gas,5.79
+France,2024,gas,3.22
+Germany,1985,gas,5.53
+Germany,1986,gas,5.87
+Germany,1987,gas,6.37
+Germany,1988,gas,6.23
+Germany,1989,gas,7.12
+Germany,1990,gas,6.62
+Germany,1991,gas,6.77
+Germany,1992,gas,6.18
+Germany,1993,gas,6.3
+Germany,1994,gas,6.93
+Germany,1995,gas,7.74
+Germany,1996,gas,8.31
+Germany,1997,gas,8.8
+Germany,1998,gas,9.24
+Germany,1999,gas,9.43
+Germany,2000,gas,8.65
+Germany,2001,gas,9.59
+Germany,2002,gas,9.64
+Germany,2003,gas,10.4
+Germany,2004,gas,10.28
+Germany,2005,gas,11.77
+Germany,2006,gas,11.86
+Germany,2007,gas,12.27
+Germany,2008,gas,13.99
+Germany,2009,gas,13.65
+Germany,2010,gas,14.22
+Germany,2011,gas,14.16
+Germany,2012,gas,12.25
+Germany,2013,gas,10.64
+Germany,2014,gas,9.8
+Germany,2015,gas,9.62
+Germany,2016,gas,12.57
+Germany,2017,gas,13.35
+Germany,2018,gas,12.9
+Germany,2019,gas,15.0
+Germany,2020,gas,16.76
+Germany,2021,gas,15.6
+Germany,2022,gas,13.94
+Germany,2023,gas,15.13
+Germany,2024,gas,15.81
+India,1985,gas,1.16
+India,1986,gas,1.82
+India,1987,gas,1.89
+India,1988,gas,1.49
+India,1989,gas,2.67
+India,1990,gas,3.46
+India,1991,gas,4.17
+India,1992,gas,4.82
+India,1993,gas,4.94
+India,1994,gas,5.65
+India,1995,gas,6.9
+India,1996,gas,7.24
+India,1997,gas,8.58
+India,1998,gas,9.96
+India,1999,gas,10.81
+India,2000,gas,9.79
+India,2001,gas,9.54
+India,2002,gas,10.31
+India,2003,gas,11.41
+India,2004,gas,10.97
+India,2005,gas,10.71
+India,2006,gas,10.03
+India,2007,gas,11.31
+India,2008,gas,10.37
+India,2009,gas,11.88
+India,2010,gas,12.6
+India,2011,gas,11.39
+India,2012,gas,8.84
+India,2013,gas,5.81
+India,2014,gas,5.09
+India,2015,gas,4.94
+India,2016,gas,5.21
+India,2017,gas,5.13
+India,2018,gas,4.53
+India,2019,gas,4.49
+India,2020,gas,4.78
+India,2021,gas,3.6
+India,2022,gas,2.56
+India,2023,gas,2.65
+India,2024,gas,2.77
+Italy,1985,gas,13.8
+Italy,1986,gas,14.51
+Italy,1987,gas,16.32
+Italy,1988,gas,16.48
+Italy,1989,gas,16.94
+Italy,1990,gas,18.63
+Italy,1991,gas,16.64
+Italy,1992,gas,15.93
+Italy,1993,gas,18.19
+Italy,1994,gas,17.84
+Italy,1995,gas,19.8
+Italy,1996,gas,20.97
+Italy,1997,gas,24.86
+Italy,1998,gas,27.94
+Italy,1999,gas,33.55
+Italy,2000,gas,37.55
+Italy,2001,gas,38.32
+Italy,2002,gas,35.82
+Italy,2003,gas,40.98
+Italy,2004,gas,44.21
+Italy,2005,gas,50.68
+Italy,2006,gas,51.75
+Italy,2007,gas,56.41
+Italy,2008,gas,55.45
+Italy,2009,gas,51.46
+Italy,2010,gas,51.52
+Italy,2011,gas,48.46
+Italy,2012,gas,43.74
+Italy,2013,gas,38.08
+Italy,2014,gas,33.87
+Italy,2015,gas,39.64
+Italy,2016,gas,44.12
+Italy,2017,gas,48.05
+Italy,2018,gas,44.94
+Italy,2019,gas,48.86
+Italy,2020,gas,48.3
+Italy,2021,gas,50.44
+Italy,2022,gas,50.49
+Italy,2023,gas,45.51
+Italy,2024,gas,44.32
+Japan,1985,gas,19.59
+Japan,1986,gas,19.93
+Japan,1987,gas,19.36
+Japan,1988,gas,19.41
+Japan,1989,gas,19.28
+Japan,1990,gas,20.08
+Japan,1991,gas,20.75
+Japan,1992,gas,20.57
+Japan,1993,gas,20.22
+Japan,1994,gas,20.75
+Japan,1995,gas,20.44
+Japan,1996,gas,21.24
+Japan,1997,gas,21.44
+Japan,1998,gas,22.34
+Japan,1999,gas,23.29
+Japan,2000,gas,23.51
+Japan,2001,gas,23.68
+Japan,2002,gas,22.91
+Japan,2003,gas,25.0
+Japan,2004,gas,23.0
+Japan,2005,gas,21.95
+Japan,2006,gas,24.05
+Japan,2007,gas,25.15
+Japan,2008,gas,27.44
+Japan,2009,gas,29.15
+Japan,2010,gas,28.21
+Japan,2011,gas,34.4
+Japan,2012,gas,39.34
+Japan,2013,gas,38.94
+Japan,2014,gas,42.43
+Japan,2015,gas,40.53
+Japan,2016,gas,43.1
+Japan,2017,gas,43.1
+Japan,2018,gas,41.15
+Japan,2019,gas,39.81
+Japan,2020,gas,40.5
+Japan,2021,gas,37.29
+Japan,2022,gas,36.41
+Japan,2023,gas,34.47
+Japan,2024,gas,34.07
+Norway,1985,gas,0.0
+Norway,1986,gas,0.0
+Norway,1987,gas,0.0
+Norway,1988,gas,0.0
+Norway,1989,gas,0.0
+Norway,1990,gas,0.0
+Norway,1991,gas,0.0
+Norway,1992,gas,0.0
+Norway,1993,gas,0.01
+Norway,1994,gas,0.13
+Norway,1995,gas,0.16
+Norway,1996,gas,0.27
+Norway,1997,gas,0.22
+Norway,1998,gas,0.19
+Norway,1999,gas,0.23
+Norway,2000,gas,0.15
+Norway,2001,gas,0.2
+Norway,2002,gas,0.15
+Norway,2003,gas,0.28
+Norway,2004,gas,0.34
+Norway,2005,gas,0.28
+Norway,2006,gas,0.39
+Norway,2007,gas,0.56
+Norway,2008,gas,0.31
+Norway,2009,gas,3.23
+Norway,2010,gas,3.9
+Norway,2011,gas,2.95
+Norway,2012,gas,1.53
+Norway,2013,gas,1.55
+Norway,2014,gas,1.58
+Norway,2015,gas,1.54
+Norway,2016,gas,1.49
+Norway,2017,gas,1.39
+Norway,2018,gas,1.49
+Norway,2019,gas,1.54
+Norway,2020,gas,1.04
+Norway,2021,gas,0.2
+Norway,2022,gas,0.79
+Norway,2023,gas,1.0
+Norway,2024,gas,0.94
+Poland,1985,gas,0.06
+Poland,1986,gas,0.05
+Poland,1987,gas,0.12
+Poland,1988,gas,0.07
+Poland,1989,gas,0.08
+Poland,1990,gas,0.1
+Poland,1991,gas,0.08
+Poland,1992,gas,0.08
+Poland,1993,gas,0.08
+Poland,1994,gas,0.11
+Poland,1995,gas,0.19
+Poland,1996,gas,0.23
+Poland,1997,gas,0.16
+Poland,1998,gas,0.22
+Poland,1999,gas,0.44
+Poland,2000,gas,0.65
+Poland,2001,gas,0.95
+Poland,2002,gas,1.54
+Poland,2003,gas,1.61
+Poland,2004,gas,2.11
+Poland,2005,gas,3.32
+Poland,2006,gas,2.85
+Poland,2007,gas,2.83
+Poland,2008,gas,3.03
+Poland,2009,gas,3.18
+Poland,2010,gas,3.06
+Poland,2011,gas,3.57
+Poland,2012,gas,3.88
+Poland,2013,gas,3.22
+Poland,2014,gas,3.37
+Poland,2015,gas,3.89
+Poland,2016,gas,4.72
+Poland,2017,gas,5.9
+Poland,2018,gas,7.45
+Poland,2019,gas,9.07
+Poland,2020,gas,11.0
+Poland,2021,gas,8.85
+Poland,2022,gas,6.36
+Poland,2023,gas,9.96
+Poland,2024,gas,11.89
+South Africa,1985,gas,0.0
+South Africa,1986,gas,0.0
+South Africa,1987,gas,0.0
+South Africa,1988,gas,0.0
+South Africa,1989,gas,0.0
+South Africa,1990,gas,0.0
+South Africa,1991,gas,0.0
+South Africa,1992,gas,0.0
+South Africa,1993,gas,0.0
+South Africa,1994,gas,0.0
+South Africa,1995,gas,0.0
+South Africa,1996,gas,0.0
+South Africa,1997,gas,0.0
+South Africa,1998,gas,0.0
+South Africa,1999,gas,0.0
+South Africa,2000,gas,0.0
+South Africa,2001,gas,0.0
+South Africa,2002,gas,0.0
+South Africa,2003,gas,0.0
+South Africa,2004,gas,0.0
+South Africa,2005,gas,0.04
+South Africa,2006,gas,0.01
+South Africa,2007,gas,0.03
+South Africa,2008,gas,0.03
+South Africa,2009,gas,0.0
+South Africa,2010,gas,0.32
+South Africa,2011,gas,0.34
+South Africa,2012,gas,0.69
+South Africa,2013,gas,1.18
+South Africa,2014,gas,1.23
+South Africa,2015,gas,0.0
+South Africa,2016,gas,0.0
+South Africa,2017,gas,0.0
+South Africa,2018,gas,0.0
+South Africa,2019,gas,0.0
+South Africa,2020,gas,0.0
+South Africa,2021,gas,0.0
+South Africa,2022,gas,0.0
+South Africa,2023,gas,0.0
+South Africa,2024,gas,0.0
+Spain,1985,gas,2.02
+Spain,1986,gas,1.67
+Spain,1987,gas,1.14
+Spain,1988,gas,1.0
+Spain,1989,gas,0.96
+Spain,1990,gas,1.0
+Spain,1991,gas,0.88
+Spain,1992,gas,1.09
+Spain,1993,gas,0.77
+Spain,1994,gas,2.02
+Spain,1995,gas,2.27
+Spain,1996,gas,3.92
+Spain,1997,gas,9.61
+Spain,1998,gas,8.38
+Spain,1999,gas,9.27
+Spain,2000,gas,9.13
+Spain,2001,gas,10.02
+Spain,2002,gas,13.5
+Spain,2003,gas,15.3
+Spain,2004,gas,20.05
+Spain,2005,gas,27.3
+Spain,2006,gas,30.64
+Spain,2007,gas,31.41
+Spain,2008,gas,38.99
+Spain,2009,gas,37.06
+Spain,2010,gas,31.85
+Spain,2011,gas,29.33
+Spain,2012,gas,24.94
+Spain,2013,gas,20.44
+Spain,2014,gas,17.22
+Spain,2015,gas,18.94
+Spain,2016,gas,19.52
+Spain,2017,gas,23.51
+Spain,2018,gas,21.37
+Spain,2019,gas,30.94
+Spain,2020,gas,26.88
+Spain,2021,gas,26.41
+Spain,2022,gas,29.98
+Spain,2023,gas,23.06
+Spain,2024,gas,18.63
+Turkey,1985,gas,0.17
+Turkey,1986,gas,3.38
+Turkey,1987,gas,5.71
+Turkey,1988,gas,6.75
+Turkey,1989,gas,18.32
+Turkey,1990,gas,17.71
+Turkey,1991,gas,20.9
+Turkey,1992,gas,16.05
+Turkey,1993,gas,14.62
+Turkey,1994,gas,17.64
+Turkey,1995,gas,19.23
+Turkey,1996,gas,18.1
+Turkey,1997,gas,21.38
+Turkey,1998,gas,22.38
+Turkey,1999,gas,31.28
+Turkey,2000,gas,37.42
+Turkey,2001,gas,40.67
+Turkey,2002,gas,40.89
+Turkey,2003,gas,45.54
+Turkey,2004,gas,41.58
+Turkey,2005,gas,45.46
+Turkey,2006,gas,45.78
+Turkey,2007,gas,49.62
+Turkey,2008,gas,49.75
+Turkey,2009,gas,49.33
+Turkey,2010,gas,46.47
+Turkey,2011,gas,45.36
+Turkey,2012,gas,43.63
+Turkey,2013,gas,43.77
+Turkey,2014,gas,47.86
+Turkey,2015,gas,37.9
+Turkey,2016,gas,32.52
+Turkey,2017,gas,37.17
+Turkey,2018,gas,30.01
+Turkey,2019,gas,18.28
+Turkey,2020,gas,22.54
+Turkey,2021,gas,32.74
+Turkey,2022,gas,22.42
+Turkey,2023,gas,20.79
+Turkey,2024,gas,18.54
+United Kingdom,1985,gas,0.99
+United Kingdom,1986,gas,0.58
+United Kingdom,1987,gas,1.51
+United Kingdom,1988,gas,1.57
+United Kingdom,1989,gas,1.59
+United Kingdom,1990,gas,1.56
+United Kingdom,1991,gas,1.8
+United Kingdom,1992,gas,3.92
+United Kingdom,1993,gas,10.54
+United Kingdom,1994,gas,16.31
+United Kingdom,1995,gas,18.89
+United Kingdom,1996,gas,23.97
+United Kingdom,1997,gas,31.64
+United Kingdom,1998,gas,32.48
+United Kingdom,1999,gas,38.82
+United Kingdom,2000,gas,39.27
+United Kingdom,2001,gas,36.88
+United Kingdom,2002,gas,39.32
+United Kingdom,2003,gas,37.39
+United Kingdom,2004,gas,39.87
+United Kingdom,2005,gas,38.32
+United Kingdom,2006,gas,35.45
+United Kingdom,2007,gas,41.78
+United Kingdom,2008,gas,45.31
+United Kingdom,2009,gas,44.19
+United Kingdom,2010,gas,45.97
+United Kingdom,2011,gas,39.81
+United Kingdom,2012,gas,27.53
+United Kingdom,2013,gas,26.75
+United Kingdom,2014,gas,29.84
+United Kingdom,2015,gas,29.47
+United Kingdom,2016,gas,42.2
+United Kingdom,2017,gas,40.43
+United Kingdom,2018,gas,39.4
+United Kingdom,2019,gas,40.68
+United Kingdom,2020,gas,36.06
+United Kingdom,2021,gas,39.9
+United Kingdom,2022,gas,38.55
+United Kingdom,2023,gas,34.75
+United Kingdom,2024,gas,30.37
+United States,1985,gas,11.98
+United States,1986,gas,10.13
+United States,1987,gas,10.74
+United States,1988,gas,9.47
+United States,1989,gas,12.22
+United States,1990,gas,12.67
+United States,1991,gas,12.83
+United States,1992,gas,13.55
+United States,1993,gas,13.42
+United States,1994,gas,14.65
+United States,1995,gas,15.28
+United States,1996,gas,13.65
+United States,1997,gas,14.18
+United States,1998,gas,15.14
+United States,1999,gas,15.53
+United States,2000,gas,16.18
+United States,2001,gas,17.15
+United States,2002,gas,17.98
+United States,2003,gas,16.8
+United States,2004,gas,17.97
+United States,2005,gas,18.86
+United States,2006,gas,20.17
+United States,2007,gas,21.64
+United States,2008,gas,21.5
+United States,2009,gas,23.38
+United States,2010,gas,24.01
+United States,2011,gas,24.79
+United States,2012,gas,30.34
+United States,2013,gas,27.74
+United States,2014,gas,27.51
+United States,2015,gas,32.65
+United States,2016,gas,33.72
+United States,2017,gas,31.99
+United States,2018,gas,34.97
+United States,2019,gas,38.14
+United States,2020,gas,40.17
+United States,2021,gas,38.02
+United States,2022,gas,39.35
+United States,2023,gas,42.46
+United States,2024,gas,42.58
+Australia,1985,nuclear,0.0
+Australia,1986,nuclear,0.0
+Australia,1987,nuclear,0.0
+Australia,1988,nuclear,0.0
+Australia,1989,nuclear,0.0
+Australia,1990,nuclear,0.0
+Australia,1991,nuclear,0.0
+Australia,1992,nuclear,0.0
+Australia,1993,nuclear,0.0
+Australia,1994,nuclear,0.0
+Australia,1995,nuclear,0.0
+Australia,1996,nuclear,0.0
+Australia,1997,nuclear,0.0
+Australia,1998,nuclear,0.0
+Australia,1999,nuclear,0.0
+Australia,2000,nuclear,0.0
+Australia,2001,nuclear,0.0
+Australia,2002,nuclear,0.0
+Australia,2003,nuclear,0.0
+Australia,2004,nuclear,0.0
+Australia,2005,nuclear,0.0
+Australia,2006,nuclear,0.0
+Australia,2007,nuclear,0.0
+Australia,2008,nuclear,0.0
+Australia,2009,nuclear,0.0
+Australia,2010,nuclear,0.0
+Australia,2011,nuclear,0.0
+Australia,2012,nuclear,0.0
+Australia,2013,nuclear,0.0
+Australia,2014,nuclear,0.0
+Australia,2015,nuclear,0.0
+Australia,2016,nuclear,0.0
+Australia,2017,nuclear,0.0
+Australia,2018,nuclear,0.0
+Australia,2019,nuclear,0.0
+Australia,2020,nuclear,0.0
+Australia,2021,nuclear,0.0
+Australia,2022,nuclear,0.0
+Australia,2023,nuclear,0.0
+Australia,2024,nuclear,0.0
+Brazil,1985,nuclear,1.77
+Brazil,1986,nuclear,0.07
+Brazil,1987,nuclear,0.49
+Brazil,1988,nuclear,0.29
+Brazil,1989,nuclear,0.84
+Brazil,1990,nuclear,1.02
+Brazil,1991,nuclear,0.63
+Brazil,1992,nuclear,0.74
+Brazil,1993,nuclear,0.18
+Brazil,1994,nuclear,0.02
+Brazil,1995,nuclear,0.93
+Brazil,1996,nuclear,0.85
+Brazil,1997,nuclear,1.05
+Brazil,1998,nuclear,1.04
+Brazil,1999,nuclear,1.22
+Brazil,2000,nuclear,1.73
+Brazil,2001,nuclear,4.35
+Brazil,2002,nuclear,4.0
+Brazil,2003,nuclear,3.67
+Brazil,2004,nuclear,3.0
+Brazil,2005,nuclear,2.44
+Brazil,2006,nuclear,3.28
+Brazil,2007,nuclear,2.77
+Brazil,2008,nuclear,3.02
+Brazil,2009,nuclear,2.78
+Brazil,2010,nuclear,2.82
+Brazil,2011,nuclear,2.94
+Brazil,2012,nuclear,2.9
+Brazil,2013,nuclear,2.71
+Brazil,2014,nuclear,2.6
+Brazil,2015,nuclear,2.53
+Brazil,2016,nuclear,2.74
+Brazil,2017,nuclear,2.67
+Brazil,2018,nuclear,2.61
+Brazil,2019,nuclear,2.55
+Brazil,2020,nuclear,2.23
+Brazil,2021,nuclear,2.24
+Brazil,2022,nuclear,2.15
+Brazil,2023,nuclear,2.05
+Brazil,2024,nuclear,2.12
+Canada,1985,nuclear,13.24
+Canada,1986,nuclear,15.27
+Canada,1987,nuclear,15.64
+Canada,1988,nuclear,16.46
+Canada,1989,nuclear,16.04
+Canada,1990,nuclear,15.21
+Canada,1991,nuclear,16.77
+Canada,1992,nuclear,15.57
+Canada,1993,nuclear,17.76
+Canada,1994,nuclear,19.57
+Canada,1995,nuclear,17.69
+Canada,1996,nuclear,16.38
+Canada,1997,nuclear,14.57
+Canada,1998,nuclear,12.88
+Canada,1999,nuclear,12.87
+Canada,2000,nuclear,11.97
+Canada,2001,nuclear,12.96
+Canada,2002,nuclear,12.5
+Canada,2003,nuclear,12.64
+Canada,2004,nuclear,15.0
+Canada,2005,nuclear,14.73
+Canada,2006,nuclear,15.99
+Canada,2007,nuclear,14.64
+Canada,2008,nuclear,15.01
+Canada,2009,nuclear,14.57
+Canada,2010,nuclear,14.83
+Canada,2011,nuclear,14.56
+Canada,2012,nuclear,14.8
+Canada,2013,nuclear,15.67
+Canada,2014,nuclear,16.32
+Canada,2015,nuclear,15.29
+Canada,2016,nuclear,15.1
+Canada,2017,nuclear,15.03
+Canada,2018,nuclear,15.13
+Canada,2019,nuclear,15.33
+Canada,2020,nuclear,14.87
+Canada,2021,nuclear,14.1
+Canada,2022,nuclear,13.05
+Canada,2023,nuclear,13.79
+Canada,2024,nuclear,13.42
+China,1985,nuclear,0.0
+China,1986,nuclear,0.0
+China,1987,nuclear,0.0
+China,1988,nuclear,0.0
+China,1989,nuclear,0.0
+China,1990,nuclear,0.0
+China,1991,nuclear,0.0
+China,1992,nuclear,0.0
+China,1993,nuclear,0.2
+China,1994,nuclear,1.59
+China,1995,nuclear,1.28
+China,1996,nuclear,1.33
+China,1997,nuclear,1.27
+China,1998,nuclear,1.21
+China,1999,nuclear,1.21
+China,2000,nuclear,1.23
+China,2001,nuclear,1.18
+China,2002,nuclear,1.52
+China,2003,nuclear,2.27
+China,2004,nuclear,2.29
+China,2005,nuclear,2.12
+China,2006,nuclear,1.91
+China,2007,nuclear,1.89
+China,2008,nuclear,1.96
+China,2009,nuclear,1.89
+China,2010,nuclear,1.78
+China,2011,nuclear,1.85
+China,2012,nuclear,1.97
+China,2013,nuclear,2.05
+China,2014,nuclear,2.3
+China,2015,nuclear,2.95
+China,2016,nuclear,3.48
+China,2017,nuclear,3.76
+China,2018,nuclear,4.12
+China,2019,nuclear,4.65
+China,2020,nuclear,4.71
+China,2021,nuclear,4.77
+China,2022,nuclear,4.72
+China,2023,nuclear,4.6
+China,2024,nuclear,4.47
+France,1985,nuclear,66.37
+France,1986,nuclear,71.38
+France,1987,nuclear,71.43
+France,1988,nuclear,71.54
+France,1989,nuclear,76.43
+France,1990,nuclear,75.49
+France,1991,nuclear,73.58
+France,1992,nuclear,73.81
+France,1993,nuclear,78.66
+France,1994,nuclear,76.13
+France,1995,nuclear,77.08
+France,1996,nuclear,78.25
+France,1997,nuclear,79.21
+France,1998,nuclear,76.69
+France,1999,nuclear,75.88
+France,2000,nuclear,77.96
+France,2001,nuclear,77.6
+France,2002,nuclear,79.23
+France,2003,nuclear,78.89
+France,2004,nuclear,79.15
+France,2005,nuclear,79.34
+France,2006,nuclear,79.36
+France,2007,nuclear,78.27
+France,2008,nuclear,77.51
+France,2009,nuclear,77.47
+France,2010,nuclear,76.2
+France,2011,nuclear,77.93
+France,2012,nuclear,74.95
+France,2013,nuclear,73.46
+France,2014,nuclear,77.07
+France,2015,nuclear,76.19
+France,2016,nuclear,72.15
+France,2017,nuclear,71.68
+France,2018,nuclear,71.66
+France,2019,nuclear,70.56
+France,2020,nuclear,67.11
+France,2021,nuclear,68.94
+France,2022,nuclear,62.92
+France,2023,nuclear,65.2
+France,2024,nuclear,67.72
+Germany,1985,nuclear,27.37
+Germany,1986,nuclear,25.7
+Germany,1987,nuclear,27.4
+Germany,1988,nuclear,29.46
+Germany,1989,nuclear,29.83
+Germany,1990,nuclear,28.12
+Germany,1991,nuclear,27.47
+Germany,1992,nuclear,29.75
+Germany,1993,nuclear,29.44
+Germany,1994,nuclear,28.92
+Germany,1995,nuclear,28.85
+Germany,1996,nuclear,29.19
+Germany,1997,nuclear,31.17
+Germany,1998,nuclear,29.43
+Germany,1999,nuclear,30.95
+Germany,2000,nuclear,29.81
+Germany,2001,nuclear,29.59
+Germany,2002,nuclear,28.24
+Germany,2003,nuclear,27.42
+Germany,2004,nuclear,27.41
+Germany,2005,nuclear,26.58
+Germany,2006,nuclear,26.54
+Germany,2007,nuclear,22.27
+Germany,2008,nuclear,23.48
+Germany,2009,nuclear,22.95
+Germany,2010,nuclear,22.52
+Germany,2011,nuclear,17.85
+Germany,2012,nuclear,16.05
+Germany,2013,nuclear,15.45
+Germany,2014,nuclear,15.7
+Germany,2015,nuclear,14.36
+Germany,2016,nuclear,13.19
+Germany,2017,nuclear,11.84
+Germany,2018,nuclear,12.02
+Germany,2019,nuclear,12.51
+Germany,2020,nuclear,11.36
+Germany,2021,nuclear,11.94
+Germany,2022,nuclear,6.12
+Germany,2023,nuclear,1.42
+Germany,2024,nuclear,0.0
+India,1985,nuclear,2.42
+India,1986,nuclear,2.48
+India,1987,nuclear,2.38
+India,1988,nuclear,2.52
+India,1989,nuclear,1.48
+India,1990,nuclear,2.22
+India,1991,nuclear,1.69
+India,1992,nuclear,1.9
+India,1993,nuclear,1.72
+India,1994,nuclear,1.28
+India,1995,nuclear,1.79
+India,1996,nuclear,1.9
+India,1997,nuclear,2.15
+India,1998,nuclear,2.26
+India,1999,nuclear,2.33
+India,2000,nuclear,2.76
+India,2001,nuclear,3.22
+India,2002,nuclear,3.17
+India,2003,nuclear,2.84
+India,2004,nuclear,3.04
+India,2005,nuclear,2.52
+India,2006,nuclear,2.37
+India,2007,nuclear,2.24
+India,2008,nuclear,1.84
+India,2009,nuclear,1.91
+India,2010,nuclear,2.46
+India,2011,nuclear,3.12
+India,2012,nuclear,3.04
+India,2013,nuclear,2.92
+India,2014,nuclear,2.76
+India,2015,nuclear,2.92
+India,2016,nuclear,2.72
+India,2017,nuclear,2.56
+India,2018,nuclear,2.48
+India,2019,nuclear,2.82
+India,2020,nuclear,2.85
+India,2021,nuclear,2.62
+India,2022,nuclear,2.56
+India,2023,nuclear,2.51
+India,2024,nuclear,2.69
+Italy,1985,nuclear,3.92
+Italy,1986,nuclear,4.73
+Italy,1987,nuclear,0.09
+Italy,1988,nuclear,0.0
+Italy,1989,nuclear,0.0
+Italy,1990,nuclear,0.0
+Italy,1991,nuclear,0.0
+Italy,1992,nuclear,0.0
+Italy,1993,nuclear,0.0
+Italy,1994,nuclear,0.0
+Italy,1995,nuclear,0.0
+Italy,1996,nuclear,0.0
+Italy,1997,nuclear,0.0
+Italy,1998,nuclear,0.0
+Italy,1999,nuclear,0.0
+Italy,2000,nuclear,0.0
+Italy,2001,nuclear,0.0
+Italy,2002,nuclear,0.0
+Italy,2003,nuclear,0.0
+Italy,2004,nuclear,0.0
+Italy,2005,nuclear,0.0
+Italy,2006,nuclear,0.0
+Italy,2007,nuclear,0.0
+Italy,2008,nuclear,0.0
+Italy,2009,nuclear,0.0
+Italy,2010,nuclear,0.0
+Italy,2011,nuclear,0.0
+Italy,2012,nuclear,0.0
+Italy,2013,nuclear,0.0
+Italy,2014,nuclear,0.0
+Italy,2015,nuclear,0.0
+Italy,2016,nuclear,0.0
+Italy,2017,nuclear,0.0
+Italy,2018,nuclear,0.0
+Italy,2019,nuclear,0.0
+Italy,2020,nuclear,0.0
+Italy,2021,nuclear,0.0
+Italy,2022,nuclear,0.0
+Italy,2023,nuclear,0.0
+Italy,2024,nuclear,0.0
+Japan,1985,nuclear,24.41
+Japan,1986,nuclear,25.18
+Japan,1987,nuclear,27.04
+Japan,1988,nuclear,23.78
+Japan,1989,nuclear,23.95
+Japan,1990,nuclear,22.59
+Japan,1991,nuclear,23.49
+Japan,1992,nuclear,24.24
+Japan,1993,nuclear,27.47
+Japan,1994,nuclear,26.91
+Japan,1995,nuclear,29.15
+Japan,1996,nuclear,29.58
+Japan,1997,nuclear,31.35
+Japan,1998,nuclear,31.65
+Japan,1999,nuclear,30.19
+Japan,2000,nuclear,29.02
+Japan,2001,nuclear,29.59
+Japan,2002,nuclear,28.49
+Japan,2003,nuclear,21.06
+Japan,2004,nuclear,25.5
+Japan,2005,nuclear,25.41
+Japan,2006,nuclear,26.13
+Japan,2007,nuclear,23.64
+Japan,2008,nuclear,21.27
+Japan,2009,nuclear,24.65
+Japan,2010,nuclear,25.29
+Japan,2011,nuclear,14.76
+Japan,2012,nuclear,1.63
+Japan,2013,nuclear,1.34
+Japan,2014,nuclear,0.0
+Japan,2015,nuclear,0.44
+Japan,2016,nuclear,1.66
+Japan,2017,nuclear,2.7
+Japan,2018,nuclear,4.53
+Japan,2019,nuclear,6.27
+Japan,2020,nuclear,4.25
+Japan,2021,nuclear,5.92
+Japan,2022,nuclear,4.98
+Japan,2023,nuclear,7.69
+Japan,2024,nuclear,8.35
+Norway,1985,nuclear,0.0
+Norway,1986,nuclear,0.0
+Norway,1987,nuclear,0.0
+Norway,1988,nuclear,0.0
+Norway,1989,nuclear,0.0
+Norway,1990,nuclear,0.0
+Norway,1991,nuclear,0.0
+Norway,1992,nuclear,0.0
+Norway,1993,nuclear,0.0
+Norway,1994,nuclear,0.0
+Norway,1995,nuclear,0.0
+Norway,1996,nuclear,0.0
+Norway,1997,nuclear,0.0
+Norway,1998,nuclear,0.0
+Norway,1999,nuclear,0.0
+Norway,2000,nuclear,0.0
+Norway,2001,nuclear,0.0
+Norway,2002,nuclear,0.0
+Norway,2003,nuclear,0.0
+Norway,2004,nuclear,0.0
+Norway,2005,nuclear,0.0
+Norway,2006,nuclear,0.0
+Norway,2007,nuclear,0.0
+Norway,2008,nuclear,0.0
+Norway,2009,nuclear,0.0
+Norway,2010,nuclear,0.0
+Norway,2011,nuclear,0.0
+Norway,2012,nuclear,0.0
+Norway,2013,nuclear,0.0
+Norway,2014,nuclear,0.0
+Norway,2015,nuclear,0.0
+Norway,2016,nuclear,0.0
+Norway,2017,nuclear,0.0
+Norway,2018,nuclear,0.0
+Norway,2019,nuclear,0.0
+Norway,2020,nuclear,0.0
+Norway,2021,nuclear,0.0
+Norway,2022,nuclear,0.0
+Norway,2023,nuclear,0.0
+Norway,2024,nuclear,0.0
+Poland,1985,nuclear,0.0
+Poland,1986,nuclear,0.0
+Poland,1987,nuclear,0.0
+Poland,1988,nuclear,0.0
+Poland,1989,nuclear,0.0
+Poland,1990,nuclear,0.0
+Poland,1991,nuclear,0.0
+Poland,1992,nuclear,0.0
+Poland,1993,nuclear,0.0
+Poland,1994,nuclear,0.0
+Poland,1995,nuclear,0.0
+Poland,1996,nuclear,0.0
+Poland,1997,nuclear,0.0
+Poland,1998,nuclear,0.0
+Poland,1999,nuclear,0.0
+Poland,2000,nuclear,0.0
+Poland,2001,nuclear,0.0
+Poland,2002,nuclear,0.0
+Poland,2003,nuclear,0.0
+Poland,2004,nuclear,0.0
+Poland,2005,nuclear,0.0
+Poland,2006,nuclear,0.0
+Poland,2007,nuclear,0.0
+Poland,2008,nuclear,0.0
+Poland,2009,nuclear,0.0
+Poland,2010,nuclear,0.0
+Poland,2011,nuclear,0.0
+Poland,2012,nuclear,0.0
+Poland,2013,nuclear,0.0
+Poland,2014,nuclear,0.0
+Poland,2015,nuclear,0.0
+Poland,2016,nuclear,0.0
+Poland,2017,nuclear,0.0
+Poland,2018,nuclear,0.0
+Poland,2019,nuclear,0.0
+Poland,2020,nuclear,0.0
+Poland,2021,nuclear,0.0
+Poland,2022,nuclear,0.0
+Poland,2023,nuclear,0.0
+Poland,2024,nuclear,0.0
+South Africa,1985,nuclear,3.76
+South Africa,1986,nuclear,6.01
+South Africa,1987,nuclear,4.09
+South Africa,1988,nuclear,6.69
+South Africa,1989,nuclear,6.84
+South Africa,1990,nuclear,5.11
+South Africa,1991,nuclear,5.49
+South Africa,1992,nuclear,5.57
+South Africa,1993,nuclear,4.18
+South Africa,1994,nuclear,5.38
+South Africa,1995,nuclear,6.1
+South Africa,1996,nuclear,5.95
+South Africa,1997,nuclear,6.09
+South Africa,1998,nuclear,6.71
+South Africa,1999,nuclear,6.41
+South Africa,2000,nuclear,6.18
+South Africa,2001,nuclear,5.1
+South Africa,2002,nuclear,5.44
+South Africa,2003,nuclear,5.4
+South Africa,2004,nuclear,5.47
+South Africa,2005,nuclear,4.61
+South Africa,2006,nuclear,3.95
+South Africa,2007,nuclear,4.3
+South Africa,2008,nuclear,5.03
+South Africa,2009,nuclear,5.13
+South Africa,2010,nuclear,5.21
+South Africa,2011,nuclear,4.91
+South Africa,2012,nuclear,5.03
+South Africa,2013,nuclear,5.51
+South Africa,2014,nuclear,5.41
+South Africa,2015,nuclear,4.9
+South Africa,2016,nuclear,5.95
+South Africa,2017,nuclear,5.56
+South Africa,2018,nuclear,4.52
+South Africa,2019,nuclear,5.24
+South Africa,2020,nuclear,4.11
+South Africa,2021,nuclear,5.03
+South Africa,2022,nuclear,4.22
+South Africa,2023,nuclear,3.48
+South Africa,2024,nuclear,3.15
+Spain,1985,nuclear,22.58
+Spain,1986,nuclear,29.48
+Spain,1987,nuclear,31.43
+Spain,1988,nuclear,36.81
+Spain,1989,nuclear,38.53
+Spain,1990,nuclear,35.9
+Spain,1991,nuclear,35.93
+Spain,1992,nuclear,35.61
+Spain,1993,nuclear,36.14
+Spain,1994,nuclear,34.53
+Spain,1995,nuclear,33.6
+Spain,1996,nuclear,32.52
+Spain,1997,nuclear,29.24
+Spain,1998,nuclear,30.5
+Spain,1999,nuclear,28.62
+Spain,2000,nuclear,28.16
+Spain,2001,nuclear,27.34
+Spain,2002,nuclear,26.27
+Spain,2003,nuclear,24.05
+Spain,2004,nuclear,23.0
+Spain,2005,nuclear,19.88
+Spain,2006,nuclear,20.34
+Spain,2007,nuclear,18.25
+Spain,2008,nuclear,19.04
+Spain,2009,nuclear,18.15
+Spain,2010,nuclear,20.82
+Spain,2011,nuclear,19.8
+Spain,2012,nuclear,20.91
+Spain,2013,nuclear,20.16
+Spain,2014,nuclear,20.88
+Spain,2015,nuclear,20.64
+Spain,2016,nuclear,21.66
+Spain,2017,nuclear,21.31
+Spain,2018,nuclear,20.55
+Spain,2019,nuclear,21.57
+Spain,2020,nuclear,22.47
+Spain,2021,nuclear,20.89
+Spain,2022,nuclear,20.4
+Spain,2023,nuclear,20.38
+Spain,2024,nuclear,19.41
+Turkey,1985,nuclear,0.0
+Turkey,1986,nuclear,0.0
+Turkey,1987,nuclear,0.0
+Turkey,1988,nuclear,0.0
+Turkey,1989,nuclear,0.0
+Turkey,1990,nuclear,0.0
+Turkey,1991,nuclear,0.0
+Turkey,1992,nuclear,0.0
+Turkey,1993,nuclear,0.0
+Turkey,1994,nuclear,0.0
+Turkey,1995,nuclear,0.0
+Turkey,1996,nuclear,0.0
+Turkey,1997,nuclear,0.0
+Turkey,1998,nuclear,0.0
+Turkey,1999,nuclear,0.0
+Turkey,2000,nuclear,0.0
+Turkey,2001,nuclear,0.0
+Turkey,2002,nuclear,0.0
+Turkey,2003,nuclear,0.0
+Turkey,2004,nuclear,0.0
+Turkey,2005,nuclear,0.0
+Turkey,2006,nuclear,0.0
+Turkey,2007,nuclear,0.0
+Turkey,2008,nuclear,0.0
+Turkey,2009,nuclear,0.0
+Turkey,2010,nuclear,0.0
+Turkey,2011,nuclear,0.0
+Turkey,2012,nuclear,0.0
+Turkey,2013,nuclear,0.0
+Turkey,2014,nuclear,0.0
+Turkey,2015,nuclear,0.0
+Turkey,2016,nuclear,0.0
+Turkey,2017,nuclear,0.0
+Turkey,2018,nuclear,0.0
+Turkey,2019,nuclear,0.0
+Turkey,2020,nuclear,0.0
+Turkey,2021,nuclear,0.0
+Turkey,2022,nuclear,0.0
+Turkey,2023,nuclear,0.0
+Turkey,2024,nuclear,0.0
+United Kingdom,1985,nuclear,20.82
+United Kingdom,1986,nuclear,19.81
+United Kingdom,1987,nuclear,18.4
+United Kingdom,1988,nuclear,20.81
+United Kingdom,1989,nuclear,23.08
+United Kingdom,1990,nuclear,20.56
+United Kingdom,1991,nuclear,21.85
+United Kingdom,1992,nuclear,23.93
+United Kingdom,1993,nuclear,27.65
+United Kingdom,1994,nuclear,27.03
+United Kingdom,1995,nuclear,26.36
+United Kingdom,1996,nuclear,26.98
+United Kingdom,1997,nuclear,27.99
+United Kingdom,1998,nuclear,27.43
+United Kingdom,1999,nuclear,25.84
+United Kingdom,2000,nuclear,22.56
+United Kingdom,2001,nuclear,23.41
+United Kingdom,2002,nuclear,22.69
+United Kingdom,2003,nuclear,22.27
+United Kingdom,2004,nuclear,20.31
+United Kingdom,2005,nuclear,20.49
+United Kingdom,2006,nuclear,18.99
+United Kingdom,2007,nuclear,15.88
+United Kingdom,2008,nuclear,13.49
+United Kingdom,2009,nuclear,18.34
+United Kingdom,2010,nuclear,16.26
+United Kingdom,2011,nuclear,18.75
+United Kingdom,2012,nuclear,19.35
+United Kingdom,2013,nuclear,19.71
+United Kingdom,2014,nuclear,18.86
+United Kingdom,2015,nuclear,20.76
+United Kingdom,2016,nuclear,21.15
+United Kingdom,2017,nuclear,20.8
+United Kingdom,2018,nuclear,19.49
+United Kingdom,2019,nuclear,17.17
+United Kingdom,2020,nuclear,16.19
+United Kingdom,2021,nuclear,14.97
+United Kingdom,2022,nuclear,14.6
+United Kingdom,2023,nuclear,13.88
+United Kingdom,2024,nuclear,14.28
+United States,1985,nuclear,15.41
+United States,1986,nuclear,16.53
+United States,1987,nuclear,17.56
+United States,1988,nuclear,19.32
+United States,1989,nuclear,17.97
+United States,1990,nuclear,19.19
+United States,1991,nuclear,20.17
+United States,1992,nuclear,20.32
+United States,1993,nuclear,19.33
+United States,1994,nuclear,19.95
+United States,1995,nuclear,20.31
+United States,1996,nuclear,19.82
+United States,1997,nuclear,18.21
+United States,1998,nuclear,18.79
+United States,1999,nuclear,19.9
+United States,2000,nuclear,19.83
+United States,2001,nuclear,20.63
+United States,2002,nuclear,20.29
+United States,2003,nuclear,19.74
+United States,2004,nuclear,19.95
+United States,2005,nuclear,19.38
+United States,2006,nuclear,19.45
+United States,2007,nuclear,19.47
+United States,2008,nuclear,19.63
+United States,2009,nuclear,20.28
+United States,2010,nuclear,19.62
+United States,2011,nuclear,19.33
+United States,2012,nuclear,19.04
+United States,2013,nuclear,19.46
+United States,2014,nuclear,19.46
+United States,2015,nuclear,19.52
+United States,2016,nuclear,19.71
+United States,2017,nuclear,19.86
+United States,2018,nuclear,19.21
+United States,2019,nuclear,19.46
+United States,2020,nuclear,19.54
+United States,2021,nuclear,18.77
+United States,2022,nuclear,18.0
+United States,2023,nuclear,18.22
+United States,2024,nuclear,17.81
+Australia,1985,hydro,11.67
+Australia,1986,hydro,11.3
+Australia,1987,hydro,10.41
+Australia,1988,hydro,10.43
+Australia,1989,hydro,9.77
+Australia,1990,hydro,9.57
+Australia,1991,hydro,9.97
+Australia,1992,hydro,9.94
+Australia,1993,hydro,9.97
+Australia,1994,hydro,9.55
+Australia,1995,hydro,8.98
+Australia,1996,hydro,8.93
+Australia,1997,hydro,8.5
+Australia,1998,hydro,7.98
+Australia,1999,hydro,7.93
+Australia,2000,hydro,7.6
+Australia,2001,hydro,7.19
+Australia,2002,hydro,7.2
+Australia,2003,hydro,7.17
+Australia,2004,hydro,6.84
+Australia,2005,hydro,6.7
+Australia,2006,hydro,6.28
+Australia,2007,hydro,5.37
+Australia,2008,hydro,4.82
+Australia,2009,hydro,5.06
+Australia,2010,hydro,5.48
+Australia,2011,hydro,7.64
+Australia,2012,hydro,6.8
+Australia,2013,hydro,7.65
+Australia,2014,hydro,5.85
+Australia,2015,hydro,5.55
+Australia,2016,hydro,6.83
+Australia,2017,hydro,5.21
+Australia,2018,hydro,6.59
+Australia,2019,hydro,5.27
+Australia,2020,hydro,5.44
+Australia,2021,hydro,5.96
+Australia,2022,hydro,6.1
+Australia,2023,hydro,5.52
+Australia,2024,hydro,4.56
+Brazil,1985,hydro,93.58
+Brazil,1986,hydro,91.7
+Brazil,1987,hydro,92.91
+Brazil,1988,hydro,94.08
+Brazil,1989,hydro,93.75
+Brazil,1990,hydro,94.4
+Brazil,1991,hydro,94.53
+Brazil,1992,hydro,94.3
+Brazil,1993,hydro,95.16
+Brazil,1994,hydro,95.31
+Brazil,1995,hydro,94.04
+Brazil,1996,hydro,93.41
+Brazil,1997,hydro,92.8
+Brazil,1998,hydro,92.75
+Brazil,1999,hydro,89.88
+Brazil,2000,hydro,87.24
+Brazil,2001,hydro,81.53
+Brazil,2002,hydro,82.75
+Brazil,2003,hydro,83.87
+Brazil,2004,hydro,82.79
+Brazil,2005,hydro,83.72
+Brazil,2006,hydro,83.16
+Brazil,2007,hydro,84.02
+Brazil,2008,hydro,79.79
+Brazil,2009,hydro,83.87
+Brazil,2010,hydro,78.19
+Brazil,2011,hydro,80.55
+Brazil,2012,hydro,75.17
+Brazil,2013,hydro,68.49
+Brazil,2014,hydro,63.24
+Brazil,2015,hydro,61.89
+Brazil,2016,hydro,65.8
+Brazil,2017,hydro,62.94
+Brazil,2018,hydro,64.68
+Brazil,2019,hydro,62.82
+Brazil,2020,hydro,63.04
+Brazil,2021,hydro,55.27
+Brazil,2022,hydro,63.07
+Brazil,2023,hydro,60.16
+Brazil,2024,hydro,55.41
+Canada,1985,hydro,66.41
+Canada,1986,hydro,66.58
+Canada,1987,hydro,64.02
+Canada,1988,hydro,61.08
+Canada,1989,hydro,58.73
+Canada,1990,hydro,62.05
+Canada,1991,hydro,61.11
+Canada,1992,hydro,61.32
+Canada,1993,hydro,61.34
+Canada,1994,hydro,59.92
+Canada,1995,hydro,60.83
+Canada,1996,hydro,63.04
+Canada,1997,hydro,61.99
+Canada,1998,hydro,60.03
+Canada,1999,hydro,60.84
+Canada,2000,hydro,59.08
+Canada,2001,hydro,56.4
+Canada,2002,hydro,58.23
+Canada,2003,hydro,57.14
+Canada,2004,hydro,56.54
+Canada,2005,hydro,58.33
+Canada,2006,hydro,58.0
+Canada,2007,hydro,57.97
+Canada,2008,hydro,59.44
+Canada,2009,hydro,60.06
+Canada,2010,hydro,57.89
+Canada,2011,hydro,58.87
+Canada,2012,hydro,59.74
+Canada,2013,hydro,59.75
+Canada,2014,hydro,58.58
+Canada,2015,hydro,57.81
+Canada,2016,hydro,57.77
+Canada,2017,hydro,58.95
+Canada,2018,hydro,58.36
+Canada,2019,hydro,58.22
+Canada,2020,hydro,58.94
+Canada,2021,hydro,58.62
+Canada,2022,hydro,59.89
+Canada,2023,hydro,56.24
+Canada,2024,hydro,53.9
+China,1985,hydro,22.5
+China,1986,hydro,21.03
+China,1987,hydro,20.11
+China,1988,hydro,20.02
+China,1989,hydro,20.25
+China,1990,hydro,20.41
+China,1991,hydro,18.4
+China,1992,hydro,17.34
+China,1993,hydro,18.71
+China,1994,hydro,18.05
+China,1995,hydro,18.98
+China,1996,hydro,17.41
+China,1997,hydro,17.3
+China,1998,hydro,17.08
+China,1999,hydro,15.89
+China,2000,hydro,16.41
+China,2001,hydro,18.74
+China,2002,hydro,17.41
+China,2003,hydro,14.85
+China,2004,hydro,16.05
+China,2005,hydro,15.88
+China,2006,hydro,15.21
+China,2007,hydro,14.79
+China,2008,hydro,18.22
+China,2009,hydro,16.57
+China,2010,hydro,16.91
+China,2011,hydro,14.6
+China,2012,hydro,17.3
+China,2013,hydro,16.75
+China,2014,hydro,18.29
+China,2015,hydro,19.17
+China,2016,hydro,18.8
+China,2017,hydro,17.64
+China,2018,hydro,16.73
+China,2019,hydro,16.96
+China,2020,hydro,16.99
+China,2021,hydro,15.23
+China,2022,hydro,14.67
+China,2023,hydro,12.96
+China,2024,hydro,13.43
+France,1985,hydro,18.34
+France,1986,hydro,17.55
+France,1987,hydro,18.97
+France,1988,hydro,19.87
+France,1989,hydro,11.73
+France,1990,hydro,12.67
+France,1991,hydro,12.51
+France,1992,hydro,14.72
+France,1993,hydro,13.52
+France,1994,hydro,16.29
+France,1995,hydro,14.57
+France,1996,hydro,12.74
+France,1997,hydro,12.44
+France,1998,hydro,12.01
+France,1999,hydro,13.63
+France,2000,hydro,12.16
+France,2001,hydro,13.38
+France,2002,hydro,10.68
+France,2003,hydro,10.26
+France,2004,hydro,10.25
+France,2005,hydro,8.81
+France,2006,hydro,9.67
+France,2007,hydro,9.97
+France,2008,hydro,10.96
+France,2009,hydro,10.49
+France,2010,hydro,10.88
+France,2011,hydro,8.06
+France,2012,hydro,10.54
+France,2013,hydro,12.47
+France,2014,hydro,11.26
+France,2015,hydro,9.68
+France,2016,hydro,10.89
+France,2017,hydro,9.0
+France,2018,hydro,11.3
+France,2019,hydro,10.06
+France,2020,hydro,11.86
+France,2021,hydro,10.82
+France,2022,hydro,9.73
+France,2023,hydro,10.78
+France,2024,hydro,12.66
+Germany,1985,hydro,3.44
+Germany,1986,hydro,3.66
+Germany,1987,hydro,3.93
+Germany,1988,hydro,3.77
+Germany,1989,hydro,3.37
+Germany,1990,hydro,3.21
+Germany,1991,hydro,2.78
+Germany,1992,hydro,3.26
+Germany,1993,hydro,3.43
+Germany,1994,hydro,3.82
+Germany,1995,hydro,4.1
+Germany,1996,hydro,4.01
+Germany,1997,hydro,3.18
+Germany,1998,hydro,3.14
+Germany,1999,hydro,3.58
+Germany,2000,hydro,3.82
+Germany,2001,hydro,3.93
+Germany,2002,hydro,3.96
+Germany,2003,hydro,3.04
+Germany,2004,hydro,3.4
+Germany,2005,hydro,3.2
+Germany,2006,hydro,3.18
+Germany,2007,hydro,3.35
+Germany,2008,hydro,3.23
+Germany,2009,hydro,3.24
+Germany,2010,hydro,3.36
+Germany,2011,hydro,2.92
+Germany,2012,hydro,3.51
+Germany,2013,hydro,3.65
+Germany,2014,hydro,3.17
+Germany,2015,hydro,2.97
+Germany,2016,hydro,3.2
+Germany,2017,hydro,3.13
+Germany,2018,hydro,2.8
+Germany,2019,hydro,3.29
+Germany,2020,hydro,3.3
+Germany,2021,hydro,3.4
+Germany,2022,hydro,3.11
+Germany,2023,hydro,4.19
+Germany,2024,hydro,4.8
+India,1985,hydro,27.8
+India,1986,hydro,25.94
+India,1987,hydro,21.89
+India,1988,hydro,22.63
+India,1989,hydro,23.26
+India,1990,hydro,23.08
+India,1991,hydro,23.07
+India,1992,hydro,20.79
+India,1993,hydro,19.54
+India,1994,hydro,20.7
+India,1995,hydro,17.8
+India,1996,hydro,15.61
+India,1997,hydro,15.0
+India,1998,hydro,16.6
+India,1999,hydro,15.07
+India,2000,hydro,13.47
+India,2001,hydro,12.29
+India,2002,hydro,11.24
+India,2003,hydro,10.86
+India,2004,hydro,14.41
+India,2005,hydro,13.83
+India,2006,hydro,15.13
+India,2007,hydro,15.4
+India,2008,hydro,13.9
+India,2009,hydro,12.1
+India,2010,hydro,11.61
+India,2011,hydro,12.76
+India,2012,hydro,10.64
+India,2013,hydro,11.56
+India,2014,hydro,11.04
+India,2015,hydro,10.18
+India,2016,hydro,9.22
+India,2017,hydro,9.3
+India,2018,hydro,8.9
+India,2019,hydro,10.14
+India,2020,hydro,10.49
+India,2021,hydro,9.57
+India,2022,hydro,9.7
+India,2023,hydro,7.79
+India,2024,hydro,7.69
+Italy,1985,hydro,22.95
+Italy,1986,hydro,22.19
+Italy,1987,hydro,20.32
+Italy,1988,hydro,20.68
+Italy,1989,hydro,16.77
+Italy,1990,hydro,14.84
+Italy,1991,hydro,19.34
+Italy,1992,hydro,18.95
+Italy,1993,hydro,18.85
+Italy,1994,hydro,19.52
+Italy,1995,hydro,15.92
+Italy,1996,hydro,17.56
+Italy,1997,hydro,16.88
+Italy,1998,hydro,16.25
+Italy,1999,hydro,17.5
+Italy,2000,hydro,16.37
+Italy,2001,hydro,17.22
+Italy,2002,hydro,14.24
+Italy,2003,hydro,12.81
+Italy,2004,hydro,14.42
+Italy,2005,hydro,12.24
+Italy,2006,hydro,12.1
+Italy,2007,hydro,10.72
+Italy,2008,hydro,13.36
+Italy,2009,hydro,17.16
+Italy,2010,hydro,17.23
+Italy,2011,hydro,15.36
+Italy,2012,hydro,14.18
+Italy,2013,hydro,18.45
+Italy,2014,hydro,21.17
+Italy,2015,hydro,16.28
+Italy,2016,hydro,14.84
+Italy,2017,hydro,12.39
+Italy,2018,hydro,17.06
+Italy,2019,hydro,15.97
+Italy,2020,hydro,17.18
+Italy,2021,hydro,15.9
+Italy,2022,hydro,10.14
+Italy,2023,hydro,15.49
+Italy,2024,hydro,19.86
+Japan,1985,hydro,12.68
+Japan,1986,hydro,12.31
+Japan,1987,hydro,10.72
+Japan,1988,hydro,12.35
+Japan,1989,hydro,11.83
+Japan,1990,hydro,10.09
+Japan,1991,hydro,10.63
+Japan,1992,hydro,8.94
+Japan,1993,hydro,10.27
+Japan,1994,hydro,6.72
+Japan,1995,hydro,8.01
+Japan,1996,hydro,7.7
+Japan,1997,hydro,8.44
+Japan,1998,hydro,8.65
+Japan,1999,hydro,7.97
+Japan,2000,hydro,7.68
+Japan,2001,hydro,7.53
+Japan,2002,hydro,7.31
+Japan,2003,hydro,8.46
+Japan,2004,hydro,8.18
+Japan,2005,hydro,6.73
+Japan,2006,hydro,7.63
+Japan,2007,hydro,6.31
+Japan,2008,hydro,6.35
+Japan,2009,hydro,6.33
+Japan,2010,hydro,7.66
+Japan,2011,hydro,7.47
+Japan,2012,hydro,6.97
+Japan,2013,hydro,7.29
+Japan,2014,hydro,7.69
+Japan,2015,hydro,8.33
+Japan,2016,hydro,7.47
+Japan,2017,hydro,7.36
+Japan,2018,hydro,7.48
+Japan,2019,hydro,7.06
+Japan,2020,hydro,7.75
+Japan,2021,hydro,7.7
+Japan,2022,hydro,7.2
+Japan,2023,hydro,7.4
+Japan,2024,hydro,7.82
+Norway,1985,hydro,100.0
+Norway,1986,hydro,100.0
+Norway,1987,hydro,100.0
+Norway,1988,hydro,100.0
+Norway,1989,hydro,100.0
+Norway,1990,hydro,99.62
+Norway,1991,hydro,99.61
+Norway,1992,hydro,99.62
+Norway,1993,hydro,99.59
+Norway,1994,hydro,99.39
+Norway,1995,hydro,99.41
+Norway,1996,hydro,99.21
+Norway,1997,hydro,99.35
+Norway,1998,hydro,99.38
+Norway,1999,hydro,99.31
+Norway,2000,hydro,99.51
+Norway,2001,hydro,99.29
+Norway,2002,hydro,99.33
+Norway,2003,hydro,98.88
+Norway,2004,hydro,98.8
+Norway,2005,hydro,98.86
+Norway,2006,hydro,98.47
+Norway,2007,hydro,98.2
+Norway,2008,hydro,98.48
+Norway,2009,hydro,95.66
+Norway,2010,hydro,94.8
+Norway,2011,hydro,95.51
+Norway,2012,hydro,96.95
+Norway,2013,hydro,96.24
+Norway,2014,hydro,96.16
+Norway,2015,hydro,96.01
+Norway,2016,hydro,96.47
+Norway,2017,hydro,96.02
+Norway,2018,hydro,95.23
+Norway,2019,hydro,93.62
+Norway,2020,hydro,91.89
+Norway,2021,hydro,91.62
+Norway,2022,hydro,88.19
+Norway,2023,hydro,88.99
+Norway,2024,hydro,88.82
+Poland,1985,hydro,1.37
+Poland,1986,hydro,1.13
+Poland,1987,hydro,1.16
+Poland,1988,hydro,1.27
+Poland,1989,hydro,1.12
+Poland,1990,hydro,1.07
+Poland,1991,hydro,1.07
+Poland,1992,hydro,1.16
+Poland,1993,hydro,1.13
+Poland,1994,hydro,1.3
+Poland,1995,hydro,1.38
+Poland,1996,hydro,1.37
+Poland,1997,hydro,1.39
+Poland,1998,hydro,1.64
+Poland,1999,hydro,1.54
+Poland,2000,hydro,1.47
+Poland,2001,hydro,1.62
+Poland,2002,hydro,1.6
+Poland,2003,hydro,1.11
+Poland,2004,hydro,1.36
+Poland,2005,hydro,1.42
+Poland,2006,hydro,1.27
+Poland,2007,hydro,1.48
+Poland,2008,hydro,1.39
+Poland,2009,hydro,1.58
+Poland,2010,hydro,1.86
+Poland,2011,hydro,1.43
+Poland,2012,hydro,1.26
+Poland,2013,hydro,1.49
+Poland,2014,hydro,1.38
+Poland,2015,hydro,1.11
+Poland,2016,hydro,1.29
+Poland,2017,hydro,1.51
+Poland,2018,hydro,1.16
+Poland,2019,hydro,1.2
+Poland,2020,hydro,1.35
+Poland,2021,hydro,1.31
+Poland,2022,hydro,1.1
+Poland,2023,hydro,1.46
+Poland,2024,hydro,1.23
+South Africa,1985,hydro,0.44
+South Africa,1986,hydro,1.11
+South Africa,1987,hydro,1.07
+South Africa,1988,hydro,2.02
+South Africa,1989,hydro,1.7
+South Africa,1990,hydro,0.61
+South Africa,1991,hydro,1.19
+South Africa,1992,hydro,0.45
+South Africa,1993,hydro,0.08
+South Africa,1994,hydro,0.6
+South Africa,1995,hydro,0.29
+South Africa,1996,hydro,0.67
+South Africa,1997,hydro,1.01
+South Africa,1998,hydro,0.79
+South Africa,1999,hydro,0.36
+South Africa,2000,hydro,0.52
+South Africa,2001,hydro,0.82
+South Africa,2002,hydro,0.94
+South Africa,2003,hydro,0.35
+South Africa,2004,hydro,0.39
+South Africa,2005,hydro,0.54
+South Africa,2006,hydro,1.14
+South Africa,2007,hydro,1.09
+South Africa,2008,hydro,0.49
+South Africa,2009,hydro,0.58
+South Africa,2010,hydro,0.44
+South Africa,2011,hydro,1.17
+South Africa,2012,hydro,0.4
+South Africa,2013,hydro,0.43
+South Africa,2014,hydro,0.71
+South Africa,2015,hydro,0.29
+South Africa,2016,hydro,0.25
+South Africa,2017,hydro,0.31
+South Africa,2018,hydro,0.43
+South Africa,2019,hydro,0.29
+South Africa,2020,hydro,0.61
+South Africa,2021,hydro,0.82
+South Africa,2022,hydro,1.3
+South Africa,2023,hydro,0.86
+South Africa,2024,hydro,0.44
+Spain,1985,hydro,25.19
+Spain,1986,hydro,20.85
+Spain,1987,hydro,20.85
+Spain,1988,hydro,25.71
+Spain,1989,hydro,13.28
+Spain,1990,hydro,16.85
+Spain,1991,hydro,17.61
+Spain,1992,hydro,12.08
+Spain,1993,hydro,15.74
+Spain,1994,hydro,17.63
+Spain,1995,hydro,13.98
+Spain,1996,hydro,22.97
+Spain,1997,hydro,18.37
+Spain,1998,hydro,17.58
+Spain,1999,hydro,11.1
+Spain,2000,hydro,12.79
+Spain,2001,hydro,17.54
+Spain,2002,hydro,8.84
+Spain,2003,hydro,15.73
+Spain,2004,hydro,11.24
+Spain,2005,hydro,6.35
+Spain,2006,hydro,8.78
+Spain,2007,hydro,9.05
+Spain,2008,hydro,7.54
+Spain,2009,hydro,9.08
+Spain,2010,hydro,14.2
+Spain,2011,hydro,10.5
+Spain,2012,hydro,6.99
+Spain,2013,hydro,13.1
+Spain,2014,hydro,14.27
+Spain,2015,hydro,10.15
+Spain,2016,hydro,13.45
+Spain,2017,hydro,6.73
+Spain,2018,hydro,12.65
+Spain,2019,hydro,9.11
+Spain,2020,hydro,11.76
+Spain,2021,hydro,10.94
+Spain,2022,hydro,6.13
+Spain,2023,hydro,8.96
+Spain,2024,hydro,12.25
+Turkey,1985,hydro,35.21
+Turkey,1986,hydro,29.94
+Turkey,1987,hydro,42.03
+Turkey,1988,hydro,60.34
+Turkey,1989,hydro,34.51
+Turkey,1990,hydro,40.23
+Turkey,1991,hydro,37.65
+Turkey,1992,hydro,39.45
+Turkey,1993,hydro,46.0
+Turkey,1994,hydro,39.05
+Turkey,1995,hydro,41.21
+Turkey,1996,hydro,42.67
+Turkey,1997,hydro,38.55
+Turkey,1998,hydro,38.04
+Turkey,1999,hydro,29.78
+Turkey,2000,hydro,24.83
+Turkey,2001,hydro,19.64
+Turkey,2002,hydro,26.22
+Turkey,2003,hydro,25.32
+Turkey,2004,hydro,30.77
+Turkey,2005,hydro,24.48
+Turkey,2006,hydro,25.1
+Turkey,2007,hydro,18.72
+Turkey,2008,hydro,16.77
+Turkey,2009,hydro,18.46
+Turkey,2010,hydro,24.53
+Turkey,2011,hydro,22.82
+Turkey,2012,hydro,24.16
+Turkey,2013,hydro,24.74
+Turkey,2014,hydro,16.13
+Turkey,2015,hydro,25.65
+Turkey,2016,hydro,24.5
+Turkey,2017,hydro,19.58
+Turkey,2018,hydro,19.91
+Turkey,2019,hydro,29.53
+Turkey,2020,hydro,25.78
+Turkey,2021,hydro,16.93
+Turkey,2022,hydro,20.79
+Turkey,2023,hydro,19.93
+Turkey,2024,hydro,21.85
+United Kingdom,1985,hydro,1.35
+United Kingdom,1986,hydro,1.6
+United Kingdom,1987,hydro,1.39
+United Kingdom,1988,hydro,1.6
+United Kingdom,1989,hydro,1.53
+United Kingdom,1990,hydro,1.6
+United Kingdom,1991,hydro,1.41
+United Kingdom,1992,hydro,1.67
+United Kingdom,1993,hydro,1.33
+United Kingdom,1994,hydro,1.57
+United Kingdom,1995,hydro,1.38
+United Kingdom,1996,hydro,0.97
+United Kingdom,1997,hydro,1.25
+United Kingdom,1998,hydro,1.41
+United Kingdom,1999,hydro,1.45
+United Kingdom,2000,hydro,1.35
+United Kingdom,2001,hydro,1.05
+United Kingdom,2002,hydro,1.24
+United Kingdom,2003,hydro,0.81
+United Kingdom,2004,hydro,1.23
+United Kingdom,2005,hydro,1.24
+United Kingdom,2006,hydro,1.16
+United Kingdom,2007,hydro,1.28
+United Kingdom,2008,hydro,1.32
+United Kingdom,2009,hydro,1.39
+United Kingdom,2010,hydro,0.94
+United Kingdom,2011,hydro,1.55
+United Kingdom,2012,hydro,1.46
+United Kingdom,2013,hydro,1.31
+United Kingdom,2014,hydro,1.74
+United Kingdom,2015,hydro,1.86
+United Kingdom,2016,hydro,1.58
+United Kingdom,2017,hydro,1.74
+United Kingdom,2018,hydro,1.63
+United Kingdom,2019,hydro,1.81
+United Kingdom,2020,hydro,2.22
+United Kingdom,2021,hydro,1.76
+United Kingdom,2022,hydro,1.74
+United Kingdom,2023,hydro,1.89
+United Kingdom,2024,hydro,2.03
+United States,1985,hydro,10.96
+United States,1986,hydro,11.26
+United States,1987,hydro,9.36
+United States,1988,hydro,7.95
+United States,1989,hydro,8.86
+United States,1990,hydro,9.24
+United States,1991,hydro,8.99
+United States,1992,hydro,7.84
+United States,1993,hydro,8.4
+United States,1994,hydro,7.68
+United States,1995,hydro,8.92
+United States,1996,hydro,9.7
+United States,1997,hydro,9.79
+United States,1998,hydro,8.54
+United States,1999,hydro,8.22
+United States,2000,hydro,7.1
+United States,2001,hydro,5.58
+United States,2002,hydro,6.65
+United States,2003,hydro,6.91
+United States,2004,hydro,6.58
+United States,2005,hydro,6.54
+United States,2006,hydro,6.99
+United States,2007,hydro,5.81
+United States,2008,hydro,6.05
+United States,2009,hydro,6.82
+United States,2010,hydro,6.19
+United States,2011,hydro,7.65
+United States,2012,hydro,6.71
+United States,2013,hydro,6.51
+United States,2014,hydro,6.18
+United States,2015,hydro,5.97
+United States,2016,hydro,6.39
+United States,2017,hydro,7.25
+United States,2018,hydro,6.82
+United States,2019,hydro,6.8
+United States,2020,hydro,6.92
+United States,2021,hydro,5.93
+United States,2022,hydro,5.8
+United States,2023,hydro,5.62
+United States,2024,hydro,5.4
+Australia,1985,wind,0.0
+Australia,1986,wind,0.0
+Australia,1987,wind,0.0
+Australia,1988,wind,0.0
+Australia,1989,wind,0.0
+Australia,1990,wind,0.0
+Australia,1991,wind,0.0
+Australia,1992,wind,0.0
+Australia,1993,wind,0.0
+Australia,1994,wind,0.0
+Australia,1995,wind,0.0
+Australia,1996,wind,0.0
+Australia,1997,wind,0.0
+Australia,1998,wind,0.01
+Australia,1999,wind,0.02
+Australia,2000,wind,0.06
+Australia,2001,wind,0.13
+Australia,2002,wind,0.24
+Australia,2003,wind,0.31
+Australia,2004,wind,0.35
+Australia,2005,wind,0.56
+Australia,2006,wind,0.91
+Australia,2007,wind,1.17
+Australia,2008,wind,1.41
+Australia,2009,wind,1.78
+Australia,2010,wind,1.99
+Australia,2011,wind,2.51
+Australia,2012,wind,3.08
+Australia,2013,wind,3.71
+Australia,2014,wind,3.95
+Australia,2015,wind,4.66
+Australia,2016,wind,5.05
+Australia,2017,wind,5.1
+Australia,2018,wind,6.19
+Australia,2019,wind,7.32
+Australia,2020,wind,8.53
+Australia,2021,wind,10.02
+Australia,2022,wind,11.01
+Australia,2023,wind,11.67
+Australia,2024,wind,11.62
+Brazil,1985,wind,0.0
+Brazil,1986,wind,0.0
+Brazil,1987,wind,0.0
+Brazil,1988,wind,0.0
+Brazil,1989,wind,0.0
+Brazil,1990,wind,0.0
+Brazil,1991,wind,0.0
+Brazil,1992,wind,0.0
+Brazil,1993,wind,0.0
+Brazil,1994,wind,0.0
+Brazil,1995,wind,0.0
+Brazil,1996,wind,0.0
+Brazil,1997,wind,0.0
+Brazil,1998,wind,0.0
+Brazil,1999,wind,0.0
+Brazil,2000,wind,0.0
+Brazil,2001,wind,0.01
+Brazil,2002,wind,0.02
+Brazil,2003,wind,0.02
+Brazil,2004,wind,0.02
+Brazil,2005,wind,0.02
+Brazil,2006,wind,0.06
+Brazil,2007,wind,0.15
+Brazil,2008,wind,0.25
+Brazil,2009,wind,0.27
+Brazil,2010,wind,0.42
+Brazil,2011,wind,0.51
+Brazil,2012,wind,0.91
+Brazil,2013,wind,1.15
+Brazil,2014,wind,2.07
+Brazil,2015,wind,3.72
+Brazil,2016,wind,5.79
+Brazil,2017,wind,7.19
+Brazil,2018,wind,8.06
+Brazil,2019,wind,8.84
+Brazil,2020,wind,9.07
+Brazil,2021,wind,11.01
+Brazil,2022,wind,12.05
+Brazil,2023,wind,13.53
+Brazil,2024,wind,14.55
+Canada,1985,wind,0.0
+Canada,1986,wind,0.0
+Canada,1987,wind,0.0
+Canada,1988,wind,0.0
+Canada,1989,wind,0.0
+Canada,1990,wind,0.0
+Canada,1991,wind,0.0
+Canada,1992,wind,0.01
+Canada,1993,wind,0.01
+Canada,1994,wind,0.01
+Canada,1995,wind,0.01
+Canada,1996,wind,0.01
+Canada,1997,wind,0.01
+Canada,1998,wind,0.01
+Canada,1999,wind,0.03
+Canada,2000,wind,0.04
+Canada,2001,wind,0.06
+Canada,2002,wind,0.07
+Canada,2003,wind,0.12
+Canada,2004,wind,0.16
+Canada,2005,wind,0.25
+Canada,2006,wind,0.41
+Canada,2007,wind,0.47
+Canada,2008,wind,0.6
+Canada,2009,wind,1.08
+Canada,2010,wind,1.44
+Canada,2011,wind,1.6
+Canada,2012,wind,1.78
+Canada,2013,wind,1.7
+Canada,2014,wind,1.96
+Canada,2015,wind,4.08
+Canada,2016,wind,4.64
+Canada,2017,wind,4.71
+Canada,2018,wind,5.06
+Canada,2019,wind,5.01
+Canada,2020,wind,5.45
+Canada,2021,wind,5.72
+Canada,2022,wind,5.95
+Canada,2023,wind,6.32
+Canada,2024,wind,7.35
+China,1985,wind,0.0
+China,1986,wind,0.0
+China,1987,wind,0.0
+China,1988,wind,0.0
+China,1989,wind,0.0
+China,1990,wind,0.0
+China,1991,wind,0.0
+China,1992,wind,0.02
+China,1993,wind,0.03
+China,1994,wind,0.04
+China,1995,wind,0.06
+China,1996,wind,0.01
+China,1997,wind,0.02
+China,1998,wind,0.03
+China,1999,wind,0.04
+China,2000,wind,0.04
+China,2001,wind,0.05
+China,2002,wind,0.05
+China,2003,wind,0.05
+China,2004,wind,0.06
+China,2005,wind,0.08
+China,2006,wind,0.13
+China,2007,wind,0.17
+China,2008,wind,0.37
+China,2009,wind,0.74
+China,2010,wind,1.17
+China,2011,wind,1.57
+China,2012,wind,2.07
+China,2013,wind,2.55
+China,2014,wind,2.76
+China,2015,wind,3.19
+China,2016,wind,3.93
+China,2017,wind,4.61
+China,2018,wind,5.1
+China,2019,wind,5.4
+China,2020,wind,6.0
+China,2021,wind,7.68
+China,2022,wind,8.62
+China,2023,wind,9.37
+China,2024,wind,9.88
+France,1985,wind,0.0
+France,1986,wind,0.0
+France,1987,wind,0.0
+France,1988,wind,0.0
+France,1989,wind,0.0
+France,1990,wind,0.0
+France,1991,wind,0.0
+France,1992,wind,0.0
+France,1993,wind,0.0
+France,1994,wind,0.0
+France,1995,wind,0.0
+France,1996,wind,0.0
+France,1997,wind,0.0
+France,1998,wind,0.0
+France,1999,wind,0.01
+France,2000,wind,0.01
+France,2001,wind,0.02
+France,2002,wind,0.05
+France,2003,wind,0.07
+France,2004,wind,0.1
+France,2005,wind,0.17
+France,2006,wind,0.38
+France,2007,wind,0.72
+France,2008,wind,1.0
+France,2009,wind,1.5
+France,2010,wind,1.77
+France,2011,wind,2.18
+France,2012,wind,2.67
+France,2013,wind,2.8
+France,2014,wind,3.06
+France,2015,wind,3.73
+France,2016,wind,3.83
+France,2017,wind,4.43
+France,2018,wind,4.96
+France,2019,wind,6.14
+France,2020,wind,7.6
+France,2021,wind,6.75
+France,2022,wind,8.15
+France,2023,wind,9.73
+France,2024,wind,8.09
+Germany,1985,wind,0.0
+Germany,1986,wind,0.0
+Germany,1987,wind,0.0
+Germany,1988,wind,0.0
+Germany,1989,wind,0.0
+Germany,1990,wind,0.01
+Germany,1991,wind,0.04
+Germany,1992,wind,0.05
+Germany,1993,wind,0.13
+Germany,1994,wind,0.27
+Germany,1995,wind,0.32
+Germany,1996,wind,0.38
+Germany,1997,wind,0.55
+Germany,1998,wind,0.84
+Germany,1999,wind,1.01
+Germany,2000,wind,1.64
+Germany,2001,wind,1.81
+Germany,2002,wind,2.72
+Germany,2003,wind,3.17
+Germany,2004,wind,4.27
+Germany,2005,wind,4.53
+Germany,2006,wind,4.97
+Germany,2007,wind,6.42
+Germany,2008,wind,6.54
+Germany,2009,wind,6.7
+Germany,2010,wind,6.18
+Germany,2011,wind,8.24
+Germany,2012,wind,8.34
+Germany,2013,wind,8.38
+Germany,2014,wind,9.45
+Germany,2015,wind,12.61
+Germany,2016,wind,12.46
+Germany,2017,wind,16.4
+Germany,2018,wind,17.39
+Germany,2019,wind,20.98
+Germany,2020,wind,23.31
+Germany,2021,wind,19.72
+Germany,2022,wind,22.02
+Germany,2023,wind,27.74
+Germany,2024,wind,28.55
+India,1985,wind,0.0
+India,1986,wind,0.0
+India,1987,wind,0.0
+India,1988,wind,0.0
+India,1989,wind,0.0
+India,1990,wind,0.01
+India,1991,wind,0.04
+India,1992,wind,0.03
+India,1993,wind,0.03
+India,1994,wind,0.05
+India,1995,wind,0.12
+India,1996,wind,0.2
+India,1997,wind,0.21
+India,1998,wind,0.21
+India,1999,wind,0.26
+India,2000,wind,0.28
+India,2001,wind,0.36
+India,2002,wind,0.34
+India,2003,wind,0.41
+India,2004,wind,0.75
+India,2005,wind,0.85
+India,2006,wind,1.25
+India,2007,wind,1.47
+India,2008,wind,1.74
+India,2009,wind,1.85
+India,2010,wind,2.08
+India,2011,wind,2.32
+India,2012,wind,2.52
+India,2013,wind,2.63
+India,2014,wind,2.66
+India,2015,wind,2.5
+India,2016,wind,3.11
+India,2017,wind,3.6
+India,2018,wind,3.84
+India,2019,wind,3.95
+India,2020,wind,3.87
+India,2021,wind,4.06
+India,2022,wind,3.88
+India,2023,wind,4.28
+India,2024,wind,4.0
+Italy,1985,wind,0.0
+Italy,1986,wind,0.0
+Italy,1987,wind,0.0
+Italy,1988,wind,0.0
+Italy,1989,wind,0.0
+Italy,1990,wind,0.0
+Italy,1991,wind,0.0
+Italy,1992,wind,0.0
+Italy,1993,wind,0.0
+Italy,1994,wind,0.0
+Italy,1995,wind,0.0
+Italy,1996,wind,0.01
+Italy,1997,wind,0.05
+Italy,1998,wind,0.09
+Italy,1999,wind,0.15
+Italy,2000,wind,0.21
+Italy,2001,wind,0.43
+Italy,2002,wind,0.5
+Italy,2003,wind,0.51
+Italy,2004,wind,0.63
+Italy,2005,wind,0.79
+Italy,2006,wind,0.97
+Italy,2007,wind,1.32
+Italy,2008,wind,1.56
+Italy,2009,wind,2.28
+Italy,2010,wind,3.07
+Italy,2011,wind,3.3
+Italy,2012,wind,4.54
+Italy,2013,wind,5.21
+Italy,2014,wind,5.49
+Italy,2015,wind,5.31
+Italy,2016,wind,6.19
+Italy,2017,wind,6.07
+Italy,2018,wind,6.19
+Italy,2019,wind,6.97
+Italy,2020,wind,6.78
+Italy,2021,wind,7.33
+Italy,2022,wind,7.31
+Italy,2023,wind,9.02
+Italy,2024,wind,8.3
+Japan,1985,wind,0.0
+Japan,1986,wind,0.0
+Japan,1987,wind,0.0
+Japan,1988,wind,0.0
+Japan,1989,wind,0.0
+Japan,1990,wind,0.0
+Japan,1991,wind,0.0
+Japan,1992,wind,0.0
+Japan,1993,wind,0.0
+Japan,1994,wind,0.0
+Japan,1995,wind,0.0
+Japan,1996,wind,0.0
+Japan,1997,wind,0.0
+Japan,1998,wind,0.0
+Japan,1999,wind,0.0
+Japan,2000,wind,0.01
+Japan,2001,wind,0.02
+Japan,2002,wind,0.04
+Japan,2003,wind,0.08
+Japan,2004,wind,0.13
+Japan,2005,wind,0.17
+Japan,2006,wind,0.18
+Japan,2007,wind,0.23
+Japan,2008,wind,0.25
+Japan,2009,wind,0.31
+Japan,2010,wind,0.34
+Japan,2011,wind,0.4
+Japan,2012,wind,0.43
+Japan,2013,wind,0.47
+Japan,2014,wind,0.47
+Japan,2015,wind,0.51
+Japan,2016,wind,0.5
+Japan,2017,wind,0.58
+Japan,2018,wind,0.68
+Japan,2019,wind,0.71
+Japan,2020,wind,0.83
+Japan,2021,wind,0.92
+Japan,2022,wind,0.91
+Japan,2023,wind,0.99
+Japan,2024,wind,1.14
+Norway,1985,wind,0.0
+Norway,1986,wind,0.0
+Norway,1987,wind,0.0
+Norway,1988,wind,0.0
+Norway,1989,wind,0.0
+Norway,1990,wind,0.0
+Norway,1991,wind,0.0
+Norway,1992,wind,0.0
+Norway,1993,wind,0.01
+Norway,1994,wind,0.01
+Norway,1995,wind,0.01
+Norway,1996,wind,0.01
+Norway,1997,wind,0.01
+Norway,1998,wind,0.01
+Norway,1999,wind,0.02
+Norway,2000,wind,0.02
+Norway,2001,wind,0.02
+Norway,2002,wind,0.06
+Norway,2003,wind,0.21
+Norway,2004,wind,0.23
+Norway,2005,wind,0.36
+Norway,2006,wind,0.53
+Norway,2007,wind,0.65
+Norway,2008,wind,0.64
+Norway,2009,wind,0.74
+Norway,2010,wind,0.71
+Norway,2011,wind,1.02
+Norway,2012,wind,1.05
+Norway,2013,wind,1.41
+Norway,2014,wind,1.58
+Norway,2015,wind,1.76
+Norway,2016,wind,1.43
+Norway,2017,wind,1.92
+Norway,2018,wind,2.65
+Norway,2019,wind,4.12
+Norway,2020,wind,6.42
+Norway,2021,wind,7.48
+Norway,2022,wind,10.18
+Norway,2023,wind,9.09
+Norway,2024,wind,9.29
+Poland,1985,wind,0.0
+Poland,1986,wind,0.0
+Poland,1987,wind,0.0
+Poland,1988,wind,0.0
+Poland,1989,wind,0.0
+Poland,1990,wind,0.0
+Poland,1991,wind,0.0
+Poland,1992,wind,0.0
+Poland,1993,wind,0.0
+Poland,1994,wind,0.0
+Poland,1995,wind,0.0
+Poland,1996,wind,0.0
+Poland,1997,wind,0.0
+Poland,1998,wind,0.0
+Poland,1999,wind,0.0
+Poland,2000,wind,0.0
+Poland,2001,wind,0.01
+Poland,2002,wind,0.04
+Poland,2003,wind,0.08
+Poland,2004,wind,0.09
+Poland,2005,wind,0.09
+Poland,2006,wind,0.16
+Poland,2007,wind,0.33
+Poland,2008,wind,0.54
+Poland,2009,wind,0.72
+Poland,2010,wind,1.06
+Poland,2011,wind,1.96
+Poland,2012,wind,2.94
+Poland,2013,wind,3.66
+Poland,2014,wind,4.85
+Poland,2015,wind,6.61
+Poland,2016,wind,7.58
+Poland,2017,wind,8.78
+Poland,2018,wind,7.55
+Poland,2019,wind,9.26
+Poland,2020,wind,10.05
+Poland,2021,wind,9.08
+Poland,2022,wind,11.08
+Poland,2023,wind,14.61
+Poland,2024,wind,15.04
+South Africa,1985,wind,0.0
+South Africa,1986,wind,0.0
+South Africa,1987,wind,0.0
+South Africa,1988,wind,0.0
+South Africa,1989,wind,0.0
+South Africa,1990,wind,0.0
+South Africa,1991,wind,0.0
+South Africa,1992,wind,0.0
+South Africa,1993,wind,0.0
+South Africa,1994,wind,0.0
+South Africa,1995,wind,0.0
+South Africa,1996,wind,0.0
+South Africa,1997,wind,0.0
+South Africa,1998,wind,0.0
+South Africa,1999,wind,0.0
+South Africa,2000,wind,0.0
+South Africa,2001,wind,0.0
+South Africa,2002,wind,0.0
+South Africa,2003,wind,0.0
+South Africa,2004,wind,0.0
+South Africa,2005,wind,0.0
+South Africa,2006,wind,0.0
+South Africa,2007,wind,0.0
+South Africa,2008,wind,0.01
+South Africa,2009,wind,0.01
+South Africa,2010,wind,0.01
+South Africa,2011,wind,0.02
+South Africa,2012,wind,0.02
+South Africa,2013,wind,0.02
+South Africa,2014,wind,0.42
+South Africa,2015,wind,1.23
+South Africa,2016,wind,1.67
+South Africa,2017,wind,2.75
+South Africa,2018,wind,2.5
+South Africa,2019,wind,2.62
+South Africa,2020,wind,2.66
+South Africa,2021,wind,3.52
+South Africa,2022,wind,4.06
+South Africa,2023,wind,4.98
+South Africa,2024,wind,4.48
+Spain,1985,wind,0.0
+Spain,1986,wind,0.0
+Spain,1987,wind,0.0
+Spain,1988,wind,0.0
+Spain,1989,wind,0.01
+Spain,1990,wind,0.01
+Spain,1991,wind,0.01
+Spain,1992,wind,0.06
+Spain,1993,wind,0.08
+Spain,1994,wind,0.11
+Spain,1995,wind,0.16
+Spain,1996,wind,0.21
+Spain,1997,wind,0.39
+Spain,1998,wind,0.7
+Spain,1999,wind,1.33
+Spain,2000,wind,2.14
+Spain,2001,wind,2.9
+Spain,2002,wind,3.89
+Spain,2003,wind,4.69
+Spain,2004,wind,5.68
+Spain,2005,wind,7.32
+Spain,2006,wind,7.88
+Spain,2007,wind,9.13
+Spain,2008,wind,10.64
+Spain,2009,wind,13.11
+Spain,2010,wind,14.87
+Spain,2011,wind,14.72
+Spain,2012,wind,16.83
+Spain,2013,wind,19.77
+Spain,2014,wind,18.95
+Spain,2015,wind,17.79
+Spain,2016,wind,18.06
+Spain,2017,wind,18.04
+Spain,2018,wind,18.75
+Spain,2019,wind,20.57
+Spain,2020,wind,21.75
+Spain,2021,wind,22.92
+Spain,2022,wind,21.86
+Spain,2023,wind,23.03
+Spain,2024,wind,22.14
+Turkey,1985,wind,0.0
+Turkey,1986,wind,0.0
+Turkey,1987,wind,0.0
+Turkey,1988,wind,0.0
+Turkey,1989,wind,0.0
+Turkey,1990,wind,0.0
+Turkey,1991,wind,0.0
+Turkey,1992,wind,0.0
+Turkey,1993,wind,0.0
+Turkey,1994,wind,0.0
+Turkey,1995,wind,0.0
+Turkey,1996,wind,0.0
+Turkey,1997,wind,0.0
+Turkey,1998,wind,0.0
+Turkey,1999,wind,0.02
+Turkey,2000,wind,0.02
+Turkey,2001,wind,0.05
+Turkey,2002,wind,0.04
+Turkey,2003,wind,0.04
+Turkey,2004,wind,0.04
+Turkey,2005,wind,0.04
+Turkey,2006,wind,0.07
+Turkey,2007,wind,0.19
+Turkey,2008,wind,0.43
+Turkey,2009,wind,0.77
+Turkey,2010,wind,1.38
+Turkey,2011,wind,2.06
+Turkey,2012,wind,2.45
+Turkey,2013,wind,3.15
+Turkey,2014,wind,3.38
+Turkey,2015,wind,4.45
+Turkey,2016,wind,5.66
+Turkey,2017,wind,6.02
+Turkey,2018,wind,6.62
+Turkey,2019,wind,7.21
+Turkey,2020,wind,8.15
+Turkey,2021,wind,9.46
+Turkey,2022,wind,10.82
+Turkey,2023,wind,10.59
+Turkey,2024,wind,10.71
+United Kingdom,1985,wind,0.0
+United Kingdom,1986,wind,0.0
+United Kingdom,1987,wind,0.0
+United Kingdom,1988,wind,0.0
+United Kingdom,1989,wind,0.0
+United Kingdom,1990,wind,0.0
+United Kingdom,1991,wind,0.0
+United Kingdom,1992,wind,0.01
+United Kingdom,1993,wind,0.07
+United Kingdom,1994,wind,0.1
+United Kingdom,1995,wind,0.12
+United Kingdom,1996,wind,0.14
+United Kingdom,1997,wind,0.19
+United Kingdom,1998,wind,0.24
+United Kingdom,1999,wind,0.23
+United Kingdom,2000,wind,0.25
+United Kingdom,2001,wind,0.25
+United Kingdom,2002,wind,0.32
+United Kingdom,2003,wind,0.32
+United Kingdom,2004,wind,0.49
+United Kingdom,2005,wind,0.73
+United Kingdom,2006,wind,1.06
+United Kingdom,2007,wind,1.33
+United Kingdom,2008,wind,1.83
+United Kingdom,2009,wind,2.46
+United Kingdom,2010,wind,2.69
+United Kingdom,2011,wind,4.34
+United Kingdom,2012,wind,5.45
+United Kingdom,2013,wind,7.93
+United Kingdom,2014,wind,9.45
+United Kingdom,2015,wind,11.88
+United Kingdom,2016,wind,10.96
+United Kingdom,2017,wind,14.68
+United Kingdom,2018,wind,17.05
+United Kingdom,2019,wind,19.51
+United Kingdom,2020,wind,24.37
+United Kingdom,2021,wind,21.09
+United Kingdom,2022,wind,24.71
+United Kingdom,2023,wind,28.08
+United Kingdom,2024,wind,29.31
+United States,1985,wind,0.0
+United States,1986,wind,0.0
+United States,1987,wind,0.0
+United States,1988,wind,0.0
+United States,1989,wind,0.07
+United States,1990,wind,0.09
+United States,1991,wind,0.09
+United States,1992,wind,0.09
+United States,1993,wind,0.09
+United States,1994,wind,0.1
+United States,1995,wind,0.09
+United States,1996,wind,0.09
+United States,1997,wind,0.09
+United States,1998,wind,0.08
+United States,1999,wind,0.12
+United States,2000,wind,0.15
+United States,2001,wind,0.18
+United States,2002,wind,0.27
+United States,2003,wind,0.29
+United States,2004,wind,0.36
+United States,2005,wind,0.44
+United States,2006,wind,0.66
+United States,2007,wind,0.83
+United States,2008,wind,1.35
+United States,2009,wind,1.88
+United States,2010,wind,2.3
+United States,2011,wind,2.94
+United States,2012,wind,3.49
+United States,2013,wind,4.14
+United States,2014,wind,4.43
+United States,2015,wind,4.67
+United States,2016,wind,5.55
+United States,2017,wind,6.28
+United States,2018,wind,6.49
+United States,2019,wind,7.12
+United States,2020,wind,8.36
+United States,2021,wind,9.11
+United States,2022,wind,10.13
+United States,2023,wind,9.9
+United States,2024,wind,10.29
+Australia,1985,solar,0.0
+Australia,1986,solar,0.0
+Australia,1987,solar,0.0
+Australia,1988,solar,0.0
+Australia,1989,solar,0.0
+Australia,1990,solar,0.0
+Australia,1991,solar,0.0
+Australia,1992,solar,0.01
+Australia,1993,solar,0.01
+Australia,1994,solar,0.01
+Australia,1995,solar,0.01
+Australia,1996,solar,0.01
+Australia,1997,solar,0.02
+Australia,1998,solar,0.02
+Australia,1999,solar,0.02
+Australia,2000,solar,0.02
+Australia,2001,solar,0.02
+Australia,2002,solar,0.03
+Australia,2003,solar,0.03
+Australia,2004,solar,0.03
+Australia,2005,solar,0.03
+Australia,2006,solar,0.04
+Australia,2007,solar,0.05
+Australia,2008,solar,0.06
+Australia,2009,solar,0.12
+Australia,2010,solar,0.39
+Australia,2011,solar,0.8
+Australia,2012,solar,0.96
+Australia,2013,solar,1.54
+Australia,2014,solar,2.0
+Australia,2015,solar,2.44
+Australia,2016,solar,2.88
+Australia,2017,solar,3.44
+Australia,2018,solar,4.69
+Australia,2019,solar,6.88
+Australia,2020,solar,8.99
+Australia,2021,solar,11.66
+Australia,2022,solar,13.75
+Australia,2023,solar,16.47
+Australia,2024,solar,17.83
+Brazil,1985,solar,0.0
+Brazil,1986,solar,0.0
+Brazil,1987,solar,0.0
+Brazil,1988,solar,0.0
+Brazil,1989,solar,0.0
+Brazil,1990,solar,0.0
+Brazil,1991,solar,0.0
+Brazil,1992,solar,0.0
+Brazil,1993,solar,0.0
+Brazil,1994,solar,0.0
+Brazil,1995,solar,0.0
+Brazil,1996,solar,0.0
+Brazil,1997,solar,0.0
+Brazil,1998,solar,0.0
+Brazil,1999,solar,0.0
+Brazil,2000,solar,0.0
+Brazil,2001,solar,0.0
+Brazil,2002,solar,0.0
+Brazil,2003,solar,0.0
+Brazil,2004,solar,0.0
+Brazil,2005,solar,0.0
+Brazil,2006,solar,0.0
+Brazil,2007,solar,0.0
+Brazil,2008,solar,0.0
+Brazil,2009,solar,0.0
+Brazil,2010,solar,0.0
+Brazil,2011,solar,0.0
+Brazil,2012,solar,0.0
+Brazil,2013,solar,0.0
+Brazil,2014,solar,0.0
+Brazil,2015,solar,0.01
+Brazil,2016,solar,0.02
+Brazil,2017,solar,0.14
+Brazil,2018,solar,0.58
+Brazil,2019,solar,1.05
+Brazil,2020,solar,1.71
+Brazil,2021,solar,2.55
+Brazil,2022,solar,4.45
+Brazil,2023,solar,7.15
+Brazil,2024,solar,9.56
+Canada,1985,solar,0.0
+Canada,1986,solar,0.0
+Canada,1987,solar,0.0
+Canada,1988,solar,0.0
+Canada,1989,solar,0.0
+Canada,1990,solar,0.0
+Canada,1991,solar,0.0
+Canada,1992,solar,0.0
+Canada,1993,solar,0.0
+Canada,1994,solar,0.0
+Canada,1995,solar,0.0
+Canada,1996,solar,0.0
+Canada,1997,solar,0.0
+Canada,1998,solar,0.0
+Canada,1999,solar,0.0
+Canada,2000,solar,0.0
+Canada,2001,solar,0.0
+Canada,2002,solar,0.0
+Canada,2003,solar,0.0
+Canada,2004,solar,0.0
+Canada,2005,solar,0.0
+Canada,2006,solar,0.0
+Canada,2007,solar,0.0
+Canada,2008,solar,0.01
+Canada,2009,solar,0.02
+Canada,2010,solar,0.04
+Canada,2011,solar,0.09
+Canada,2012,solar,0.14
+Canada,2013,solar,0.23
+Canada,2014,solar,0.32
+Canada,2015,solar,0.44
+Canada,2016,solar,0.45
+Canada,2017,solar,0.49
+Canada,2018,solar,0.53
+Canada,2019,solar,0.57
+Canada,2020,solar,0.62
+Canada,2021,solar,0.78
+Canada,2022,solar,0.86
+Canada,2023,solar,1.31
+Canada,2024,solar,1.48
+China,1985,solar,0.0
+China,1986,solar,0.0
+China,1987,solar,0.0
+China,1988,solar,0.0
+China,1989,solar,0.0
+China,1990,solar,0.0
+China,1991,solar,0.0
+China,1992,solar,0.0
+China,1993,solar,0.0
+China,1994,solar,0.0
+China,1995,solar,0.0
+China,1996,solar,0.0
+China,1997,solar,0.0
+China,1998,solar,0.0
+China,1999,solar,0.0
+China,2000,solar,0.0
+China,2001,solar,0.0
+China,2002,solar,0.0
+China,2003,solar,0.0
+China,2004,solar,0.0
+China,2005,solar,0.0
+China,2006,solar,0.0
+China,2007,solar,0.0
+China,2008,solar,0.0
+China,2009,solar,0.01
+China,2010,solar,0.02
+China,2011,solar,0.06
+China,2012,solar,0.07
+China,2013,solar,0.15
+China,2014,solar,0.41
+China,2015,solar,0.68
+China,2016,solar,1.08
+China,2017,solar,1.78
+China,2018,solar,2.47
+China,2019,solar,2.99
+China,2020,solar,3.36
+China,2021,solar,3.83
+China,2022,solar,4.83
+China,2023,solar,6.18
+China,2024,solar,8.32
+France,1985,solar,0.0
+France,1986,solar,0.0
+France,1987,solar,0.0
+France,1988,solar,0.0
+France,1989,solar,0.0
+France,1990,solar,0.0
+France,1991,solar,0.0
+France,1992,solar,0.0
+France,1993,solar,0.0
+France,1994,solar,0.0
+France,1995,solar,0.0
+France,1996,solar,0.0
+France,1997,solar,0.0
+France,1998,solar,0.0
+France,1999,solar,0.0
+France,2000,solar,0.0
+France,2001,solar,0.0
+France,2002,solar,0.0
+France,2003,solar,0.0
+France,2004,solar,0.0
+France,2005,solar,0.0
+France,2006,solar,0.0
+France,2007,solar,0.0
+France,2008,solar,0.01
+France,2009,solar,0.03
+France,2010,solar,0.11
+France,2011,solar,0.41
+France,2012,solar,0.78
+France,2013,solar,0.9
+France,2014,solar,1.13
+France,2015,solar,1.35
+France,2016,solar,1.55
+France,2017,solar,1.6
+France,2018,solar,1.93
+France,2019,solar,2.13
+France,2020,solar,2.48
+France,2021,solar,2.78
+France,2022,solar,4.13
+France,2023,solar,4.35
+France,2024,solar,4.43
+Germany,1985,solar,0.0
+Germany,1986,solar,0.0
+Germany,1987,solar,0.0
+Germany,1988,solar,0.0
+Germany,1989,solar,0.0
+Germany,1990,solar,0.0
+Germany,1991,solar,0.0
+Germany,1992,solar,0.0
+Germany,1993,solar,0.0
+Germany,1994,solar,0.0
+Germany,1995,solar,0.0
+Germany,1996,solar,0.0
+Germany,1997,solar,0.0
+Germany,1998,solar,0.0
+Germany,1999,solar,0.0
+Germany,2000,solar,0.0
+Germany,2001,solar,0.02
+Germany,2002,solar,0.03
+Germany,2003,solar,0.05
+Germany,2004,solar,0.09
+Germany,2005,solar,0.21
+Germany,2006,solar,0.36
+Germany,2007,solar,0.5
+Germany,2008,solar,0.71
+Germany,2009,solar,1.14
+Germany,2010,solar,1.92
+Germany,2011,solar,3.3
+Germany,2012,solar,4.31
+Germany,2013,solar,4.86
+Germany,2014,solar,5.73
+Germany,2015,solar,5.96
+Germany,2016,solar,5.85
+Germany,2017,solar,6.01
+Germany,2018,solar,7.01
+Germany,2019,solar,7.54
+Germany,2020,solar,8.73
+Germany,2021,solar,8.52
+Germany,2022,solar,10.64
+Germany,2023,solar,12.6
+Germany,2024,solar,14.95
+India,1985,solar,0.0
+India,1986,solar,0.0
+India,1987,solar,0.0
+India,1988,solar,0.0
+India,1989,solar,0.0
+India,1990,solar,0.0
+India,1991,solar,0.0
+India,1992,solar,0.0
+India,1993,solar,0.0
+India,1994,solar,0.0
+India,1995,solar,0.0
+India,1996,solar,0.0
+India,1997,solar,0.0
+India,1998,solar,0.0
+India,1999,solar,0.0
+India,2000,solar,0.0
+India,2001,solar,0.0
+India,2002,solar,0.0
+India,2003,solar,0.0
+India,2004,solar,0.0
+India,2005,solar,0.0
+India,2006,solar,0.0
+India,2007,solar,0.01
+India,2008,solar,0.01
+India,2009,solar,0.01
+India,2010,solar,0.01
+India,2011,solar,0.08
+India,2012,solar,0.19
+India,2013,solar,0.3
+India,2014,solar,0.39
+India,2015,solar,0.54
+India,2016,solar,0.87
+India,2017,solar,1.53
+India,2018,solar,2.38
+India,2019,solar,2.34
+India,2020,solar,3.38
+India,2021,solar,3.91
+India,2022,solar,5.32
+India,2023,solar,6.02
+India,2024,solar,7.03
+Italy,1985,solar,0.0
+Italy,1986,solar,0.0
+Italy,1987,solar,0.0
+Italy,1988,solar,0.0
+Italy,1989,solar,0.0
+Italy,1990,solar,0.0
+Italy,1991,solar,0.0
+Italy,1992,solar,0.0
+Italy,1993,solar,0.0
+Italy,1994,solar,0.0
+Italy,1995,solar,0.0
+Italy,1996,solar,0.0
+Italy,1997,solar,0.0
+Italy,1998,solar,0.01
+Italy,1999,solar,0.01
+Italy,2000,solar,0.01
+Italy,2001,solar,0.01
+Italy,2002,solar,0.01
+Italy,2003,solar,0.01
+Italy,2004,solar,0.01
+Italy,2005,solar,0.01
+Italy,2006,solar,0.01
+Italy,2007,solar,0.01
+Italy,2008,solar,0.06
+Italy,2009,solar,0.24
+Italy,2010,solar,0.64
+Italy,2011,solar,3.62
+Italy,2012,solar,6.39
+Italy,2013,solar,7.55
+Italy,2014,solar,8.07
+Italy,2015,solar,8.2
+Italy,2016,solar,7.73
+Italy,2017,solar,8.35
+Italy,2018,solar,7.92
+Italy,2019,solar,8.17
+Italy,2020,solar,9.01
+Italy,2021,solar,8.77
+Italy,2022,solar,10.04
+Italy,2023,solar,11.74
+Italy,2024,solar,13.45
+Japan,1985,solar,0.0
+Japan,1986,solar,0.0
+Japan,1987,solar,0.0
+Japan,1988,solar,0.0
+Japan,1989,solar,0.0
+Japan,1990,solar,0.0
+Japan,1991,solar,0.0
+Japan,1992,solar,0.0
+Japan,1993,solar,0.0
+Japan,1994,solar,0.0
+Japan,1995,solar,0.0
+Japan,1996,solar,0.01
+Japan,1997,solar,0.01
+Japan,1998,solar,0.01
+Japan,1999,solar,0.02
+Japan,2000,solar,0.03
+Japan,2001,solar,0.05
+Japan,2002,solar,0.06
+Japan,2003,solar,0.09
+Japan,2004,solar,0.11
+Japan,2005,solar,0.14
+Japan,2006,solar,0.17
+Japan,2007,solar,0.2
+Japan,2008,solar,0.22
+Japan,2009,solar,0.27
+Japan,2010,solar,0.34
+Japan,2011,solar,0.49
+Japan,2012,solar,0.67
+Japan,2013,solar,1.19
+Japan,2014,solar,2.22
+Japan,2015,solar,3.35
+Japan,2016,solar,4.07
+Japan,2017,solar,5.02
+Japan,2018,solar,5.65
+Japan,2019,solar,6.44
+Japan,2020,solar,7.51
+Japan,2021,solar,8.14
+Japan,2022,solar,8.75
+Japan,2023,solar,9.57
+Japan,2024,solar,9.51
+Norway,1985,solar,0.0
+Norway,1986,solar,0.0
+Norway,1987,solar,0.0
+Norway,1988,solar,0.0
+Norway,1989,solar,0.0
+Norway,1990,solar,0.0
+Norway,1991,solar,0.0
+Norway,1992,solar,0.0
+Norway,1993,solar,0.0
+Norway,1994,solar,0.0
+Norway,1995,solar,0.0
+Norway,1996,solar,0.0
+Norway,1997,solar,0.0
+Norway,1998,solar,0.0
+Norway,1999,solar,0.0
+Norway,2000,solar,0.0
+Norway,2001,solar,0.0
+Norway,2002,solar,0.0
+Norway,2003,solar,0.0
+Norway,2004,solar,0.0
+Norway,2005,solar,0.0
+Norway,2006,solar,0.0
+Norway,2007,solar,0.0
+Norway,2008,solar,0.0
+Norway,2009,solar,0.0
+Norway,2010,solar,0.0
+Norway,2011,solar,0.0
+Norway,2012,solar,0.0
+Norway,2013,solar,0.0
+Norway,2014,solar,0.0
+Norway,2015,solar,0.0
+Norway,2016,solar,0.0
+Norway,2017,solar,0.0
+Norway,2018,solar,0.0
+Norway,2019,solar,0.01
+Norway,2020,solar,0.05
+Norway,2021,solar,0.07
+Norway,2022,solar,0.12
+Norway,2023,solar,0.23
+Norway,2024,solar,0.34
+Poland,1985,solar,0.0
+Poland,1986,solar,0.0
+Poland,1987,solar,0.0
+Poland,1988,solar,0.0
+Poland,1989,solar,0.0
+Poland,1990,solar,0.0
+Poland,1991,solar,0.0
+Poland,1992,solar,0.0
+Poland,1993,solar,0.0
+Poland,1994,solar,0.0
+Poland,1995,solar,0.0
+Poland,1996,solar,0.0
+Poland,1997,solar,0.0
+Poland,1998,solar,0.0
+Poland,1999,solar,0.0
+Poland,2000,solar,0.0
+Poland,2001,solar,0.0
+Poland,2002,solar,0.0
+Poland,2003,solar,0.0
+Poland,2004,solar,0.0
+Poland,2005,solar,0.0
+Poland,2006,solar,0.0
+Poland,2007,solar,0.0
+Poland,2008,solar,0.0
+Poland,2009,solar,0.0
+Poland,2010,solar,0.0
+Poland,2011,solar,0.0
+Poland,2012,solar,0.0
+Poland,2013,solar,0.0
+Poland,2014,solar,0.01
+Poland,2015,solar,0.04
+Poland,2016,solar,0.07
+Poland,2017,solar,0.1
+Poland,2018,solar,0.18
+Poland,2019,solar,0.43
+Poland,2020,solar,1.25
+Poland,2021,solar,2.2
+Poland,2022,solar,4.65
+Poland,2023,solar,6.71
+Poland,2024,solar,10.26
+South Africa,1985,solar,0.0
+South Africa,1986,solar,0.0
+South Africa,1987,solar,0.0
+South Africa,1988,solar,0.0
+South Africa,1989,solar,0.0
+South Africa,1990,solar,0.0
+South Africa,1991,solar,0.0
+South Africa,1992,solar,0.0
+South Africa,1993,solar,0.0
+South Africa,1994,solar,0.0
+South Africa,1995,solar,0.0
+South Africa,1996,solar,0.0
+South Africa,1997,solar,0.0
+South Africa,1998,solar,0.0
+South Africa,1999,solar,0.0
+South Africa,2000,solar,0.0
+South Africa,2001,solar,0.0
+South Africa,2002,solar,0.01
+South Africa,2003,solar,0.01
+South Africa,2004,solar,0.01
+South Africa,2005,solar,0.01
+South Africa,2006,solar,0.01
+South Africa,2007,solar,0.01
+South Africa,2008,solar,0.01
+South Africa,2009,solar,0.01
+South Africa,2010,solar,0.01
+South Africa,2011,solar,0.01
+South Africa,2012,solar,0.01
+South Africa,2013,solar,0.02
+South Africa,2014,solar,0.42
+South Africa,2015,solar,0.96
+South Africa,2016,solar,1.19
+South Africa,2017,solar,1.54
+South Africa,2018,solar,1.77
+South Africa,2019,solar,2.13
+South Africa,2020,solar,2.9
+South Africa,2021,solar,3.19
+South Africa,2022,solar,4.37
+South Africa,2023,solar,6.36
+South Africa,2024,solar,7.39
+Spain,1985,solar,0.0
+Spain,1986,solar,0.0
+Spain,1987,solar,0.0
+Spain,1988,solar,0.0
+Spain,1989,solar,0.0
+Spain,1990,solar,0.01
+Spain,1991,solar,0.01
+Spain,1992,solar,0.01
+Spain,1993,solar,0.01
+Spain,1994,solar,0.01
+Spain,1995,solar,0.01
+Spain,1996,solar,0.01
+Spain,1997,solar,0.01
+Spain,1998,solar,0.01
+Spain,1999,solar,0.01
+Spain,2000,solar,0.0
+Spain,2001,solar,0.01
+Spain,2002,solar,0.01
+Spain,2003,solar,0.01
+Spain,2004,solar,0.01
+Spain,2005,solar,0.02
+Spain,2006,solar,0.04
+Spain,2007,solar,0.17
+Spain,2008,solar,0.83
+Spain,2009,solar,2.08
+Spain,2010,solar,2.41
+Spain,2011,solar,3.22
+Spain,2012,solar,4.07
+Spain,2013,solar,4.65
+Spain,2014,solar,4.98
+Spain,2015,solar,5.0
+Spain,2016,solar,5.04
+Spain,2017,solar,5.29
+Spain,2018,solar,4.69
+Spain,2019,solar,5.58
+Spain,2020,solar,7.97
+Spain,2021,solar,10.01
+Spain,2022,solar,12.44
+Spain,2023,solar,17.41
+Spain,2024,solar,20.75
+Turkey,1985,solar,0.0
+Turkey,1986,solar,0.0
+Turkey,1987,solar,0.0
+Turkey,1988,solar,0.0
+Turkey,1989,solar,0.0
+Turkey,1990,solar,0.0
+Turkey,1991,solar,0.0
+Turkey,1992,solar,0.0
+Turkey,1993,solar,0.0
+Turkey,1994,solar,0.0
+Turkey,1995,solar,0.0
+Turkey,1996,solar,0.0
+Turkey,1997,solar,0.0
+Turkey,1998,solar,0.0
+Turkey,1999,solar,0.0
+Turkey,2000,solar,0.0
+Turkey,2001,solar,0.0
+Turkey,2002,solar,0.0
+Turkey,2003,solar,0.0
+Turkey,2004,solar,0.0
+Turkey,2005,solar,0.0
+Turkey,2006,solar,0.0
+Turkey,2007,solar,0.0
+Turkey,2008,solar,0.0
+Turkey,2009,solar,0.0
+Turkey,2010,solar,0.0
+Turkey,2011,solar,0.0
+Turkey,2012,solar,0.0
+Turkey,2013,solar,0.0
+Turkey,2014,solar,0.01
+Turkey,2015,solar,0.07
+Turkey,2016,solar,0.38
+Turkey,2017,solar,0.97
+Turkey,2018,solar,2.6
+Turkey,2019,solar,3.19
+Turkey,2020,solar,3.71
+Turkey,2021,solar,4.05
+Turkey,2022,solar,4.73
+Turkey,2023,solar,5.75
+Turkey,2024,solar,7.52
+United Kingdom,1985,solar,0.0
+United Kingdom,1986,solar,0.0
+United Kingdom,1987,solar,0.0
+United Kingdom,1988,solar,0.0
+United Kingdom,1989,solar,0.0
+United Kingdom,1990,solar,0.0
+United Kingdom,1991,solar,0.0
+United Kingdom,1992,solar,0.0
+United Kingdom,1993,solar,0.0
+United Kingdom,1994,solar,0.0
+United Kingdom,1995,solar,0.0
+United Kingdom,1996,solar,0.0
+United Kingdom,1997,solar,0.0
+United Kingdom,1998,solar,0.0
+United Kingdom,1999,solar,0.0
+United Kingdom,2000,solar,0.0
+United Kingdom,2001,solar,0.0
+United Kingdom,2002,solar,0.0
+United Kingdom,2003,solar,0.0
+United Kingdom,2004,solar,0.0
+United Kingdom,2005,solar,0.0
+United Kingdom,2006,solar,0.0
+United Kingdom,2007,solar,0.0
+United Kingdom,2008,solar,0.01
+United Kingdom,2009,solar,0.01
+United Kingdom,2010,solar,0.01
+United Kingdom,2011,solar,0.07
+United Kingdom,2012,solar,0.37
+United Kingdom,2013,solar,0.56
+United Kingdom,2014,solar,1.2
+United Kingdom,2015,solar,2.22
+United Kingdom,2016,solar,3.07
+United Kingdom,2017,solar,3.39
+United Kingdom,2018,solar,3.8
+United Kingdom,2019,solar,3.8
+United Kingdom,2020,solar,4.04
+United Kingdom,2021,solar,3.94
+United Kingdom,2022,solar,4.11
+United Kingdom,2023,solar,4.74
+United Kingdom,2024,solar,5.2
+United States,1985,solar,0.0
+United States,1986,solar,0.0
+United States,1987,solar,0.0
+United States,1988,solar,0.0
+United States,1989,solar,0.01
+United States,1990,solar,0.01
+United States,1991,solar,0.01
+United States,1992,solar,0.01
+United States,1993,solar,0.01
+United States,1994,solar,0.01
+United States,1995,solar,0.01
+United States,1996,solar,0.02
+United States,1997,solar,0.01
+United States,1998,solar,0.01
+United States,1999,solar,0.01
+United States,2000,solar,0.01
+United States,2001,solar,0.01
+United States,2002,solar,0.01
+United States,2003,solar,0.01
+United States,2004,solar,0.01
+United States,2005,solar,0.01
+United States,2006,solar,0.01
+United States,2007,solar,0.01
+United States,2008,solar,0.02
+United States,2009,solar,0.02
+United States,2010,solar,0.03
+United States,2011,solar,0.04
+United States,2012,solar,0.11
+United States,2013,solar,0.22
+United States,2014,solar,0.71
+United States,2015,solar,0.96
+United States,2016,solar,1.34
+United States,2017,solar,1.91
+United States,2018,solar,2.22
+United States,2019,solar,2.57
+United States,2020,solar,3.23
+United States,2021,solar,3.96
+United States,2022,solar,4.78
+United States,2023,solar,5.62
+United States,2024,solar,6.92
+Australia,1985,other renewables,0.0
+Australia,1986,other renewables,0.0
+Australia,1987,other renewables,0.0
+Australia,1988,other renewables,0.0
+Australia,1989,other renewables,0.0
+Australia,1990,other renewables,0.0
+Australia,1991,other renewables,0.0
+Australia,1992,other renewables,0.0
+Australia,1993,other renewables,0.0
+Australia,1994,other renewables,0.0
+Australia,1995,other renewables,0.0
+Australia,1996,other renewables,0.0
+Australia,1997,other renewables,0.0
+Australia,1998,other renewables,0.0
+Australia,1999,other renewables,0.0
+Australia,2000,other renewables,0.41
+Australia,2001,other renewables,0.36
+Australia,2002,other renewables,0.57
+Australia,2003,other renewables,0.75
+Australia,2004,other renewables,1.23
+Australia,2005,other renewables,1.68
+Australia,2006,other renewables,1.65
+Australia,2007,other renewables,1.76
+Australia,2008,other renewables,1.51
+Australia,2009,other renewables,1.12
+Australia,2010,other renewables,0.97
+Australia,2011,other renewables,1.0
+Australia,2012,other renewables,1.24
+Australia,2013,other renewables,1.33
+Australia,2014,other renewables,1.43
+Australia,2015,other renewables,1.45
+Australia,2016,other renewables,1.41
+Australia,2017,other renewables,1.37
+Australia,2018,other renewables,1.37
+Australia,2019,other renewables,1.31
+Australia,2020,other renewables,1.29
+Australia,2021,other renewables,1.25
+Australia,2022,other renewables,1.17
+Australia,2023,other renewables,1.15
+Australia,2024,other renewables,1.06
+Brazil,1985,other renewables,0.0
+Brazil,1986,other renewables,0.0
+Brazil,1987,other renewables,0.0
+Brazil,1988,other renewables,0.0
+Brazil,1989,other renewables,0.0
+Brazil,1990,other renewables,0.0
+Brazil,1991,other renewables,0.0
+Brazil,1992,other renewables,0.0
+Brazil,1993,other renewables,0.0
+Brazil,1994,other renewables,0.0
+Brazil,1995,other renewables,0.0
+Brazil,1996,other renewables,0.0
+Brazil,1997,other renewables,0.0
+Brazil,1998,other renewables,0.0
+Brazil,1999,other renewables,0.0
+Brazil,2000,other renewables,2.25
+Brazil,2001,other renewables,2.75
+Brazil,2002,other renewables,2.97
+Brazil,2003,other renewables,3.28
+Brazil,2004,other renewables,3.23
+Brazil,2005,other renewables,3.38
+Brazil,2006,other renewables,3.54
+Brazil,2007,other renewables,4.06
+Brazil,2008,other renewables,4.27
+Brazil,2009,other renewables,4.91
+Brazil,2010,other renewables,6.19
+Brazil,2011,other renewables,6.14
+Brazil,2012,other renewables,6.47
+Brazil,2013,other renewables,7.18
+Brazil,2014,other renewables,7.97
+Brazil,2015,other renewables,8.58
+Brazil,2016,other renewables,8.87
+Brazil,2017,other renewables,8.98
+Brazil,2018,other renewables,9.04
+Brazil,2019,other renewables,8.67
+Brazil,2020,other renewables,9.34
+Brazil,2021,other renewables,8.53
+Brazil,2022,other renewables,8.13
+Brazil,2023,other renewables,8.16
+Brazil,2024,other renewables,7.81
+Canada,1985,other renewables,0.0
+Canada,1986,other renewables,0.0
+Canada,1987,other renewables,0.0
+Canada,1988,other renewables,0.0
+Canada,1989,other renewables,0.0
+Canada,1990,other renewables,0.0
+Canada,1991,other renewables,0.0
+Canada,1992,other renewables,0.0
+Canada,1993,other renewables,0.0
+Canada,1994,other renewables,0.0
+Canada,1995,other renewables,0.0
+Canada,1996,other renewables,0.0
+Canada,1997,other renewables,0.0
+Canada,1998,other renewables,0.0
+Canada,1999,other renewables,0.0
+Canada,2000,other renewables,1.48
+Canada,2001,other renewables,1.65
+Canada,2002,other renewables,1.68
+Canada,2003,other renewables,1.6
+Canada,2004,other renewables,1.64
+Canada,2005,other renewables,1.48
+Canada,2006,other renewables,1.47
+Canada,2007,other renewables,1.42
+Canada,2008,other renewables,1.26
+Canada,2009,other renewables,1.46
+Canada,2010,other renewables,1.7
+Canada,2011,other renewables,1.6
+Canada,2012,other renewables,1.71
+Canada,2013,other renewables,1.68
+Canada,2014,other renewables,1.5
+Canada,2015,other renewables,1.51
+Canada,2016,other renewables,1.7
+Canada,2017,other renewables,1.67
+Canada,2018,other renewables,1.59
+Canada,2019,other renewables,1.57
+Canada,2020,other renewables,1.59
+Canada,2021,other renewables,1.62
+Canada,2022,other renewables,1.43
+Canada,2023,other renewables,1.53
+Canada,2024,other renewables,1.54
+China,1985,other renewables,0.0
+China,1986,other renewables,0.0
+China,1987,other renewables,0.0
+China,1988,other renewables,0.0
+China,1989,other renewables,0.0
+China,1990,other renewables,0.0
+China,1991,other renewables,0.0
+China,1992,other renewables,0.0
+China,1993,other renewables,0.0
+China,1994,other renewables,0.0
+China,1995,other renewables,0.0
+China,1996,other renewables,0.0
+China,1997,other renewables,0.0
+China,1998,other renewables,0.0
+China,1999,other renewables,0.0
+China,2000,other renewables,0.19
+China,2001,other renewables,0.17
+China,2002,other renewables,0.15
+China,2003,other renewables,0.13
+China,2004,other renewables,0.11
+China,2005,other renewables,0.21
+China,2006,other renewables,0.25
+China,2007,other renewables,0.3
+China,2008,other renewables,0.43
+China,2009,other renewables,0.56
+China,2010,other renewables,0.59
+China,2011,other renewables,0.59
+China,2012,other renewables,0.6
+China,2013,other renewables,0.68
+China,2014,other renewables,0.8
+China,2015,other renewables,0.93
+China,2016,other renewables,1.01
+China,2017,other renewables,1.21
+China,2018,other renewables,1.31
+China,2019,other renewables,1.5
+China,2020,other renewables,1.74
+China,2021,other renewables,1.95
+China,2022,other renewables,2.06
+China,2023,other renewables,2.1
+China,2024,other renewables,2.07
+France,1985,other renewables,0.0
+France,1986,other renewables,0.0
+France,1987,other renewables,0.0
+France,1988,other renewables,0.0
+France,1989,other renewables,0.0
+France,1990,other renewables,0.46
+France,1991,other renewables,0.47
+France,1992,other renewables,0.47
+France,1993,other renewables,0.42
+France,1994,other renewables,0.46
+France,1995,other renewables,0.48
+France,1996,other renewables,0.48
+France,1997,other renewables,0.53
+France,1998,other renewables,0.52
+France,1999,other renewables,0.55
+France,2000,other renewables,0.56
+France,2001,other renewables,0.61
+France,2002,other renewables,0.64
+France,2003,other renewables,0.67
+France,2004,other renewables,0.67
+France,2005,other renewables,0.68
+France,2006,other renewables,0.68
+France,2007,other renewables,0.75
+France,2008,other renewables,0.78
+France,2009,other renewables,0.87
+France,2010,other renewables,0.87
+France,2011,other renewables,0.98
+France,2012,other renewables,1.02
+France,2013,other renewables,1.07
+France,2014,other renewables,1.16
+France,2015,other renewables,1.24
+France,2016,other renewables,1.45
+France,2017,other renewables,1.52
+France,2018,other renewables,1.56
+France,2019,other renewables,1.64
+France,2020,other renewables,1.78
+France,2021,other renewables,1.85
+France,2022,other renewables,2.19
+France,2023,other renewables,2.03
+France,2024,other renewables,2.0
+Germany,1985,other renewables,0.0
+Germany,1986,other renewables,0.0
+Germany,1987,other renewables,0.0
+Germany,1988,other renewables,0.0
+Germany,1989,other renewables,0.0
+Germany,1990,other renewables,0.3
+Germany,1991,other renewables,0.35
+Germany,1992,other renewables,0.38
+Germany,1993,other renewables,0.38
+Germany,1994,other renewables,0.4
+Germany,1995,other renewables,0.46
+Germany,1996,other renewables,0.46
+Germany,1997,other renewables,0.49
+Germany,1998,other renewables,0.56
+Germany,1999,other renewables,0.64
+Germany,2000,other renewables,0.76
+Germany,2001,other renewables,0.79
+Germany,2002,other renewables,0.91
+Germany,2003,other renewables,1.49
+Germany,2004,other renewables,1.75
+Germany,2005,other renewables,2.4
+Germany,2006,other renewables,3.01
+Germany,2007,other renewables,3.9
+Germany,2008,other renewables,4.43
+Germany,2009,other renewables,5.26
+Germany,2010,other renewables,5.44
+Germany,2011,other renewables,6.1
+Germany,2012,other renewables,6.97
+Germany,2013,other renewables,7.24
+Germany,2014,other renewables,7.82
+Germany,2015,other renewables,7.89
+Germany,2016,other renewables,7.97
+Germany,2017,other renewables,7.93
+Germany,2018,other renewables,8.06
+Germany,2019,other renewables,8.39
+Germany,2020,other renewables,9.03
+Germany,2021,other renewables,8.52
+Germany,2022,other renewables,8.61
+Germany,2023,other renewables,10.15
+Germany,2024,other renewables,10.34
+India,1985,other renewables,0.0
+India,1986,other renewables,0.0
+India,1987,other renewables,0.0
+India,1988,other renewables,0.0
+India,1989,other renewables,0.0
+India,1990,other renewables,0.0
+India,1991,other renewables,0.0
+India,1992,other renewables,0.0
+India,1993,other renewables,0.0
+India,1994,other renewables,0.0
+India,1995,other renewables,0.0
+India,1996,other renewables,0.0
+India,1997,other renewables,0.0
+India,1998,other renewables,0.0
+India,1999,other renewables,0.0
+India,2000,other renewables,0.3
+India,2001,other renewables,0.35
+India,2002,other renewables,0.35
+India,2003,other renewables,0.42
+India,2004,other renewables,0.47
+India,2005,other renewables,0.57
+India,2006,other renewables,0.75
+India,2007,other renewables,0.93
+India,2008,other renewables,1.12
+India,2009,other renewables,1.2
+India,2010,other renewables,1.41
+India,2011,other renewables,1.5
+India,2012,other renewables,1.52
+India,2013,other renewables,1.54
+India,2014,other renewables,1.68
+India,2015,other renewables,1.4
+India,2016,other renewables,1.23
+India,2017,other renewables,1.03
+India,2018,other renewables,1.17
+India,2019,other renewables,1.19
+India,2020,other renewables,1.27
+India,2021,other renewables,1.26
+India,2022,other renewables,1.29
+India,2023,other renewables,1.2
+India,2024,other renewables,1.09
+Italy,1985,other renewables,0.0
+Italy,1986,other renewables,0.0
+Italy,1987,other renewables,0.0
+Italy,1988,other renewables,0.0
+Italy,1989,other renewables,0.0
+Italy,1990,other renewables,1.53
+Italy,1991,other renewables,1.51
+Italy,1992,other renewables,1.6
+Italy,1993,other renewables,1.72
+Italy,1994,other renewables,1.56
+Italy,1995,other renewables,1.54
+Italy,1996,other renewables,1.73
+Italy,1997,other renewables,1.81
+Italy,1998,other renewables,1.98
+Italy,1999,other renewables,2.13
+Italy,2000,other renewables,2.26
+Italy,2001,other renewables,2.33
+Italy,2002,other renewables,2.66
+Italy,2003,other renewables,3.04
+Italy,2004,other renewables,3.29
+Italy,2005,other renewables,3.39
+Italy,2006,other renewables,3.48
+Italy,2007,other renewables,3.54
+Italy,2008,other renewables,3.69
+Italy,2009,other renewables,4.5
+Italy,2010,other renewables,5.0
+Italy,2011,other renewables,5.52
+Italy,2012,other renewables,6.12
+Italy,2013,other renewables,7.95
+Italy,2014,other renewables,8.91
+Italy,2015,other renewables,9.14
+Italy,2016,other renewables,9.02
+Italy,2017,other renewables,8.75
+Italy,2018,other renewables,8.83
+Italy,2019,other renewables,8.83
+Italy,2020,other renewables,9.27
+Italy,2021,other renewables,8.75
+Italy,2022,other renewables,8.37
+Italy,2023,other renewables,8.3
+Italy,2024,other renewables,8.56
+Japan,1985,other renewables,0.0
+Japan,1986,other renewables,0.0
+Japan,1987,other renewables,0.0
+Japan,1988,other renewables,0.0
+Japan,1989,other renewables,0.0
+Japan,1990,other renewables,0.0
+Japan,1991,other renewables,0.0
+Japan,1992,other renewables,0.0
+Japan,1993,other renewables,0.0
+Japan,1994,other renewables,0.0
+Japan,1995,other renewables,0.0
+Japan,1996,other renewables,0.0
+Japan,1997,other renewables,0.0
+Japan,1998,other renewables,0.0
+Japan,1999,other renewables,0.0
+Japan,2000,other renewables,1.46
+Japan,2001,other renewables,1.48
+Japan,2002,other renewables,1.54
+Japan,2003,other renewables,1.64
+Japan,2004,other renewables,1.61
+Japan,2005,other renewables,1.88
+Japan,2006,other renewables,1.85
+Japan,2007,other renewables,1.88
+Japan,2008,other renewables,1.8
+Japan,2009,other renewables,1.82
+Japan,2010,other renewables,1.89
+Japan,2011,other renewables,1.91
+Japan,2012,other renewables,2.0
+Japan,2013,other renewables,2.13
+Japan,2014,other renewables,2.22
+Japan,2015,other renewables,2.77
+Japan,2016,other renewables,2.23
+Japan,2017,other renewables,2.21
+Japan,2018,other renewables,2.38
+Japan,2019,other renewables,2.64
+Japan,2020,other renewables,3.0
+Japan,2021,other renewables,3.36
+Japan,2022,other renewables,3.64
+Japan,2023,other renewables,4.17
+Japan,2024,other renewables,4.47
+Norway,1985,other renewables,0.0
+Norway,1986,other renewables,0.0
+Norway,1987,other renewables,0.0
+Norway,1988,other renewables,0.0
+Norway,1989,other renewables,0.0
+Norway,1990,other renewables,0.17
+Norway,1991,other renewables,0.19
+Norway,1992,other renewables,0.2
+Norway,1993,other renewables,0.2
+Norway,1994,other renewables,0.24
+Norway,1995,other renewables,0.24
+Norway,1996,other renewables,0.29
+Norway,1997,other renewables,0.22
+Norway,1998,other renewables,0.23
+Norway,1999,other renewables,0.22
+Norway,2000,other renewables,0.18
+Norway,2001,other renewables,0.21
+Norway,2002,other renewables,0.19
+Norway,2003,other renewables,0.31
+Norway,2004,other renewables,0.33
+Norway,2005,other renewables,0.24
+Norway,2006,other renewables,0.32
+Norway,2007,other renewables,0.29
+Norway,2008,other renewables,0.28
+Norway,2009,other renewables,0.18
+Norway,2010,other renewables,0.28
+Norway,2011,other renewables,0.27
+Norway,2012,other renewables,0.23
+Norway,2013,other renewables,0.3
+Norway,2014,other renewables,0.18
+Norway,2015,other renewables,0.17
+Norway,2016,other renewables,0.16
+Norway,2017,other renewables,0.18
+Norway,2018,other renewables,0.14
+Norway,2019,other renewables,0.19
+Norway,2020,other renewables,0.16
+Norway,2021,other renewables,0.14
+Norway,2022,other renewables,0.17
+Norway,2023,other renewables,0.16
+Norway,2024,other renewables,0.15
+Poland,1985,other renewables,0.0
+Poland,1986,other renewables,0.0
+Poland,1987,other renewables,0.0
+Poland,1988,other renewables,0.0
+Poland,1989,other renewables,0.0
+Poland,1990,other renewables,0.04
+Poland,1991,other renewables,0.06
+Poland,1992,other renewables,0.08
+Poland,1993,other renewables,0.05
+Poland,1994,other renewables,0.04
+Poland,1995,other renewables,0.05
+Poland,1996,other renewables,0.09
+Poland,1997,other renewables,0.12
+Poland,1998,other renewables,0.16
+Poland,1999,other renewables,0.14
+Poland,2000,other renewables,0.15
+Poland,2001,other renewables,0.31
+Poland,2002,other renewables,0.3
+Poland,2003,other renewables,0.31
+Poland,2004,other renewables,0.64
+Poland,2005,other renewables,0.97
+Poland,2006,other renewables,1.24
+Poland,2007,other renewables,1.61
+Poland,2008,other renewables,2.34
+Poland,2009,other renewables,3.47
+Poland,2010,other renewables,4.02
+Poland,2011,other renewables,4.67
+Poland,2012,other renewables,6.25
+Poland,2013,other renewables,5.26
+Poland,2014,other renewables,6.3
+Poland,2015,other renewables,6.05
+Poland,2016,other renewables,4.8
+Poland,2017,other renewables,3.82
+Poland,2018,other renewables,3.87
+Poland,2019,other renewables,4.71
+Poland,2020,other renewables,5.31
+Poland,2021,other renewables,4.51
+Poland,2022,other renewables,4.27
+Poland,2023,other renewables,4.93
+Poland,2024,other renewables,4.62
+South Africa,1985,other renewables,0.0
+South Africa,1986,other renewables,0.0
+South Africa,1987,other renewables,0.0
+South Africa,1988,other renewables,0.0
+South Africa,1989,other renewables,0.0
+South Africa,1990,other renewables,0.0
+South Africa,1991,other renewables,0.0
+South Africa,1992,other renewables,0.0
+South Africa,1993,other renewables,0.0
+South Africa,1994,other renewables,0.0
+South Africa,1995,other renewables,0.0
+South Africa,1996,other renewables,0.0
+South Africa,1997,other renewables,0.0
+South Africa,1998,other renewables,0.0
+South Africa,1999,other renewables,0.0
+South Africa,2000,other renewables,0.23
+South Africa,2001,other renewables,0.2
+South Africa,2002,other renewables,0.21
+South Africa,2003,other renewables,0.18
+South Africa,2004,other renewables,0.16
+South Africa,2005,other renewables,0.18
+South Africa,2006,other renewables,0.16
+South Africa,2007,other renewables,0.16
+South Africa,2008,other renewables,0.18
+South Africa,2009,other renewables,0.18
+South Africa,2010,other renewables,0.15
+South Africa,2011,other renewables,0.16
+South Africa,2012,other renewables,0.16
+South Africa,2013,other renewables,0.19
+South Africa,2014,other renewables,0.14
+South Africa,2015,other renewables,0.13
+South Africa,2016,other renewables,0.13
+South Africa,2017,other renewables,0.15
+South Africa,2018,other renewables,0.17
+South Africa,2019,other renewables,0.17
+South Africa,2020,other renewables,0.17
+South Africa,2021,other renewables,0.17
+South Africa,2022,other renewables,0.15
+South Africa,2023,other renewables,0.2
+South Africa,2024,other renewables,0.19
+Spain,1985,other renewables,0.0
+Spain,1986,other renewables,0.0
+Spain,1987,other renewables,0.0
+Spain,1988,other renewables,0.0
+Spain,1989,other renewables,0.0
+Spain,1990,other renewables,0.36
+Spain,1991,other renewables,0.35
+Spain,1992,other renewables,0.36
+Spain,1993,other renewables,0.37
+Spain,1994,other renewables,0.4
+Spain,1995,other renewables,0.61
+Spain,1996,other renewables,0.62
+Spain,1997,other renewables,0.77
+Spain,1998,other renewables,0.79
+Spain,1999,other renewables,0.79
+Spain,2000,other renewables,0.67
+Spain,2001,other renewables,0.7
+Spain,2002,other renewables,1.08
+Spain,2003,other renewables,1.24
+Spain,2004,other renewables,1.2
+Spain,2005,other renewables,0.92
+Spain,2006,other renewables,0.94
+Spain,2007,other renewables,0.96
+Spain,2008,other renewables,1.05
+Spain,2009,other renewables,1.2
+Spain,2010,other renewables,1.35
+Spain,2011,other renewables,1.58
+Spain,2012,other renewables,1.69
+Spain,2013,other renewables,2.06
+Spain,2014,other renewables,1.97
+Spain,2015,other renewables,2.08
+Spain,2016,other renewables,2.1
+Spain,2017,other renewables,2.23
+Spain,2018,other renewables,2.18
+Spain,2019,other renewables,2.07
+Spain,2020,other renewables,2.38
+Spain,2021,other renewables,2.57
+Spain,2022,other renewables,2.38
+Spain,2023,other renewables,2.12
+Spain,2024,other renewables,2.2
+Turkey,1985,other renewables,0.0
+Turkey,1986,other renewables,0.0
+Turkey,1987,other renewables,0.0
+Turkey,1988,other renewables,0.0
+Turkey,1989,other renewables,0.0
+Turkey,1990,other renewables,0.14
+Turkey,1991,other renewables,0.2
+Turkey,1992,other renewables,0.18
+Turkey,1993,other renewables,0.19
+Turkey,1994,other renewables,0.17
+Turkey,1995,other renewables,0.36
+Turkey,1996,other renewables,0.27
+Turkey,1997,other renewables,0.36
+Turkey,1998,other renewables,0.3
+Turkey,1999,other renewables,0.18
+Turkey,2000,other renewables,0.2
+Turkey,2001,other renewables,0.22
+Turkey,2002,other renewables,0.18
+Turkey,2003,other renewables,0.12
+Turkey,2004,other renewables,0.11
+Turkey,2005,other renewables,0.07
+Turkey,2006,other renewables,0.09
+Turkey,2007,other renewables,0.13
+Turkey,2008,other renewables,0.15
+Turkey,2009,other renewables,0.35
+Turkey,2010,other renewables,0.47
+Turkey,2011,other renewables,0.45
+Turkey,2012,other renewables,0.62
+Turkey,2013,other renewables,0.93
+Turkey,2014,other renewables,1.37
+Turkey,2015,other renewables,1.78
+Turkey,2016,other renewables,2.35
+Turkey,2017,other renewables,2.77
+Turkey,2018,other renewables,3.14
+Turkey,2019,other renewables,3.87
+Turkey,2020,other renewables,4.52
+Turkey,2021,other renewables,4.96
+Turkey,2022,other renewables,5.57
+Turkey,2023,other renewables,5.74
+Turkey,2024,other renewables,5.53
+United Kingdom,1985,other renewables,0.0
+United Kingdom,1986,other renewables,0.0
+United Kingdom,1987,other renewables,0.0
+United Kingdom,1988,other renewables,0.0
+United Kingdom,1989,other renewables,0.0
+United Kingdom,1990,other renewables,0.19
+United Kingdom,1991,other renewables,0.21
+United Kingdom,1992,other renewables,0.29
+United Kingdom,1993,other renewables,0.37
+United Kingdom,1994,other renewables,0.47
+United Kingdom,1995,other renewables,0.49
+United Kingdom,1996,other renewables,0.51
+United Kingdom,1997,other renewables,0.6
+United Kingdom,1998,other renewables,0.73
+United Kingdom,1999,other renewables,0.93
+United Kingdom,2000,other renewables,1.03
+United Kingdom,2001,other renewables,1.18
+United Kingdom,2002,other renewables,1.31
+United Kingdom,2003,other renewables,1.55
+United Kingdom,2004,other renewables,1.87
+United Kingdom,2005,other renewables,2.28
+United Kingdom,2006,other renewables,2.34
+United Kingdom,2007,other renewables,2.35
+United Kingdom,2008,other renewables,2.48
+United Kingdom,2009,other renewables,2.84
+United Kingdom,2010,other renewables,3.21
+United Kingdom,2011,other renewables,3.62
+United Kingdom,2012,other renewables,4.05
+United Kingdom,2013,other renewables,5.05
+United Kingdom,2014,other renewables,6.69
+United Kingdom,2015,other renewables,8.63
+United Kingdom,2016,other renewables,8.87
+United Kingdom,2017,other renewables,9.43
+United Kingdom,2018,other renewables,10.52
+United Kingdom,2019,other renewables,11.48
+United Kingdom,2020,other renewables,12.43
+United Kingdom,2021,other renewables,12.99
+United Kingdom,2022,other renewables,11.05
+United Kingdom,2023,other renewables,11.66
+United Kingdom,2024,other renewables,14.11
+United States,1985,other renewables,0.0
+United States,1986,other renewables,0.0
+United States,1987,other renewables,0.0
+United States,1988,other renewables,0.0
+United States,1989,other renewables,0.0
+United States,1990,other renewables,0.0
+United States,1991,other renewables,0.0
+United States,1992,other renewables,0.0
+United States,1993,other renewables,0.0
+United States,1994,other renewables,0.0
+United States,1995,other renewables,0.0
+United States,1996,other renewables,0.0
+United States,1997,other renewables,0.0
+United States,1998,other renewables,0.0
+United States,1999,other renewables,0.0
+United States,2000,other renewables,1.97
+United States,2001,other renewables,1.73
+United States,2002,other renewables,1.82
+United States,2003,other renewables,1.81
+United States,2004,other renewables,1.78
+United States,2005,other renewables,1.76
+United States,2006,other renewables,1.76
+United States,2007,other renewables,1.74
+United States,2008,other renewables,1.76
+United States,2009,other renewables,1.83
+United States,2010,other renewables,1.8
+United States,2011,other renewables,1.83
+United States,2012,other renewables,1.88
+United States,2013,other renewables,1.96
+United States,2014,other renewables,2.03
+United States,2015,other renewables,2.03
+United States,2016,other renewables,2.0
+United States,2017,other renewables,2.02
+United States,2018,other renewables,1.92
+United States,2019,other renewables,1.81
+United States,2020,other renewables,1.8
+United States,2021,other renewables,1.75
+United States,2022,other renewables,1.63
+United States,2023,other renewables,1.54
+United States,2024,other renewables,1.46

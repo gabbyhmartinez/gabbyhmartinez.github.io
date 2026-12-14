@@ -65,6 +65,8 @@
           <li><a href="#cc5"><div class="menu-line"><span class="dish">APIs and scraping</span><span class="leader"></span><span class="tag">Charts 9 and 10</span></div></a></li>
           <li><a href="#cc6"><div class="menu-line"><span class="dish">UK devolution dashboard</span><span class="leader"></span><span class="tag">Charts 11 to 16</span></div></a></li>
           <li><a href="#cc7"><div class="menu-line"><span class="dish">Maps</span><span class="leader"></span><span class="tag">Charts 17 and 18</span></div></a></li>
+          <li><a href="#cc8"><div class="menu-line"><span class="dish">Big data: menu prices</span><span class="leader"></span><span class="tag">Charts 19 and 20</span></div></a></li>
+          <li><a href="#cc9"><div class="menu-line"><span class="dish">Interactive charts</span><span class="leader"></span><span class="tag">Chart 21</span></div></a></li>
         </ul>
       </div>
     </section>
@@ -313,7 +315,7 @@
             Each dot is a Tube, Elizabeth line, DLR, Overground or tram station in Greater London, sized by the number of lines that serve it.
             The data comes from the Transport for London API.
           </p>
-          <p class="source-note"><a href="https://colab.research.google.com/drive/1tILOBNfj4wYYkHf2hQElc9FfVnFqFNAa?usp=sharing">Open the Google Colab notebook</a></p>
+          <p class="source-note"><a href="YOUR_COLAB_LINK_CC7">Open the Google Colab notebook</a></p>
         </div>
         <figure class="chart-card" id="Location17"></figure>
       </div>
@@ -331,6 +333,48 @@
           </p>
         </div>
         <figure class="chart-card" id="Location18"></figure>
+      </div>
+    </section>
+  <!-- ===================== CC8 ===================== -->
+    <section class="panel" data-tone="foam" id="cc8" aria-labelledby="chart19-title">
+      <div class="panel-grid">
+        <div class="panel-text">
+          <p class="panel-kicker">Coding Challenge 8: Big data</p>
+          <h2 id="chart19-title">Chart 19: The price of a coffee</h2>
+          <!-- Keep the two panels together to 50 words or fewer of explanation (the task limit). Edit this in your own words. -->
+          <p class="takeaway">
+            I filtered the class menu-price summary (LSE Growth Lab's AutoCPI) to lattes, cappuccinos and flat whites,
+            then charted UK median prices over time and English regional averages for 2025.
+          </p>
+        </div>
+        <figure class="chart-card" id="Location19"></figure>
+      </div>
+    </section>
+
+    <section class="panel" data-tone="emerald" aria-labelledby="chart20-title">
+      <div class="panel-grid">
+        <div class="panel-text">
+          <p class="panel-kicker">Coding Challenge 8: Big data</p>
+          <h2 id="chart20-title">Chart 20: Coffee prices by region</h2>
+          <p class="takeaway">Average of the three coffees' medians, 2025. The North East has the fewest prices behind it.</p>
+        </div>
+        <figure class="chart-card" id="Location20"></figure>
+      </div>
+    </section>
+  <!-- ===================== CC9 ===================== -->
+    <section class="panel" data-tone="latte" id="cc9" aria-labelledby="chart21-title">
+      <div class="panel-grid">
+        <div class="panel-text">
+          <p class="panel-kicker">Coding Challenge 9: Interactive charts</p>
+          <h2 id="chart21-title">Chart 21: Where does a country's electricity come from?</h2>
+          <p class="panel-lead">
+            Choose a country from the drop-down, then click a source in the legend to highlight it.
+          </p>
+          <p class="takeaway">
+            Try the UK: coal supplied about a third of its electricity in 2000 and under 1% in 2024.
+          </p>
+        </div>
+        <figure class="chart-card" id="Location21"></figure>
       </div>
     </section>
   </main>
@@ -356,7 +400,10 @@
       { id: "Location9", spec: "api_inflation.json" },
       { id: "Location10", spec: "scraped_nyc_pages.json" },
       { id: "Location17", spec: "london_stations_map.json" },
-      { id: "Location18", spec: "nations_claimants_map.json" }
+      { id: "Location18", spec: "nations_claimants_map.json" },
+      { id: "Location19", spec: "coffee_prices_time.json" },
+      { id: "Location20", spec: "coffee_prices_regions.json" },
+      { id: "Location21", spec: "electricity_mix.json" }
     ];
 
     // Scales a finished chart down to fit its card (never larger than its natural size).
