@@ -1,0 +1,518 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Interactive bubble chart: GDP per person against the share of electricity from low-carbon sources, by country, with a year slider.",
+  "title": {
+    "text": "Do richer countries have cleaner electricity?",
+    "subtitle": [
+      "Each bubble is a country, sized by population. Drag the slider to change the year.",
+      "Sources: Maddison Project (income), Ember and Energy Institute (power), via Our World in Data."
+    ],
+    "anchor": "start",
+    "font": "Fraunces",
+    "fontSize": 18,
+    "color": "#3A2A20",
+    "offset": 12,
+    "subtitleFont": "Karla",
+    "subtitleFontSize": 12,
+    "subtitleColor": "#6B5648"
+  },
+  "width": 540,
+  "height": 360,
+  "background": "#FBF7EF",
+  "data": {
+    "url": "data/energy/income_vs_clean_power.csv"
+  },
+  "params": [
+    {
+      "name": "year",
+      "value": 2022,
+      "bind": {
+        "input": "range",
+        "min": 2000,
+        "max": 2022,
+        "step": 1,
+        "name": "Year: "
+      }
+    },
+    {
+      "name": "focus",
+      "value": "(none)",
+      "bind": {
+        "input": "select",
+        "options": [
+          "(none)",
+          "Afghanistan",
+          "Albania",
+          "Algeria",
+          "Angola",
+          "Argentina",
+          "Armenia",
+          "Australia",
+          "Austria",
+          "Azerbaijan",
+          "Bahrain",
+          "Bangladesh",
+          "Barbados",
+          "Belarus",
+          "Belgium",
+          "Benin",
+          "Bolivia",
+          "Bosnia and Herzegovina",
+          "Botswana",
+          "Brazil",
+          "Bulgaria",
+          "Burkina Faso",
+          "Burundi",
+          "Cambodia",
+          "Cameroon",
+          "Canada",
+          "Cape Verde",
+          "Central African Republic",
+          "Chad",
+          "Chile",
+          "China",
+          "Colombia",
+          "Comoros",
+          "Congo",
+          "Costa Rica",
+          "Cote d'Ivoire",
+          "Croatia",
+          "Cuba",
+          "Cyprus",
+          "Czechia",
+          "Democratic Republic of Congo",
+          "Denmark",
+          "Djibouti",
+          "Dominica",
+          "Dominican Republic",
+          "Ecuador",
+          "Egypt",
+          "El Salvador",
+          "Equatorial Guinea",
+          "Estonia",
+          "Eswatini",
+          "Ethiopia",
+          "Finland",
+          "France",
+          "Gabon",
+          "Gambia",
+          "Georgia",
+          "Germany",
+          "Ghana",
+          "Greece",
+          "Guatemala",
+          "Guinea",
+          "Guinea-Bissau",
+          "Haiti",
+          "Honduras",
+          "Hong Kong",
+          "Hungary",
+          "Iceland",
+          "India",
+          "Indonesia",
+          "Iran",
+          "Iraq",
+          "Ireland",
+          "Israel",
+          "Italy",
+          "Jamaica",
+          "Japan",
+          "Jordan",
+          "Kazakhstan",
+          "Kenya",
+          "Kuwait",
+          "Kyrgyzstan",
+          "Laos",
+          "Latvia",
+          "Lebanon",
+          "Lesotho",
+          "Liberia",
+          "Libya",
+          "Lithuania",
+          "Luxembourg",
+          "Madagascar",
+          "Malawi",
+          "Malaysia",
+          "Mali",
+          "Malta",
+          "Mauritania",
+          "Mauritius",
+          "Mexico",
+          "Moldova",
+          "Mongolia",
+          "Montenegro",
+          "Morocco",
+          "Mozambique",
+          "Myanmar",
+          "Namibia",
+          "Nepal",
+          "Netherlands",
+          "New Zealand",
+          "Nicaragua",
+          "Niger",
+          "Nigeria",
+          "North Korea",
+          "North Macedonia",
+          "Norway",
+          "Oman",
+          "Pakistan",
+          "Palestine",
+          "Panama",
+          "Paraguay",
+          "Peru",
+          "Philippines",
+          "Poland",
+          "Portugal",
+          "Puerto Rico",
+          "Qatar",
+          "Romania",
+          "Russia",
+          "Rwanda",
+          "Saint Lucia",
+          "Sao Tome and Principe",
+          "Saudi Arabia",
+          "Senegal",
+          "Serbia",
+          "Seychelles",
+          "Sierra Leone",
+          "Singapore",
+          "Slovakia",
+          "Slovenia",
+          "South Africa",
+          "South Korea",
+          "Spain",
+          "Sri Lanka",
+          "Sweden",
+          "Switzerland",
+          "Syria",
+          "Taiwan",
+          "Tajikistan",
+          "Tanzania",
+          "Thailand",
+          "Togo",
+          "Trinidad and Tobago",
+          "Tunisia",
+          "Turkey",
+          "Turkmenistan",
+          "Uganda",
+          "Ukraine",
+          "United Arab Emirates",
+          "United Kingdom",
+          "United States",
+          "Uruguay",
+          "Uzbekistan",
+          "Venezuela",
+          "Vietnam",
+          "Yemen",
+          "Zambia",
+          "Zimbabwe"
+        ],
+        "name": "Highlight a country: "
+      }
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.year == year"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "circle",
+        "stroke": "#FBF7EF",
+        "strokeWidth": 0.8
+      },
+      "encoding": {
+        "x": {
+          "field": "gdp_per_person",
+          "type": "quantitative",
+          "title": "GDP per person (international-$, 2011 prices, log scale)",
+          "scale": {
+            "type": "log",
+            "domain": [
+              300,
+              200000
+            ],
+            "nice": false
+          },
+          "axis": {
+            "values": [
+              500,
+              1000,
+              2000,
+              5000,
+              10000,
+              20000,
+              50000,
+              100000
+            ],
+            "format": "$,.0f",
+            "labelAngle": 0
+          }
+        },
+        "y": {
+          "field": "low_carbon_share",
+          "type": "quantitative",
+          "title": "Electricity from renewables and nuclear",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "axis": {
+            "labelExpr": "datum.value + '%'",
+            "tickCount": 5
+          }
+        },
+        "size": {
+          "field": "population",
+          "type": "quantitative",
+          "legend": null,
+          "scale": {
+            "type": "sqrt",
+            "domain": [
+              0,
+              1500000000.0
+            ],
+            "range": [
+              14,
+              1500
+            ]
+          }
+        },
+        "color": {
+          "field": "continent",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Africa",
+              "Asia",
+              "Europe",
+              "North America",
+              "South America",
+              "Oceania"
+            ],
+            "range": [
+              "#D9822B",
+              "#B8283F",
+              "#4C7FA8",
+              "#1F6B4F",
+              "#7A4E9E",
+              "#3A2A20"
+            ]
+          },
+          "legend": {
+            "orient": "bottom",
+            "columns": 6,
+            "symbolType": "circle",
+            "symbolOpacity": 1,
+            "labelFontSize": 12
+          }
+        },
+        "opacity": {
+          "condition": {
+            "param": "pick",
+            "value": 0.8
+          },
+          "value": 0.12
+        },
+        "order": {
+          "field": "population",
+          "type": "quantitative",
+          "sort": "descending"
+        },
+        "tooltip": [
+          {
+            "field": "country",
+            "title": "Country"
+          },
+          {
+            "field": "year",
+            "title": "Year",
+            "format": "d"
+          },
+          {
+            "field": "gdp_per_person",
+            "title": "GDP per person ($)",
+            "format": ",.0f"
+          },
+          {
+            "field": "low_carbon_share",
+            "title": "Renewables + nuclear (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "population",
+            "title": "Population",
+            "format": ","
+          }
+        ]
+      },
+      "params": [
+        {
+          "name": "pick",
+          "select": {
+            "type": "point",
+            "fields": [
+              "continent"
+            ]
+          },
+          "bind": "legend"
+        }
+      ]
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.country == focus"
+        }
+      ],
+      "mark": {
+        "type": "circle",
+        "filled": false,
+        "stroke": "#3A2A20",
+        "strokeWidth": 2.5
+      },
+      "encoding": {
+        "x": {
+          "field": "gdp_per_person",
+          "type": "quantitative",
+          "title": "GDP per person (international-$, 2011 prices, log scale)",
+          "scale": {
+            "type": "log",
+            "domain": [
+              300,
+              200000
+            ],
+            "nice": false
+          },
+          "axis": {
+            "values": [
+              500,
+              1000,
+              2000,
+              5000,
+              10000,
+              20000,
+              50000,
+              100000
+            ],
+            "format": "$,.0f",
+            "labelAngle": 0
+          }
+        },
+        "y": {
+          "field": "low_carbon_share",
+          "type": "quantitative",
+          "title": "Electricity from renewables and nuclear",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "axis": {
+            "labelExpr": "datum.value + '%'",
+            "tickCount": 5
+          }
+        },
+        "size": {
+          "field": "population",
+          "type": "quantitative",
+          "legend": null,
+          "scale": {
+            "type": "sqrt",
+            "domain": [
+              0,
+              1500000000.0
+            ],
+            "range": [
+              14,
+              1500
+            ]
+          }
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.country == focus"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "dy": -16,
+        "fontSize": 13,
+        "fontWeight": "bold",
+        "color": "#3A2A20"
+      },
+      "encoding": {
+        "x": {
+          "field": "gdp_per_person",
+          "type": "quantitative",
+          "title": "GDP per person (international-$, 2011 prices, log scale)",
+          "scale": {
+            "type": "log",
+            "domain": [
+              300,
+              200000
+            ],
+            "nice": false
+          },
+          "axis": {
+            "values": [
+              500,
+              1000,
+              2000,
+              5000,
+              10000,
+              20000,
+              50000,
+              100000
+            ],
+            "format": "$,.0f",
+            "labelAngle": 0
+          }
+        },
+        "y": {
+          "field": "low_carbon_share",
+          "type": "quantitative",
+          "title": "Electricity from renewables and nuclear",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "axis": {
+            "labelExpr": "datum.value + '%'",
+            "tickCount": 5
+          }
+        },
+        "text": {
+          "field": "country"
+        }
+      }
+    }
+  ],
+  "config": {
+    "font": "Karla",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#6B5648",
+      "titleColor": "#3A2A20",
+      "gridColor": "#E6D9C3",
+      "domainColor": "#CDB99C",
+      "tickColor": "#CDB99C"
+    },
+    "legend": {
+      "labelColor": "#3A2A20"
+    }
+  }
+}
