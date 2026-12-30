@@ -1,0 +1,101 @@
+metric_month,industry,pickup_dropoff,locationid,borough,zone,trip_count
+2026-10-01,FHV - High Volume,Drop-off,1,EWR,Newark Airport,179587
+2026-10-01,FHV - High Volume,Drop-off,2,Queens,Jamaica Bay,64
+2026-10-01,FHV - High Volume,Pick-up,2,Queens,Jamaica Bay,51
+2026-10-01,FHV - High Volume,Drop-off,3,Bronx,Allerton/Pelham Gardens,51301
+2026-10-01,FHV - High Volume,Pick-up,3,Bronx,Allerton/Pelham Gardens,52659
+2026-10-01,FHV - High Volume,Drop-off,4,Manhattan,Alphabet City,53654
+2026-10-01,FHV - High Volume,Pick-up,4,Manhattan,Alphabet City,61602
+2026-10-01,FHV - High Volume,Drop-off,5,Staten Island,Arden Heights,6341
+2026-10-01,FHV - High Volume,Pick-up,5,Staten Island,Arden Heights,6887
+2026-10-01,FHV - High Volume,Drop-off,6,Staten Island,Arrochar/Fort Wadsworth,14941
+2026-10-01,FHV - High Volume,Pick-up,6,Staten Island,Arrochar/Fort Wadsworth,14133
+2026-10-01,FHV - High Volume,Drop-off,7,Queens,Astoria,209924
+2026-10-01,FHV - High Volume,Pick-up,7,Queens,Astoria,212480
+2026-10-01,FHV - High Volume,Drop-off,8,Queens,Astoria Park,1418
+2026-10-01,FHV - High Volume,Pick-up,8,Queens,Astoria Park,979
+2026-10-01,FHV - High Volume,Drop-off,9,Queens,Auburndale,22355
+2026-10-01,FHV - High Volume,Pick-up,9,Queens,Auburndale,22250
+2026-10-01,FHV - High Volume,Drop-off,10,Queens,Baisley Park,65504
+2026-10-01,FHV - High Volume,Pick-up,10,Queens,Baisley Park,75688
+2026-10-01,FHV - High Volume,Drop-off,11,Brooklyn,Bath Beach,26481
+2026-10-01,FHV - High Volume,Pick-up,11,Brooklyn,Bath Beach,27938
+2026-10-01,FHV - High Volume,Drop-off,12,Manhattan,Battery Park,3083
+2026-10-01,FHV - High Volume,Pick-up,12,Manhattan,Battery Park,2497
+2026-10-01,FHV - High Volume,Drop-off,13,Manhattan,Battery Park City,79457
+2026-10-01,FHV - High Volume,Pick-up,13,Manhattan,Battery Park City,93300
+2026-10-01,FHV - High Volume,Drop-off,14,Brooklyn,Bay Ridge,132042
+2026-10-01,FHV - High Volume,Pick-up,14,Brooklyn,Bay Ridge,127851
+2026-10-01,FHV - High Volume,Drop-off,15,Queens,Bay Terrace/Fort Totten,16852
+2026-10-01,FHV - High Volume,Pick-up,15,Queens,Bay Terrace/Fort Totten,17071
+2026-10-01,FHV - High Volume,Drop-off,16,Queens,Bayside,48811
+2026-10-01,FHV - High Volume,Pick-up,16,Queens,Bayside,49524
+2026-10-01,FHV - High Volume,Drop-off,17,Brooklyn,Bedford,181538
+2026-10-01,FHV - High Volume,Pick-up,17,Brooklyn,Bedford,179610
+2026-10-01,FHV - High Volume,Drop-off,18,Bronx,Bedford Park,99064
+2026-10-01,FHV - High Volume,Pick-up,18,Bronx,Bedford Park,106005
+2026-10-01,FHV - High Volume,Drop-off,19,Queens,Bellerose,18584
+2026-10-01,FHV - High Volume,Pick-up,19,Queens,Bellerose,23194
+2026-10-01,FHV - High Volume,Drop-off,20,Bronx,Belmont,65778
+2026-10-01,FHV - High Volume,Pick-up,20,Bronx,Belmont,70280
+2026-10-01,FHV - High Volume,Drop-off,21,Brooklyn,Bensonhurst East,62813
+2026-10-01,FHV - High Volume,Pick-up,21,Brooklyn,Bensonhurst East,64393
+2026-10-01,FHV - High Volume,Drop-off,22,Brooklyn,Bensonhurst West,81546
+2026-10-01,FHV - High Volume,Pick-up,22,Brooklyn,Bensonhurst West,83375
+2026-10-01,FHV - High Volume,Drop-off,23,Staten Island,Bloomfield/Emerson Hill,43261
+2026-10-01,FHV - High Volume,Pick-up,23,Staten Island,Bloomfield/Emerson Hill,38439
+2026-10-01,FHV - High Volume,Drop-off,24,Manhattan,Bloomingdale,28382
+2026-10-01,FHV - High Volume,Pick-up,24,Manhattan,Bloomingdale,31367
+2026-10-01,FHV - High Volume,Drop-off,25,Brooklyn,Boerum Hill,115747
+2026-10-01,FHV - High Volume,Pick-up,25,Brooklyn,Boerum Hill,133744
+2026-10-01,FHV - High Volume,Drop-off,26,Brooklyn,Borough Park,118602
+2026-10-01,FHV - High Volume,Pick-up,26,Brooklyn,Borough Park,114416
+2026-10-01,FHV - High Volume,Drop-off,27,Queens,Breezy Point/Fort Tilden/Riis Beach,1563
+2026-10-01,FHV - High Volume,Pick-up,27,Queens,Breezy Point/Fort Tilden/Riis Beach,1016
+2026-10-01,FHV - High Volume,Drop-off,28,Queens,Briarwood/Jamaica Hills,55871
+2026-10-01,FHV - High Volume,Pick-up,28,Queens,Briarwood/Jamaica Hills,57926
+2026-10-01,FHV - High Volume,Drop-off,29,Brooklyn,Brighton Beach,52517
+2026-10-01,FHV - High Volume,Pick-up,29,Brooklyn,Brighton Beach,50257
+2026-10-01,FHV - High Volume,Drop-off,30,Queens,Broad Channel,1266
+2026-10-01,FHV - High Volume,Pick-up,30,Queens,Broad Channel,1256
+2026-10-01,FHV - High Volume,Drop-off,31,Bronx,Bronx Park,10356
+2026-10-01,FHV - High Volume,Pick-up,31,Bronx,Bronx Park,9615
+2026-10-01,FHV - High Volume,Drop-off,32,Bronx,Bronxdale,49596
+2026-10-01,FHV - High Volume,Pick-up,32,Bronx,Bronxdale,55050
+2026-10-01,FHV - High Volume,Drop-off,33,Brooklyn,Brooklyn Heights,104282
+2026-10-01,FHV - High Volume,Pick-up,33,Brooklyn,Brooklyn Heights,108771
+2026-10-01,FHV - High Volume,Drop-off,34,Brooklyn,Brooklyn Navy Yard,33307
+2026-10-01,FHV - High Volume,Pick-up,34,Brooklyn,Brooklyn Navy Yard,29242
+2026-10-01,FHV - High Volume,Drop-off,35,Brooklyn,Brownsville,124710
+2026-10-01,FHV - High Volume,Pick-up,35,Brooklyn,Brownsville,131113
+2026-10-01,FHV - High Volume,Drop-off,36,Brooklyn,Bushwick North,180984
+2026-10-01,FHV - High Volume,Pick-up,36,Brooklyn,Bushwick North,184658
+2026-10-01,FHV - High Volume,Drop-off,37,Brooklyn,Bushwick South,255806
+2026-10-01,FHV - High Volume,Pick-up,37,Brooklyn,Bushwick South,255253
+2026-10-01,FHV - High Volume,Drop-off,38,Queens,Cambria Heights,22042
+2026-10-01,FHV - High Volume,Pick-up,38,Queens,Cambria Heights,28617
+2026-10-01,FHV - High Volume,Drop-off,39,Brooklyn,Canarsie,156965
+2026-10-01,FHV - High Volume,Pick-up,39,Brooklyn,Canarsie,163081
+2026-10-01,FHV - High Volume,Drop-off,40,Brooklyn,Carroll Gardens,60015
+2026-10-01,FHV - High Volume,Pick-up,40,Brooklyn,Carroll Gardens,60757
+2026-10-01,FHV - High Volume,Drop-off,41,Manhattan,Central Harlem,124935
+2026-10-01,FHV - High Volume,Pick-up,41,Manhattan,Central Harlem,140013
+2026-10-01,FHV - High Volume,Drop-off,42,Manhattan,Central Harlem North,170305
+2026-10-01,FHV - High Volume,Pick-up,42,Manhattan,Central Harlem North,187776
+2026-10-01,FHV - High Volume,Drop-off,43,Manhattan,Central Park,46224
+2026-10-01,FHV - High Volume,Pick-up,43,Manhattan,Central Park,35121
+2026-10-01,FHV - High Volume,Drop-off,44,Staten Island,Charleston/Tottenville,11113
+2026-10-01,FHV - High Volume,Pick-up,44,Staten Island,Charleston/Tottenville,11291
+2026-10-01,FHV - High Volume,Drop-off,45,Manhattan,Chinatown,48693
+2026-10-01,FHV - High Volume,Pick-up,45,Manhattan,Chinatown,57977
+2026-10-01,FHV - High Volume,Drop-off,46,Bronx,City Island,5271
+2026-10-01,FHV - High Volume,Pick-up,46,Bronx,City Island,4654
+2026-10-01,FHV - High Volume,Drop-off,47,Bronx,Claremont/Bathgate,72016
+2026-10-01,FHV - High Volume,Pick-up,47,Bronx,Claremont/Bathgate,75796
+2026-10-01,FHV - High Volume,Drop-off,48,Manhattan,Clinton East,152442
+2026-10-01,FHV - High Volume,Pick-up,48,Manhattan,Clinton East,198487
+2026-10-01,FHV - High Volume,Drop-off,49,Brooklyn,Clinton Hill,136714
+2026-10-01,FHV - High Volume,Pick-up,49,Brooklyn,Clinton Hill,136757
+2026-10-01,FHV - High Volume,Drop-off,50,Manhattan,Clinton West,91726
+2026-10-01,FHV - High Volume,Pick-up,50,Manhattan,Clinton West,112107
+2026-10-01,FHV - High Volume,Drop-off,51,Bronx,Co-Op City,82813

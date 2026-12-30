@@ -67,6 +67,7 @@
           <li><a href="#cc7"><div class="menu-line"><span class="dish">Maps</span><span class="leader"></span><span class="tag">Charts 17 and 18</span></div></a></li>
           <li><a href="#cc8"><div class="menu-line"><span class="dish">Big data: menu prices</span><span class="leader"></span><span class="tag">Charts 19 and 20</span></div></a></li>
           <li><a href="#cc9"><div class="menu-line"><span class="dish">Interactive charts</span><span class="leader"></span><span class="tag">Charts 21 and 22</span></div></a></li>
+          <li><a href="#cc10"><div class="menu-line"><span class="dish">Advanced analytics and machine learning</span><span class="leader"></span><span class="tag">Charts 23 and 24</span></div></a></li>
         </ul>
       </div>
     </section>
@@ -392,6 +393,41 @@
         <figure class="chart-card" id="Location22"></figure>
       </div>
     </section>
+  <!-- ===================== CC10 ===================== -->
+    <section class="panel" data-tone="emerald" id="cc10" aria-labelledby="chart23-title">
+      <div class="panel-grid">
+        <div class="panel-text">
+          <p class="panel-kicker">Coding Challenge 10: Advanced analytics and machine learning</p>
+          <h2 id="chart23-title">Chart 23: When are crashes most likely to injure someone?</h2>
+          <p class="panel-lead">
+            Each square is one hour of one weekday. Darker squares mean a higher share of crashes in which someone was hurt.
+          </p>
+          <!-- TODO: add one sentence on the pattern you see in the heat map, in your own words -->
+          <p class="takeaway">
+            Based on every police-reported crash in New York City in 2024 and 2025.
+          </p>
+        </div>
+        <figure class="chart-card" id="Location23"></figure>
+      </div>
+    </section>
+
+    <section class="panel" data-tone="espresso" aria-labelledby="chart24-title">
+      <div class="panel-grid">
+        <div class="panel-text">
+          <p class="panel-kicker">Coding Challenge 10: Advanced analytics and machine learning</p>
+          <h2 id="chart24-title">Chart 24: What makes a crash more likely to injure someone?</h2>
+          <!-- Task limits: the hypothesis and the comment must each be 25 words or fewer. Edit both in your own words. -->
+          <p class="takeaway">
+            <strong>Hypothesis:</strong> Crashes at night and those involving two-wheeled vehicles are more likely to injure someone than daytime crashes between cars.
+          </p>
+          <p class="takeaway">
+            <strong>What I found:</strong> Crashes that involve a type of bike or scooter are more likely to injure someone. Time of day is less of a factor in whether someone gets injured in a crash or not.
+          </p>
+          <p class="source-note"><a href="https://colab.research.google.com/drive/1RAOMwSd-eiFEttwpqQXQ8HYXx4jYWYmR?usp=sharing">Open the Google Colab notebook</a></p>
+        </div>
+        <figure class="chart-card" id="Location24"></figure>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -419,7 +455,9 @@
       { id: "Location19", spec: "coffee_prices_time.json" },
       { id: "Location20", spec: "coffee_prices_regions.json" },
       { id: "Location21", spec: "electricity_mix.json" },
-      { id: "Location22", spec: "income_vs_clean_power.json" }
+      { id: "Location22", spec: "income_vs_clean_power.json" },
+      { id: "Location23", spec: "crash_heatmap.json" },
+      { id: "Location24", spec: "crash_model_effects.json" }
     ];
 
     // Scales a finished chart down to fit its card (never larger than its natural size).

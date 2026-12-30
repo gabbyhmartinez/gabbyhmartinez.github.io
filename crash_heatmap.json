@@ -1,0 +1,152 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Heat map of the share of NYC police-reported crashes that injured someone, by hour of day and weekday, 2024 and 2025.",
+  "title": {
+    "text": "When are NYC crashes most likely to injure someone?",
+    "subtitle": [
+      "Share of police-reported crashes with at least one person hurt, 2024 and 2025.",
+      "Darker squares mean a higher share. Hover for the numbers. Source: NYC Open Data."
+    ],
+    "anchor": "start",
+    "font": "Fraunces",
+    "fontSize": 18,
+    "color": "#3A2A20",
+    "offset": 12,
+    "subtitleFont": "Karla",
+    "subtitleFontSize": 12,
+    "subtitleColor": "#6B5648"
+  },
+  "width": 540,
+  "height": {
+    "step": 30
+  },
+  "background": "#FBF7EF",
+  "data": {
+    "url": "data/crashes/crash_heatmap.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "hour": "number",
+        "injury_share": "number",
+        "n_crashes": "number",
+        "n_injury": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "calculate": "toNumber(datum.hour)",
+      "as": "hourNum"
+    },
+    {
+      "calculate": "datum.hourNum == 0 ? '12am' : datum.hourNum < 12 ? datum.hourNum + 'am' : datum.hourNum == 12 ? 'noon' : (datum.hourNum - 12) + 'pm'",
+      "as": "hourLabel"
+    }
+  ],
+  "mark": {
+    "type": "rect",
+    "stroke": "#FBF7EF",
+    "strokeWidth": 1.5
+  },
+  "encoding": {
+    "x": {
+      "field": "hourNum",
+      "type": "ordinal",
+      "title": "Time of day (hour starting)",
+      "axis": {
+        "values": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          21
+        ],
+        "labelAngle": 0,
+        "labelExpr": "datum.value == 0 ? '12am' : datum.value < 12 ? datum.value + 'am' : datum.value == 12 ? 'noon' : (datum.value - 12) + 'pm'",
+        "ticks": true,
+        "tickSize": 5,
+        "domain": true,
+        "domainColor": "#CDB99C",
+        "tickColor": "#CDB99C",
+        "titlePadding": 8
+      },
+      "sort": "ascending"
+    },
+    "y": {
+      "field": "day",
+      "type": "ordinal",
+      "sort": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "title": null,
+      "axis": {
+        "ticks": false,
+        "domain": false
+      }
+    },
+    "color": {
+      "field": "injury_share",
+      "type": "quantitative",
+      "title": "Crashes with an injury (%)",
+      "scale": {
+        "scheme": "reds"
+      },
+      "legend": {
+        "orient": "bottom",
+        "gradientLength": 220,
+        "format": ".0f"
+      }
+    },
+    "tooltip": [
+      {
+        "field": "day",
+        "title": "Day"
+      },
+      {
+        "field": "hourLabel",
+        "title": "Hour starting"
+      },
+      {
+        "field": "injury_share",
+        "title": "Crashes with an injury (%)",
+        "format": ".1f"
+      },
+      {
+        "field": "n_crashes",
+        "title": "Crashes",
+        "format": ","
+      },
+      {
+        "field": "n_injury",
+        "title": "Crashes with an injury",
+        "format": ","
+      }
+    ]
+  },
+  "config": {
+    "font": "Karla",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#6B5648",
+      "titleColor": "#3A2A20",
+      "gridColor": "#E6D9C3",
+      "domainColor": "#CDB99C",
+      "tickColor": "#CDB99C"
+    },
+    "legend": {
+      "labelColor": "#3A2A20",
+      "titleColor": "#3A2A20"
+    }
+  }
+}

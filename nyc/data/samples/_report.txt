@@ -1,0 +1,305 @@
+=== census_acs5_2024 (tracts, NYC counties) ===
+tracts returned: 2327  (NYC has roughly 2,300)
+tracts with missing median income: 128
+first rows:
+                                     NAME  B25044_001E  B25044_003E  B25044_010E  B08301_001E  B08301_003E  B19013_001E  B03002_001E  B03002_003E  B03002_004E  B03002_006E  B03002_012E state county   tract
+0  Census Tract 1; Bronx County; New York          0.0          0.0          0.0          0.0          0.0          NaN       2950.0        924.0       1281.0         13.0        630.0    36    005  000100
+1  Census Tract 2; Bronx County; New York       1416.0        137.0        241.0       2433.0       1084.0     123729.0       5061.0         70.0       1491.0        362.0       3066.0    36    005  000200
+2  Census Tract 4; Bronx County; New York       2218.0         63.0        384.0       3044.0       1517.0     105924.0       6649.0        111.0       2056.0        123.0       4265.0    36    005  000400
+official labels (confirm these match what we expect):
+  B25044_001E  expected: total occupied housing units     official: Estimate!!Total:
+  B25044_003E  expected: owner-occupied, no vehicle       official: Estimate!!Total:!!Owner occupied:!!No vehicle available
+  B25044_010E  expected: renter-occupied, no vehicle      official: Estimate!!Total:!!Renter occupied:!!No vehicle available
+  B08301_001E  expected: total workers (commute mode)     official: Estimate!!Total:
+  B08301_003E  expected: drove alone                      official: Estimate!!Total:!!Car, truck, or van:!!Drove alone
+  B19013_001E  expected: median household income          official: Estimate!!Median household income in the past 12 months (in 2024 inflation-adjusted dollars)
+  B03002_001E  expected: total population                 official: Estimate!!Total:
+  B03002_003E  expected: non-Hispanic white alone         official: Estimate!!Total:!!Not Hispanic or Latino:!!White alone
+  B03002_004E  expected: non-Hispanic Black alone         official: Estimate!!Total:!!Not Hispanic or Latino:!!Black or African American alone
+  B03002_006E  expected: non-Hispanic Asian alone         official: Estimate!!Total:!!Not Hispanic or Latino:!!Asian alone
+  B03002_012E  expected: Hispanic or Latino               official: Estimate!!Total:!!Hispanic or Latino:
+
+=== collisions  (data.cityofnewyork.us, h9gi-nx95) ===
+sample rows: 100   columns: 29
+columns (example value):
+  - crash_date: 2026-12-19T00:00:00.000
+  - crash_time: 14:20
+  - borough: BROOKLYN
+  - latitude: 40.61106
+  - longitude: -73.89714
+  - location: {'latitude': '40.61106', 'longitude': '-73.89714', 'human...
+  - on_street_name: BELT PARKWAY
+  - number_of_persons_injured: 0
+  - number_of_persons_killed: 0
+  - number_of_pedestrians_injured: 0
+  - number_of_pedestrians_killed: 0
+  - number_of_cyclist_injured: 0
+  - number_of_cyclist_killed: 0
+  - number_of_motorist_injured: 0
+  - number_of_motorist_killed: 0
+  - contributing_factor_vehicle_1: Does Not Apply
+  - contributing_factor_vehicle_2: Following Too Closely
+  - collision_id: 97108ced380b8b4a448c7164fae0b515
+  - vehicle_type_code1: 4 dr sedan
+  - vehicle_type_code2: 4 dr sedan
+  - zip_code: nan
+  - cross_street_name: nan
+  - contributing_factor_vehicle_3: nan
+  - vehicle_type_code_3: nan
+  - off_street_name: nan
+  - contributing_factor_vehicle_4: nan
+  - vehicle_type_code_4: nan
+  - contributing_factor_vehicle_5: nan
+  - vehicle_type_code_5: nan
+total rows: 2314498
+range of crash_date: {'min_crash_date': '2012-07-01T00:00:00.000', 'max_crash_date': '2026-12-19T00:00:00.000'}
+range of crash_time: {'min_crash_time': '00:00', 'max_crash_time': '23:59'}
+flagged columns:
+         borough: ['borough']
+             zip: ['zip_code']
+            date: ['crash_date']
+    contributing: ['contributing_factor_vehicle_1', 'contributing_factor_vehicle_2', 'contributing_factor_vehicle_3', 'contributing_factor_vehicle_4', 'contributing_factor_vehicle_5']
+    vehicle_type: ['vehicle_type_code1', 'vehicle_type_code2', 'vehicle_type_code_3', 'vehicle_type_code_4', 'vehicle_type_code_5']
+         injured: ['number_of_persons_injured', 'number_of_pedestrians_injured', 'number_of_cyclist_injured', 'number_of_motorist_injured']
+          killed: ['number_of_persons_killed', 'number_of_pedestrians_killed', 'number_of_cyclist_killed', 'number_of_motorist_killed']
+
+=== tlc_industry_indicators  (data.cityofnewyork.us, v6kb-cqej) ===
+sample rows: 100   columns: 13
+columns (example value):
+  - month_year: 2026-10-01
+  - license_class: Green
+  - trips_per_day: 1598
+  - farebox_per_day: 39608
+  - unique_drivers: 538
+  - unique_vehicles: 516
+  - vehicles_per_day: 318
+  - avg_days_vehicles_on_road: 19.0
+  - avg_hours_per_day_per_vehicle: 4.0
+  - avg_days_drivers_on_road: 19.0
+  - avg_hours_per_day_per_driver: 3.9
+  - avg_minutes_per_trip: 17.3
+  - trips_per_day_shared: nan
+total rows: 560
+range of month_year: {'min_month_year': '2019-01-01', 'max_month_year': '2026-10-01'}
+flagged columns:
+            date: NONE FOUND
+           trips: ['trips_per_day', 'trips_per_day_shared']
+          yellow: NONE FOUND
+           green: NONE FOUND
+             fhv: NONE FOUND
+
+=== tlc_pickups_by_zone  (data.cityofnewyork.us, c5iv-bn4s) ===
+sample rows: 100   columns: 7
+columns (example value):
+  - metric_month: 2026-10-01
+  - industry: FHV - High Volume
+  - pickup_dropoff: Drop-off
+  - locationid: 1
+  - borough: EWR
+  - zone: Newark Airport
+  - trip_count: 179587
+total rows: 143296
+range of metric_month: {'min_metric_month': '2019-01-01', 'max_metric_month': '2026-10-01'}
+flagged columns:
+           month: ['metric_month']
+            zone: ['zone']
+         borough: ['borough']
+        industry: ['industry']
+         pickups: NONE FOUND
+        dropoffs: NONE FOUND
+
+=== parking_violations_open  (data.cityofnewyork.us, nc67-uf89) ===
+sample rows: 100   columns: 19
+columns (example value):
+  - plate: EVM5505
+  - state: NY
+  - license_type: PAS
+  - summons_number: 8835858768
+  - issue_date: 07/02/2020
+  - violation_time: 09:10A
+  - violation: NO PARKING-STREET CLEANING
+  - fine_amount: 65
+  - penalty_amount: 0
+  - interest_amount: 0
+  - reduction_amount: 0
+  - payment_amount: 65
+  - amount_due: 0
+  - precinct: 077
+  - county: K
+  - issuing_agency: TRAFFIC
+  - summons_image: {'url': 'http://nycserv.nyc.gov/NYCServWeb/ShowImage?sear...
+  - violation_status: nan
+  - judgment_entry_date: nan
+total rows: could not fetch (HTTPSConnectionPool(host='data.cityofnewyork.us', port=443): Read timed out. (read timeout=120))
+range of issue_date: {'min_issue_date': '01/01/2000', 'max_issue_date': '99/02/2015'}
+range of violation_time: {'min_violation_time': '00:00', 'max_violation_time': 'Z0:3P'}
+range of judgment_entry_date: {'min_judgment_entry_date': '01/01/2026', 'max_judgment_entry_date': '2096-06-21T00:00:00.000'}
+flagged columns:
+          county: ['county']
+        precinct: ['precinct']
+         borough: NONE FOUND
+           issue: ['issue_date']
+            fine: ['fine_amount']
+          amount: ['fine_amount', 'penalty_amount', 'interest_amount', 'reduction_amount', 'payment_amount', 'amount_due']
+       violation: ['violation_time', 'violation', 'violation_status']
+
+=== parking_violations_fy2026  (data.cityofnewyork.us, 9mwx-gamw) ===
+sample rows: 100   columns: 29
+columns (example value):
+  - summons_number: 4966660087
+  - plate_id: KET9602
+  - registration_state: NY
+  - plate_type: PAS
+  - issue_date: 2025-09-29T00:00:00.000
+  - violation_code: 36
+  - vehicle_body_type: PICK
+  - vehicle_make: RAM
+  - issuing_agency: V
+  - street_code1: 0
+  - street_code2: 0
+  - street_code3: 0
+  - vehicle_expiration_date: 0
+  - violation_precinct: 0
+  - issuer_precinct: 0
+  - issuer_code: 0
+  - violation_time: 0225P
+  - violation_county: ST
+  - street_name: SB WILDER AVE @ AMBE
+  - intersecting_street: R ST
+  - date_first_observed: 0
+  - law_section: 1180
+  - sub_division: B
+  - violation_legal_code: T
+  - vehicle_color: GY
+  - vehicle_year: 2017
+  - feet_from_curb: 0
+  - violation_description: PHTO SCHOOL ZN SPEED VIOLATION
+  - fiscal_year: 2026
+total rows: 15691604
+range of issue_date: {'min_issue_date': '1971-09-06T00:00:00.000', 'max_issue_date': '2068-04-18T00:00:00.000'}
+range of vehicle_expiration_date: {'min_vehicle_expiration_date': '0', 'max_vehicle_expiration_date': '99999999'}
+range of violation_time: {'min_violation_time': '0000', 'max_violation_time': 'Z03P'}
+flagged columns:
+          county: ['violation_county']
+        precinct: ['violation_precinct', 'issuer_precinct']
+         borough: NONE FOUND
+           issue: ['issue_date', 'issuer_precinct', 'issuer_code']
+       violation: ['violation_code', 'violation_precinct', 'violation_time', 'violation_county', 'violation_legal_code', 'violation_description']
+           plate: ['plate_id', 'plate_type']
+           state: ['registration_state']
+
+=== vzv_sip_corridors  (data.cityofnewyork.us, if4c-w48d) ===
+sample rows: 100   columns: 5
+columns (example value):
+  - the_geom: {'type': 'MultiLineString', 'coordinates': [[[-73.8387427...
+  - pjct_name: Baychester Ave (Boston Rd to E 233 St)
+  - sip_year: 2016
+  - end_date: 2016-10-27T00:00:00
+  - shape_leng: 2769.06422937
+total rows: 1029
+range of sip_year: {'min_sip_year': '2009', 'max_sip_year': '2026'}
+range of end_date: {'min_end_date': '2009-04-28T00:00:00', 'max_end_date': '2026-10-30T00:00:00'}
+flagged columns:
+            date: ['end_date']
+            year: ['sip_year']
+         project: NONE FOUND
+            type: NONE FOUND
+         borough: NONE FOUND
+            geom: ['the_geom']
+        corridor: NONE FOUND
+
+=== vzv_sip_intersections  (data.cityofnewyork.us, shr7-eqdc) ===
+sample rows: 100   columns: 8
+columns (example value):
+  - the_geom: {'type': 'MultiPoint', 'coordinates': [[-73.8963957300004...
+  - pjct_name: E 169th St and Rev James A Polite/Lyman Pl
+  - sip_year: 2024
+  - end_date: 2024-10-28T00:00:00.000
+  - long: -73.8963957300004
+  - lat: 40.8287628791028
+  - x: 1012921.98595105
+  - y: 241234.867645472
+total rows: 443
+range of sip_year: {'min_sip_year': '2009', 'max_sip_year': '2026'}
+range of end_date: {'min_end_date': '2009-06-03T00:00:00.000', 'max_end_date': '2026-10-26T00:00:00.000'}
+flagged columns:
+            date: ['end_date']
+            year: ['sip_year']
+         project: NONE FOUND
+            type: NONE FOUND
+         borough: NONE FOUND
+            geom: ['the_geom']
+
+=== crz_vehicle_entries  (data.ny.gov, t6yz-b64h) ===
+sample rows: 100   columns: 14
+columns (example value):
+  - toll_date: 2026-12-12T00:00:00.000
+  - toll_hour: 2026-12-12T23:00:00.000
+  - toll_10_minute_block: 2026-12-12T23:50:00.000
+  - minute_of_hour: 50
+  - hour_of_day: 23
+  - day_of_week_int: 7
+  - day_of_week: Saturday
+  - toll_week: 2026-12-06T00:00:00.000
+  - time_period: Overnight
+  - vehicle_class: 1 - Cars, Pickups and Vans
+  - detection_group: Brooklyn Bridge
+  - detection_region: Brooklyn
+  - crz_entries: 125
+  - excluded_roadway_entries: 6
+total rows: 7330176
+range of toll_date: {'min_toll_date': '2025-01-05T00:00:00.000', 'max_toll_date': '2026-12-12T00:00:00.000'}
+range of time_period: {'min_time_period': 'Overnight', 'max_time_period': 'Peak'}
+flagged columns:
+            date: ['toll_date']
+            time: ['time_period']
+         vehicle: ['vehicle_class']
+        crossing: NONE FOUND
+         entries: ['crz_entries', 'excluded_roadway_entries']
+
+=== dmv_registrations  (data.ny.gov, w4pv-hbkt) ===
+sample rows: 100   columns: 19
+columns (example value):
+  - record_type: BOAT
+  - vin: 999999999999
+  - registration_class: BOT
+  - city: HILTON
+  - state: NY
+  - zip: 14468
+  - county: MONROE
+  - model_year: 1975
+  - make: STARC
+  - body_type: BOAT
+  - fuel_type: GAS
+  - reg_valid_date: 2025-07-28T00:00:00.000
+  - reg_expiration_date: 2028-07-31T00:00:00.000
+  - scofflaw_indicator: N
+  - suspension_indicator: N
+  - revocation_indicator: N
+  - unladen_weight: nan
+  - color: nan
+  - maximum_gross_weight: nan
+total rows: 12543659
+range of model_year: {'min_model_year': '1900', 'max_model_year': '2028'}
+range of reg_valid_date: {'min_reg_valid_date': '1972-12-01T00:00:00.000', 'max_reg_valid_date': '2027-02-01T00:00:00.000'}
+range of reg_expiration_date: {'min_reg_expiration_date': '2026-12-01T00:00:00.000', 'max_reg_expiration_date': '2032-12-31T00:00:00.000'}
+flagged columns:
+             zip: ['zip']
+          county: ['county']
+            city: ['city']
+           class: ['registration_class']
+            make: ['make']
+           model: ['model_year']
+            year: ['model_year']
+
+=== SUMMARY ===
+  census_acs5_2024             OK
+  collisions                   OK
+  tlc_industry_indicators      OK
+  tlc_pickups_by_zone          OK
+  parking_violations_open      OK
+  parking_violations_fy2026    OK
+  vzv_sip_corridors            OK
+  vzv_sip_intersections        OK
+  crz_vehicle_entries          OK
+  dmv_registrations            OK

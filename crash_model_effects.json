@@ -1,0 +1,215 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Odds ratios from a logistic regression predicting whether an NYC crash injures or kills someone: the largest effects plus the two in the hypothesis.",
+  "title": {
+    "text": "What makes a crash more likely to injure someone?",
+    "subtitle": [
+      "Odds ratios from a logistic regression: the ten biggest effects, plus the two in the hypothesis.",
+      "Right of the line: more likely to injure someone. Left: less likely."
+    ],
+    "anchor": "start",
+    "font": "Fraunces",
+    "fontSize": 18,
+    "color": "#3A2A20",
+    "offset": 12,
+    "subtitleFont": "Karla",
+    "subtitleFontSize": 12,
+    "subtitleColor": "#6B5648"
+  },
+  "width": 380,
+  "height": {
+    "step": 26
+  },
+  "background": "#FBF7EF",
+  "data": {
+    "url": "data/crashes/crash_model_effects.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "odds_ratio": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "calculate": "abs(log(datum.odds_ratio))",
+      "as": "distance"
+    },
+    {
+      "window": [
+        {
+          "op": "rank",
+          "as": "rankDistance"
+        }
+      ],
+      "sort": [
+        {
+          "field": "distance",
+          "order": "descending"
+        }
+      ]
+    },
+    {
+      "filter": "datum.rankDistance <= 10 || indexof([\"Night (10pm-5am)\", \"Bike, e-bike, scooter or motorcycle involved\"], datum.term) >= 0"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#B8283F",
+        "height": {
+          "band": 0.65
+        }
+      },
+      "encoding": {
+        "y": {
+          "field": "term",
+          "type": "nominal",
+          "title": null,
+          "axis": {
+            "labelLimit": 260,
+            "ticks": false,
+            "domain": false
+          },
+          "sort": {
+            "field": "odds_ratio",
+            "op": "max",
+            "order": "descending"
+          }
+        },
+        "x": {
+          "field": "odds_ratio",
+          "type": "quantitative",
+          "title": [
+            "Odds ratio: how many times higher (or lower)",
+            "the odds of an injury are. 1 = no difference."
+          ],
+          "scale": {
+            "type": "log",
+            "zero": false
+          },
+          "axis": {
+            "format": "~g",
+            "values": [
+              0.25,
+              0.5,
+              1,
+              2,
+              4,
+              8
+            ],
+            "grid": false
+          }
+        },
+        "x2": {
+          "datum": 1
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#3A2A20",
+        "strokeWidth": 1.2
+      },
+      "encoding": {
+        "x": {
+          "datum": 1
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.odds_ratio >= 1"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 5,
+        "fontSize": 12,
+        "color": "#3A2A20"
+      },
+      "encoding": {
+        "y": {
+          "field": "term",
+          "type": "nominal",
+          "title": null,
+          "axis": {
+            "labelLimit": 260,
+            "ticks": false,
+            "domain": false
+          },
+          "sort": {
+            "field": "odds_ratio",
+            "op": "max",
+            "order": "descending"
+          }
+        },
+        "x": {
+          "field": "odds_ratio",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "odds_ratio",
+          "type": "quantitative",
+          "format": ".2f"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.odds_ratio < 1"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "dx": -5,
+        "fontSize": 12,
+        "color": "#3A2A20"
+      },
+      "encoding": {
+        "y": {
+          "field": "term",
+          "type": "nominal",
+          "title": null,
+          "axis": {
+            "labelLimit": 260,
+            "ticks": false,
+            "domain": false
+          },
+          "sort": {
+            "field": "odds_ratio",
+            "op": "max",
+            "order": "descending"
+          }
+        },
+        "x": {
+          "field": "odds_ratio",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "odds_ratio",
+          "type": "quantitative",
+          "format": ".2f"
+        }
+      }
+    }
+  ],
+  "config": {
+    "font": "Karla",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#6B5648",
+      "titleColor": "#3A2A20",
+      "domainColor": "#CDB99C",
+      "tickColor": "#CDB99C"
+    }
+  }
+}

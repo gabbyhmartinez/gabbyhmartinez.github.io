@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exploring Car Ridership in NYC | Gabriella Martinez</title>
+<!-- WIREFRAME. Grey italic text is a layout note, not content. Dashed boxes are chart placeholders.
+     Before submitting: delete the .ph notes, the word counter (bottom of file), and the small wireframe <style> block.
+     The header and footer below are a guess at your site's markup: copy the real ones from index.html so every page matches. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  /* Page-specific additions that styles.css doesn't cover. Anything you keep can move into styles.css later. */
+  .ph { color: var(--espresso-soft); font-style: italic; }
+  .budget { margin: 0 0 .35rem; color: var(--emerald); font-weight: 700; font-size: .9rem; }
+  .jump { margin: 1.5rem 0 0; padding-bottom: 1.5rem; border-bottom: 1px solid var(--line); }
+  .jump .contact-row a { font-weight: 700; }
+
+
+  .viz { margin: 2.5rem 0; }
+  .viz h3 { margin-bottom: .75rem; }
+  .chart-slot {
+    min-height: 20rem; display: flex; flex-direction: column; justify-content: center; gap: .3rem;
+    padding: 1rem; border: 2px dashed var(--espresso-soft); color: var(--espresso-soft);
+  }
+  .chart-slot.tall { min-height: 26rem; }
+  .chart-slot strong { color: var(--espresso); }
+  .chart-card + .alt-text, .chart-card + .source-note { margin-top: .6rem; }
+  .source-note { font-size: .95rem; color: var(--emerald); font-weight: 700; margin: .6rem 0 0; }
+  .alt-text { font-size: .95rem; color: var(--espresso-soft); margin: .6rem 0 0; }
+
+  table.gaps { width: 100%; border-collapse: collapse; background: #FBF7EF; margin: 1rem 0; }
+  .gaps caption { text-align: left; color: var(--espresso-soft); font-size: .95rem; padding-bottom: .5rem; }
+  .gaps th, .gaps td { border: 1px solid var(--line); padding: .6rem .8rem; text-align: left; vertical-align: top; }
+  .gaps th { background: var(--cream-deep); border-bottom: 2px solid var(--espresso); }
+
+  .methods h3 { margin-top: 1.5rem; }
+  .methods details { margin: .75rem 0; }
+  .methods summary { cursor: pointer; font-family: var(--serif); font-weight: 600; color: var(--emerald); }
+  .methods summary:hover { color: var(--strawberry); }
+
+  #counter { position: fixed; right: .75rem; bottom: .75rem; z-index: 20; padding: .5rem .8rem; font-size: .9rem;
+             background: var(--espresso); color: var(--cream); }
+  #counter.over { background: var(--strawberry); }
+</style>
+</head>
+<body>
+
+<!-- Site header: copy from your other pages -->
+<header class="site-header">
+  <nav class="nav" aria-label="Main">
+    <a class="nav-name" href="index.html">Gabriella Martinez</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="portfolio.html">Weekly Tasks</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="case-study">
+  <p class="back-link" style="margin-top:1.75rem;"><a href="projects.html">Back to projects</a></p>
+
+  <h1 class="page-title">Exploring Car Ridership in NYC</h1>
+  <p class="byline">PP434 final project, London School of Economics, 2026/27</p>
+  <p class="dash-lead"><span class="ph">[Central question in one sentence: who relies on cars in NYC, and do Vision Zero street changes burden them?]</span></p>
+
+  <!-- Four jump links only -->
+  <nav class="jump" aria-label="On this page">
+    <ul class="contact-row">
+      <li><a href="#aims">Aims</a></li>
+      <li><a href="#evidence">The evidence</a></li>
+      <li><a href="#conclusions">Conclusions</a></li>
+      <li><a href="#data">Data and tools</a></li>
+    </ul>
+  </nav>
+
+  <!-- 1. AIMS -->
+  <section id="aims" aria-labelledby="aims-h">
+    <h2 class="section-title" id="aims-h">Aims</h2>
+    <p class="budget">Budget: about 100 words</p>
+    <p class="copy" data-budget="100"><span class="ph">[The goal, why drivers' complaints make this worth testing, one line on Vision Zero.]</span></p>
+  </section>
+
+  <!-- 2. THE EVIDENCE: all charts live here, one subsection per question -->
+  <section id="evidence" aria-labelledby="evidence-h">
+    <h2 class="section-title" id="evidence-h">The evidence</h2>
+
+    <div class="viz" id="demographics">
+      <h3><span class="ph">[Heading as a question: who lives where?]</span></h3>
+      <figure class="chart-card">
+        <div class="chart-slot tall" id="vis-demographics" role="img" aria-label="Placeholder for chart 1">
+          <strong>Chart 1 placeholder: map with a group selector</strong>
+          <span>Share of residents by group (Hispanic or Latino, Black, white, Asian), plus median income and older adults</span>
+          <span>Data: Census ACS 2020-24 5-year (same API pull as chart 2). Interactive: dropdown to switch the group shown on the map</span>
+        </div>
+      </figure>
+      <p class="alt-text"><span class="ph">[Alt text: the pattern a reader should see, in one or two sentences.]</span></p>
+      <p class="source-note">Source: <span class="ph">[dataset, year, link]</span></p>
+      <p class="budget">Budget: about 55 words</p>
+      <p class="copy" data-budget="55"><span class="ph">[Text]</span></p>
+    </div>
+
+    <div class="viz" id="ownership">
+      <h3><span class="ph">[Heading: who owns cars?]</span></h3>
+      <figure class="chart-card">
+        <div class="chart-slot tall" id="vis-ownership" role="img" aria-label="Placeholder for chart 2">
+          <strong>Chart 2 placeholder: choropleth map</strong>
+          <span>Households with no vehicle by tract, alongside median income</span>
+          <span>Data: Census ACS (API). Interactive: variable toggle, tooltip</span>
+        </div>
+      </figure>
+      <p class="alt-text"><span class="ph">[Alt text: the pattern a reader should see, in one or two sentences.]</span></p>
+      <p class="source-note">Source: <span class="ph">[dataset, year, link]</span></p>
+      <p class="budget">Budget: about 55 words</p>
+      <p class="copy" data-budget="55"><span class="ph">[Text]</span></p>
+    </div>
+
+    <div class="viz" id="commute">
+      <h3><span class="ph">[Heading: who drives to work?]</span></h3>
+      <figure class="chart-card">
+        <div class="chart-slot" id="vis-commute" role="img" aria-label="Placeholder for chart 3">
+          <strong>Chart 3 placeholder: bar chart by income band and borough</strong>
+          <span>Drive-alone share of commuters by income band, shown for each borough side by side</span>
+          <span>Data: ACS commute-mode tables (API)</span>
+        </div>
+      </figure>
+      <p class="alt-text"><span class="ph">[Alt text: the pattern a reader should see, in one or two sentences.]</span></p>
+      <p class="source-note">Source: <span class="ph">[dataset, year, link]</span></p>
+      <p class="budget">Budget: about 55 words</p>
+      <p class="copy" data-budget="55"><span class="ph">[Text]</span></p>
+    </div>
+
+    <div class="viz" id="taxis">
+      <h3><span class="ph">[Heading: what happened to taxis?]</span></h3>
+      <figure class="chart-card">
+        <div class="chart-slot" id="vis-taxis" role="img" aria-label="Placeholder for chart 4">
+          <strong>Chart 4 placeholder: line chart over time</strong>
+          <span>Monthly trips: yellow, green, app-based for-hire</span>
+          <span>Data: TLC pre-aggregated tables (Socrata API, monthly loop). Interactive: series toggle</span>
+        </div>
+      </figure>
+      <p class="alt-text"><span class="ph">[Alt text: the pattern a reader should see, in one or two sentences.]</span></p>
+      <p class="source-note">Source: <span class="ph">[dataset, year, link]</span></p>
+      <p class="budget">Budget: about 55 words</p>
+      <p class="copy" data-budget="55"><span class="ph">[Text]</span></p>
+    </div>
+
+    <div class="viz" id="cost">
+      <h3><span class="ph">[Heading: what does driving cost?]</span></h3>
+      <figure class="chart-card">
+        <div class="chart-slot" id="vis-cost" role="img" aria-label="Placeholder for chart 5">
+          <strong>Chart 5 placeholder: chart of parking tickets and tolls</strong>
+          <span>Parking violations issued by year and area; congestion-zone entries by vehicle type</span>
+          <span>Data: DOF parking violations (Socrata API), MTA CRZ vehicle entries. Running costs (insurance, gas) go in the gaps table unless a reliable source turns up</span>
+        </div>
+      </figure>
+      <p class="alt-text"><span class="ph">[Alt text: the pattern a reader should see, in one or two sentences.]</span></p>
+      <p class="source-note">Source: <span class="ph">[dataset, year, link]</span></p>
+      <p class="budget">Budget: about 55 words</p>
+      <p class="copy" data-budget="55"><span class="ph">[Text]</span></p>
+    </div>
+
+    <div class="viz" id="parking">
+      <h3><span class="ph">[Heading: where did parking go, and whose?]</span></h3>
+      <figure class="chart-card">
+        <div class="chart-slot tall" id="vis-parking" role="img" aria-label="Placeholder for chart 6">
+          <strong>Chart 6 placeholder: map plus sample table</strong>
+          <span>Parking spaces removed by street project (hand-collected from DOT presentations), placed on a map of car ownership</span>
+          <span>Data: DOT community-board documents (manual, for a sample of projects), VZV project layers, ACS. Say clearly in the write-up that this is a sample</span>
+        </div>
+      </figure>
+      <p class="alt-text"><span class="ph">[Alt text: the pattern a reader should see, in one or two sentences.]</span></p>
+      <p class="source-note">Source: <span class="ph">[dataset, year, link]</span></p>
+      <p class="budget">Budget: about 55 words</p>
+      <p class="copy" data-budget="55"><span class="ph">[Text]</span></p>
+    </div>
+
+    <div class="viz" id="gaps">
+      <h3><span class="ph">[Heading: what is missing?]</span></h3>
+      <table class="gaps">
+        <caption>Chart 7 placeholder: table of data gaps</caption>
+        <thead><tr><th scope="col">Question</th><th scope="col">Data found?</th><th scope="col">Why it matters</th></tr></thead>
+        <tbody>
+          <tr><td class="ph">[e.g. citywide count of on-street parking]</td><td class="ph">[yes / partial / no]</td><td class="ph">[note]</td></tr>
+          <tr><td class="ph">[e.g. income of drivers by trip]</td><td class="ph">[ ]</td><td class="ph">[ ]</td></tr>
+          <tr><td class="ph">[e.g. work-related and caregiving driving]</td><td class="ph">[ ]</td><td class="ph">[ ]</td></tr>
+        </tbody>
+      </table>
+      <p class="budget">Budget: about 50 words</p>
+      <p class="copy" data-budget="50"><span class="ph">[Text]</span></p>
+    </div>
+  </section>
+
+  <!-- 3. CONCLUSIONS -->
+  <section id="conclusions" aria-labelledby="con-h">
+    <h2 class="section-title" id="con-h">Conclusions</h2>
+    <p class="budget">Budget: about 130 words</p>
+    <p class="copy" data-budget="130"><span class="ph">[What the evidence says together, then what NYC should consider that it currently does not. Optional: a "findings at a glance" list using your .findings style.]</span></p>
+  </section>
+
+  <!-- 4. DATA AND TOOLS -->
+  <section id="data" class="methods" aria-labelledby="data-h">
+    <h2 class="section-title" id="data-h">Data and tools</h2>
+    <p class="budget">Budget: about 150 words</p>
+    <p class="copy" data-budget="150"><span class="ph">[Sources and how you accessed them, cleaning approach, challenges and how you solved them.]</span></p>
+
+    <h3>Repository and rerunning the pipeline</h3>
+    <p class="link-row">
+      <a class="button" href="#">View the repository</a>
+      <a class="button button-outline" href="#">Read the README</a>
+    </p>
+    <p class="ph">[Replace # with real URLs. The README should explain how to rerun the fetch and cleaning scripts.]</p>
+
+    <details>
+      <summary>Datasets used</summary>
+      <ul class="ph">
+        <li>[Census ACS: API endpoint, variables, codebook link]</li>
+        <li>[MTA bus ridership: Socrata dataset ID]</li>
+        <li>[TLC trip records: link, aggregation note]</li>
+        <li>[Motor Vehicle Collisions: dataset ID]</li>
+        <li>[DOT corridor studies: link]</li>
+      </ul>
+    </details>
+    <p class="source-note">Last data refresh: <span class="ph">[date, ideally written by the pipeline]</span></p>
+  </section>
+</main>
+
+<footer class="site-footer"><span class="ph">[Copy the footer from your other pages]</span></footer>
+
+<!-- Wireframe-only word counter: counts words outside grey notes, so it starts at 0 and climbs as you write. Delete before submitting. -->
+<div id="counter" role="status" aria-live="polite">Words: 0 / 800</div>
+<script>
+  (function () {
+    var counter = document.getElementById('counter');
+    var total = 0;
+    document.querySelectorAll('.copy').forEach(function (el) {
+      var clone = el.cloneNode(true);
+      clone.querySelectorAll('.ph').forEach(function (n) { n.remove(); });
+      var t = clone.textContent.trim();
+      if (t) total += t.split(/\s+/).length;
+    });
+    counter.textContent = 'Words: ' + total + ' / 800';
+    counter.classList.toggle('over', total > 800);
+  })();
+</script>
+</body>
+</html>

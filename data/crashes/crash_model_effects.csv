@@ -1,0 +1,24 @@
+group,term,odds_ratio,coefficient
+Vehicle type,"Bike, e-bike, scooter or motorcycle involved",7.564,2.023
+Main cause,Failure to Yield Right-of-Way,4.904,1.59
+Vehicles involved,3+ vehicle(s),1.702,0.532
+Main cause,Following Too Closely,1.544,0.435
+Main cause,Unsafe Speed,1.538,0.43
+Main cause,Driver Inattention/Distraction,1.431,0.358
+Main cause,Other,1.315,0.274
+Vehicles involved,1 vehicle(s),1.167,0.154
+Time of day,Late evening (8-9pm),1.127,0.119
+Borough,Unknown,1.12,0.114
+Time of day,Evening rush (4-7pm),1.089,0.085
+Borough,Bronx,1.087,0.084
+Main cause,Other Vehicular,1.038,0.037
+Borough,Queens,0.961,-0.04
+Time of day,Morning rush (6-9am),0.936,-0.066
+Time of day,Night (10pm-5am),0.911,-0.093
+Day of week,Weekend (vs weekday),0.9,-0.105
+Main cause,Does Not Apply,0.892,-0.114
+Borough,Staten Island,0.819,-0.199
+Vehicle type,Truck or bus involved,0.788,-0.238
+Borough,Manhattan,0.777,-0.252
+Main cause,Passing or Lane Usage Improper,0.766,-0.267
+Main cause,Passing Too Closely,0.345,-1.064
